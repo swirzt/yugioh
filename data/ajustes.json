@@ -1,0 +1,13 @@
+{
+  "_doc": "Correcciones manuales al export de la colección: copias físicas que no están cargadas (delta positivo) o que no aparecen (delta negativo). Las notas son solo informativas.",
+  "cartas": {
+    "Ancient Gear Golem": {
+      "delta": 1,
+      "nota": "Copia extra que no estaba en el export de noviembre; se usa como segundo Golem en Máquinas de Crowler."
+    }
+  },
+  "notas": {
+    "Vorse Raider": "Una copia tiene el ATK mal impreso (dice 2300 en vez de 1900). Se sacó de Dragones de Kaiba.",
+    "Dekoichi the Battlechanted Locomotive": "Figura en el export pero no se encontró físicamente. Se reemplazó por Mechanicalchaser."
+  }
+}

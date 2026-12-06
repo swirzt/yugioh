@@ -1,0 +1,2082 @@
+{
+  "_doc": "Definición de los mazos. Cada carta: n=nombre exacto en inglés (igual que en la colección), q=copias, part=main|extra, t=normal|effect|ritual|spell|trap|fusion, b=clave del mazo al que se le pide prestada (opcional), nw=1 para marcarla como nueva en el mazo (opcional). ch=lista de cambios [sale, entra] que se muestran en la columna derecha.",
+  "armados": [
+    "B",
+    "A",
+    "C",
+    "E",
+    "G",
+    "D",
+    "F",
+    "H"
+  ],
+  "mazos": {
+    "A": {
+      "name": "Dragones de Kaiba",
+      "corto": "Kaiba",
+      "sub": "Blue-Eyes · XYZ · Beatdown",
+      "lvl": "Alto",
+      "plan": "Mazo de fuerza bruta. Abrís con monstruos de nivel 4 sólidos (Gene-Warped Warwolf, Mad Dog of Darkness, Spear Dragon, las piezas X, Y y Z) y los usás como tributo para bajar al Dragón Blanco. Las piezas XYZ se fusionan sin Polimerización: se destierran del campo para invocar XYZ-Dragon Cannon, que destruye cartas descartando. Card Destruction y Witch te ayudan a mandar Blue-Eyes al cementerio para revivirlos con Monster Reborn, Premature Burial o Call of the Haunted.",
+      "combos": [
+        "Lord of D. + Blue-Eyes en mano: sacrificá Lord of D. y ya tenés tus dragones protegidos de efectos que los apunten.",
+        "Dragon's Mirror: desterrá 3 Blue-Eyes del cementerio para invocar Blue-Eyes Ultimate Dragon (4500 ATK).",
+        "X + Y + Z en campo: desterralos y saca XYZ-Dragon Cannon. Con solo dos piezas, usá XY o YZ.",
+        "Masked Dragon recluta a Lord of D. o Y-Dragon Head del mazo cuando lo destruyen en batalla."
+      ],
+      "sug": [
+        {
+          "n": "Flute of Summoning Dragon",
+          "por_que": "Indispensable para que Lord of D. haga lo suyo: con Lord en campo invoca 2 Blue-Eyes de la mano gratis. Común y barata."
+        },
+        {
+          "n": "Trade-In",
+          "por_que": "Descarta un Blue-Eyes para robar 2. Arregla las manos atascadas y alimenta al cementerio."
+        },
+        {
+          "n": "XZ-Tank Cannon",
+          "por_que": "La única combinación XYZ que te falta para el Extra Deck."
+        },
+        {
+          "n": "Shrink",
+          "por_que": "Trampa-rápida barata para ganar batallas contra monstruos grandes del rival."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Blue-Eyes White Dragon",
+          "q": 3,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Lord of D.",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Masked Dragon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spear Dragon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "X-Head Cannon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Y-Dragon Head",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Z-Metal Tank",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gene-Warped Warwolf",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Mad Dog of Darkness",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Witch of the Black Forest",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Jar",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Dark Hole",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Dragon's Mirror",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Card Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Avarice",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Stop Defense",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Magic Cylinder",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Interdimensional Matter Transporter",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Waboku",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ultimate Offering",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ring of Defense",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Giant Trunade",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Blue-Eyes Ultimate Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "XYZ-Dragon Cannon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "XY-Dragon Cannon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "YZ-Tank Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ],
+      "ch": [
+        [
+          "Vorse Raider",
+          "Gene-Warped Warwolf"
+        ],
+        [
+          "Vorse Raider",
+          "Mad Dog of Darkness"
+        ]
+      ]
+    },
+    "B": {
+      "name": "Magos de Yugi",
+      "corto": "Magos",
+      "sub": "Dark Magician · Caos · Control",
+      "lvl": "Alto",
+      "plan": "Mazo de control con los monstruos de Yugi. Los Caballeros de Naipe y Spirit Reaper aguantan los primeros turnos mientras Swords of Revealing Light y Magic Cylinder frenan al rival. Después bajás Dark Magician, Summoned Skull o los monstruos del Caos, que se invocan desterrando un LUZ y un OSCURIDAD del cementerio (Magician of Faith y los Caballeros son LUZ; los magos y Skull son OSCURIDAD).",
+      "combos": [
+        "Magical Dimension: con un Lanzador de Conjuros en campo, sacrificá uno y saca Dark Magician desde la mano, y además destruí un monstruo rival.",
+        "Queen's Knight + King's Knight en campo: invocá a Jack's Knight desde el mazo gratis.",
+        "Dark Magician + Buster Blader + Polymerization = Dark Paladin (niega magias y crece por cada Dragón).",
+        "Magician of Faith recupera Monster Reborn, Snatch Steal o Heavy Storm del cementerio."
+      ],
+      "sug": [
+        {
+          "n": "Black Luster Ritual",
+          "por_que": "Tenés 6 Black Luster Soldier (Ritual) sin su carta ritual. Con una copia ya podés sumarlo."
+        },
+        {
+          "n": "Black Magic Ritual",
+          "por_que": "Lo mismo para tus 5 Magician of Black Chaos."
+        },
+        {
+          "n": "Gamma The Magnet Warrior",
+          "por_que": "Tenés Alpha, Beta y 4 Valkyrion. Con Gamma podés hacer la fusión de los Guerreros Magnéticos."
+        },
+        {
+          "n": "Dark Magic Curtain",
+          "por_que": "Paga la mitad de vida e invoca Dark Magician desde el mazo. Muy de la época y barata."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Dark Magician",
+          "q": 3,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Dark Magician Girl",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Magician's Valkyria",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Buster Blader",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Black Luster Soldier - Envoy of the Beginning",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Chaos Sorcerer",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Summoned Skull",
+          "q": 2,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Magician of Faith",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Kuriboh",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Queen's Knight",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "King's Knight",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Jack's Knight",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit Reaper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Snatch Steal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Polymerization",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Magical Dimension",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Avarice",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Scapegoat",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Magic Cylinder",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sakuretsu Armor",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Magical Hats",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Spellbinding Circle",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Waboku",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Reinforcements",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Dark Paladin",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ],
+      "ch": [
+        [
+          "Mind Crush",
+          "Change of Heart"
+        ]
+      ]
+    },
+    "C": {
+      "name": "Guerreros de Joey",
+      "corto": "Guerreros",
+      "sub": "Warriors · Aggro · Equipos",
+      "lvl": "Alto",
+      "plan": "Mazo agresivo de guerreros de nivel 4 o menos que ataca desde el turno uno. Reinforcement of the Army busca lo que necesites, Marauding Captain trae otro guerrero y protege al resto de ataques, y United We Stand convierte a cualquier monstruo en una amenaza. Exiled Force, D.D. Warrior y la línea Mystic Swordsman resuelven monstruos grandes sin necesidad de tributar. Gilford the Lightning y Jinzo son los remates.",
+      "combos": [
+        "Marauding Captain invoca a otro guerrero de nivel 4 de la mano, y si querés tributar, ya tenés dos monstruos para Gilford.",
+        "Mystic Swordsman LV2 destruye monstruos boca abajo y en tu Standby Phase sube a LV4.",
+        "Gearfried the Iron Knight en campo + Release Restraint: lo sacrificás e invocás a Gearfried the Swordmaster desde la mano o directo desde el mazo.",
+        "United We Stand sobre Lei Lei o Mataza (Mataza ataca dos veces): +800 por cada monstruo boca arriba."
+      ],
+      "sug": [
+        {
+          "n": "Command Knight",
+          "por_que": "Guerrero de la época que sube 400 ATK a todos tus guerreros y protege a los demás."
+        },
+        {
+          "n": "Goblin Attack Force",
+          "por_que": "2300 ATK con nivel 4. El mejor atacante barato de los guerreros clásicos."
+        },
+        {
+          "n": "Fusion Sword Murasame Blade",
+          "por_que": "Equipo de guerrero de +800 que no se puede destruir fácil."
+        },
+        {
+          "n": "Mirror Force",
+          "por_que": "Si podés conseguir una copia, es la trampa defensiva más fuerte del formato."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Marauding Captain",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gearfried the Iron Knight",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Gearfried the Swordmaster",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dark Blade",
+          "q": 2,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Exiled Force",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "D.D. Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystic Swordsman LV2",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystic Swordsman LV4",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Indomitable Fighter Lei Lei",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mataza the Zapper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Warrior Dai Grepher",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Jinzo",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gilford the Lightning",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit Reaper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Magician of Faith",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Gymnast",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "United We Stand",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Snatch Steal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Rush Recklessly",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "De-Spell",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sakuretsu Armor",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Magic Cylinder",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Raigeki Break",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Reinforcements",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Waboku",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Release Restraint",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        }
+      ],
+      "ch": [
+        [
+          "Covering Fire",
+          "Release Restraint"
+        ],
+        [
+          "Ojama Trio",
+          "Gearfried the Iron Knight"
+        ]
+      ]
+    },
+    "D": {
+      "name": "HEROs de Jaden",
+      "corto": "HEROs",
+      "sub": "Elemental HERO · Destiny HERO · Fusión",
+      "lvl": "Medio",
+      "plan": "Mezcla los Elemental HERO de Jaden con los Destiny HERO de Aster. Los Elemental HERO normales (Sparkman, Burstinatrix, Neos) atacan y sirven de material; E - Emergency Call busca el HERO que te falte. Los Destiny HERO son el cierre: Dreadmaster aparece desde la mano cuando cae otro D-HERO y Dogma, con tres tributos, deja al rival con la mitad de su vida. The Light - Hex-Sealed Fusion reemplaza a Avian, que no tenés, para hacer las fusiones con Polymerization.",
+      "combos": [
+        "Polymerization + Burstinatrix + The Light - Hex-Sealed Fusion = Phoenix Enforcer (no se destruye en batalla y sube con cada HERO en el cementerio).",
+        "Polymerization + Bubbleman + The Light = Mariner (ataca directo si tenés una magia o trampa boca abajo).",
+        "Neos + Neo-Spacian Aqua Dolphin en campo: devolvelos al mazo para invocar Aqua Neos, sin necesidad de Polymerization.",
+        "Bubble Shuffle: poné en defensa a Bubbleman y a un monstruo rival, y sacrificá a Bubbleman para invocar a Neos desde la mano.",
+        "Wroughtweiler destruido: recuperás un Elemental HERO y la Polymerization del cementerio."
+      ],
+      "sug": [
+        {
+          "n": "Polymerization",
+          "por_que": "Tenés una sola y la quieren tres mazos: Magos de Yugi, HEROs de Jaden y Dragones de Joey. Con 2 copias más se juegan todos a la vez. Es la carta más barata del juego."
+        },
+        {
+          "n": "Elemental HERO Avian",
+          "por_que": "Material de Phoenix Enforcer y Mariner (ya los tenés). Con 2 copias dejás de depender de The Light."
+        },
+        {
+          "n": "Elemental HERO Wildheart",
+          "por_que": "Junto con Avian desbloquea tus 3 Wild Wingman y tus 2 Necroid Shaman (este último pide también Necroshade)."
+        },
+        {
+          "n": "Winged Kuriboh",
+          "por_que": "Activa tus 2 Transcendent Wings y el Winged Kuriboh LV10 que ya tenés. Es la carta insignia de Jaden."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Elemental HERO Sparkman",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Elemental HERO Burstinatrix",
+          "q": 2,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Elemental HERO Bubbleman",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Elemental HERO Neos",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Neo-Spacian Aqua Dolphin",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Neo-Spacian Dark Panther",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Wroughtweiler",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Light - Hex-Sealed Fusion",
+          "q": 2,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Destiny HERO - Dreadmaster",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Dogma",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Dasher",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Fear Monger",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Kuriboh",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "E - Emergency Call",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "R - Righteous Justice",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Polymerization",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "b": "B"
+        },
+        {
+          "n": "Bubble Shuffle",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Card Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reincarnation",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Hammer Shot",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Hero Barrier",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Destiny Signal",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "D - Time",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Waboku",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Draining Shield",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Elemental Recharge",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Re-Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Elemental HERO Phoenix Enforcer",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Elemental HERO Mariner",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Elemental HERO Aqua Neos",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ],
+      "ch": [
+        [
+          "Summoned Skull",
+          "Elemental HERO Sparkman"
+        ],
+        [
+          "Mid Shield Gardna",
+          "The Light - Hex-Sealed Fusion"
+        ],
+        [
+          "Time Machine",
+          "Monster Reborn"
+        ],
+        [
+          "Magic Drain",
+          "Change of Heart"
+        ],
+        [
+          "Kunai with Chain",
+          "Fissure"
+        ]
+      ]
+    },
+    "E": {
+      "name": "Máquinas de Crowler",
+      "corto": "Máquinas",
+      "sub": "Gadgets · Ancient Gear · Tributos",
+      "lvl": "Medio",
+      "plan": "Mazo de Máquinas que gana por ventaja de cartas. Cada Gadget busca al siguiente al ser invocado (Red trae a Yellow, Yellow a Green, Green a Red), así que nunca te quedás sin monstruos para tributar. Con eso bajás a Ancient Gear Golem (tenés dos) o a Mobius. Ultimate Offering te da invocaciones extra por 500 LP para armar el campo rápido.",
+      "combos": [
+        "Red Gadget → Yellow Gadget → Green Gadget: cada invocación te suma una carta a la mano.",
+        "Dos Gadgets en campo: sacrificalos por Ancient Gear Golem (3000 ATK, daño perforante y el rival no puede activar magias ni trampas mientras ataca).",
+        "Mobius the Frost Monarch por tributo: destruí hasta 2 magias o trampas del rival.",
+        "UFOroid destruido en batalla: invoca otra Máquina desde el mazo.",
+        "Monster Reincarnation recupera al Golem si te lo destruyen."
+      ],
+      "sug": [
+        {
+          "n": "Cyber Dragon",
+          "por_que": "Con 3 copias desbloqueás Cyber Twin Dragon y los 2 Cyber End Dragon que ya tenés. Hoy no tenés ninguna."
+        },
+        {
+          "n": "Power Bond",
+          "por_que": "La fusión de máquinas que duplica el ATK. Clave si conseguís Cyber Dragon."
+        },
+        {
+          "n": "Limiter Removal",
+          "por_que": "Duplica el ATK de todas tus Máquinas por un turno. Ideal con Gadgets y Golem."
+        },
+        {
+          "n": "Cyberdark Keel",
+          "por_que": "La pieza que te falta para fusionar Cyberdark Dragon (ya tenés Edge, Horn y el Dragón)."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Red Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Yellow Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Green Gadget",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ancient Gear Golem",
+          "q": 2,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Ancient Gear Beast",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ancient Gear Soldier",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ancient Gear Engineer",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ancient Gear",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Phoenix",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "UFOroid",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Drillroid",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gyroid",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Steamroid",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mobius the Frost Monarch",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mechanicalchaser",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Ancient Gear Castle",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Machine Conversion Factory",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Card Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reincarnation",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Giant Trunade",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Stop Defense",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Interdimensional Matter Transporter",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Draining Shield",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Reinforcements",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ultimate Offering",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ojama Trio",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Cyber Shadow Gardna",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Chain Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Jar of Greed",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        }
+      ],
+      "ch": [
+        [
+          "Magical Arm Shield",
+          "Monster Reborn"
+        ],
+        [
+          "Kunai with Chain",
+          "Change of Heart"
+        ],
+        [
+          "Barrel Dragon",
+          "Ancient Gear Golem"
+        ],
+        [
+          "Dekoichi the Battlechanted Locomotive",
+          "Mechanicalchaser"
+        ]
+      ]
+    },
+    "F": {
+      "name": "Damas de Mai",
+      "corto": "Damas",
+      "sub": "Amazonas · Harpías · Equipos",
+      "lvl": "Medio-bajo",
+      "plan": "Mazo temático de Amazonas y Harpías. No tiene buscadores fuertes, así que sigue siendo de los más flojos. Con la actualización sumó Monster Reborn, Change of Heart, Fissure y Follow Wind, y ya no queda tan lejos de los demás. Las Amazonas se potencian entre sí y United We Stand convierte a cualquiera en una amenaza. Las Harpías aportan la remoción: cada vez que entra una Harpie Lady o Sisters con Harpies' Hunting Ground en campo, destruís una magia o trampa.",
+      "combos": [
+        "Harpie Lady en campo + Elegant Egotist: invocá a Harpie Lady Sisters desde la mano o el mazo.",
+        "Harpies' Hunting Ground + entrada de Harpie Lady o Sisters: destruís una magia o trampa.",
+        "Amazoness Tiger obliga al rival a atacarla a ella, y Paladin crece por cada Amazona en campo.",
+        "Lady Ninja Yae: enviá un monstruo VIENTO de tu mano al cementerio para devolver a la mano todas las magias y trampas del rival."
+      ],
+      "sug": [
+        {
+          "n": "Cyber Harpie Lady",
+          "por_que": "Cuenta como Harpie Lady para Elegant Egotist y Hunting Ground. Necesitás más copias de Harpie Lady sí o sí."
+        },
+        {
+          "n": "Amazoness Chain Master",
+          "por_que": "Amazona de la época barata que roba una carta de la mano del rival."
+        },
+        {
+          "n": "Harpie's Feather Duster",
+          "por_que": "Destruye todas las magias y trampas del rival. Prohibida en torneo, pero para jugar entre amigos funciona."
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "por_que": "Busca a cualquier Amazona. Las tuyas están en Guerreros de Joey."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Amazoness Archer",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Amazoness Blowpiper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Amazoness Fighter",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Amazoness Paladin",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Amazoness Swords Woman",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Amazoness Tiger",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Unfriendly Amazon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Harpie Lady",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Harpie Lady Sisters",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Harpie's Pet Baby Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Lady Ninja Yae",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Gymnast",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystical Elf",
+          "q": 2,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Queen Bird",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "Wingweaver",
+          "q": 1,
+          "part": "main",
+          "t": "normal"
+        },
+        {
+          "n": "United We Stand",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Elegant Egotist",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Harpies' Hunting Ground",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Rising Air Current",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Legendary Sword",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Card Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reincarnation",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Rush Recklessly",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Stop Defense",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Draining Shield",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimension Wall",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Threatening Roar",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Reckless Greed",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Chain Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Follow Wind",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        }
+      ],
+      "ch": [
+        [
+          "Spell Shield Type-8",
+          "Monster Reborn"
+        ],
+        [
+          "Trap Jammer",
+          "Change of Heart"
+        ],
+        [
+          "Shift",
+          "Fissure"
+        ],
+        [
+          "Forced Back",
+          "Follow Wind"
+        ]
+      ]
+    },
+    "G": {
+      "name": "Exodia el Prohibido",
+      "corto": "Exodia",
+      "sub": "Exodia · Muro · Robo",
+      "lvl": "Medio",
+      "plan": "Mazo de victoria alternativa: no buscás bajar la vida del rival sino juntar las 5 piezas de Exodia en la mano. Te defendés con muros de mucha defensa (Giant Soldier of Stone, Wall of Illusion, Marshmallon, Mystical Elf) y cartas que traban los ataques (Messenger of Peace, Gravity Bind, Level Limit - Area B). Mientras tanto robás todo lo posible. Witch of the Black Forest busca piezas del mazo, porque todas tienen 1500 o menos de defensa. Infinite Cards evita que tengas que descartar al pasar de 6 cartas.",
+      "combos": [
+        "Witch of the Black Forest al cementerio: buscá la pieza que te falte.",
+        "Painful Choice: elegí 5 cartas del mazo, el rival elige una para tu mano y las otras 4 van al cementerio. Usalo con piezas que no sean la última que necesitás.",
+        "Messenger of Peace + Level Limit - Area B: el rival casi no puede atacar mientras robás.",
+        "Card of Sanctity: los dos roban hasta tener 6, pero vos sos el que necesita cartas. Con Infinite Cards en campo no perdés nada."
+      ],
+      "sug": [
+        {
+          "n": "Pot of Greed",
+          "por_que": "Robar 2 sin costo. El mazo de Exodia es el que más la necesita. Es de la época y barata (está prohibida en torneo oficial, pero entre amigos se usa)."
+        },
+        {
+          "n": "Upstart Goblin",
+          "por_que": "Roba 1 a cambio de darle 1000 LP al rival. Hace el mazo 3 cartas más chico en la práctica."
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "por_que": "Tenés 3 pero las usan los tres primeros mazos. Una copia más vale mucho acá."
+        },
+        {
+          "n": "Big Shield Gardna",
+          "por_que": "2600 DEF con nivel 4. El mejor muro barato de la época."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Exodia the Forbidden One",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Left Arm of the Forbidden One",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Right Arm of the Forbidden One",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Left Leg of the Forbidden One",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Right Leg of the Forbidden One",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Witch of the Black Forest",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Giant Soldier of Stone",
+          "q": 3,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Wall of Illusion",
+          "q": 3,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Marshmallon",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Kuriboh",
+          "q": 2,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Sinister Serpent",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Mystical Elf",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Card of Sanctity",
+          "q": 2,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Reload",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Infinite Cards",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Messenger of Peace",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Painful Choice",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Level Limit - Area B",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Dian Keto the Cure Master",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Solemn Wishes",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Jar of Greed",
+          "q": 2,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Gravity Bind",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Magical Hats",
+          "q": 2,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Spellbinding Circle",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Threatening Roar",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Interdimensional Matter Transporter",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Raigeki Break",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Staunch Defender",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        }
+      ],
+      "ch": []
+    },
+    "H": {
+      "name": "Dragones de Joey",
+      "corto": "Red-Eyes",
+      "sub": "Red-Eyes · Fusión · Azar",
+      "lvl": "Medio-alto",
+      "plan": "El mazo de Joey con su dragón insignia. Los monstruos de nivel 4 (La Jinn, Rude Kaiser, Battle Ox, Koumori) presionan desde el principio y sirven de tributo para el Dragón Negro de Ojos Rojos y Summoned Skull. Black Dragon's Chick lo invoca gratis desde la mano. Con Polymerization, Red-Eyes y Summoned Skull forman Black Skull Dragon (3200 ATK). Tiene el toque de azar de Joey: Time Wizard, Graceful Dice, Skull Dice y Dice Re-Roll para repetir tiradas.",
+      "combos": [
+        "Black Dragon's Chick boca arriba: mandalo al cementerio e invocá Red-Eyes desde la mano sin tributo.",
+        "Polymerization + Red-Eyes + Summoned Skull = Black Skull Dragon (3200 ATK).",
+        "Thunder Dragon: descartalo para buscar los otros dos. Dos en mano + Polymerization = Twin-Headed Thunder Dragon (2800 ATK).",
+        "Gaia The Fierce Knight + Curse of Dragon + Polymerization = Gaia the Dragon Champion (2600 ATK).",
+        "Skull Dice o Graceful Dice con Dice Re-Roll: si sale mal, volvés a tirar."
+      ],
+      "sug": [
+        {
+          "n": "Polymerization",
+          "por_que": "Este mazo la toma prestada de Magos de Yugi. Comprar 2 copias resuelve el cruce con Magos y con HEROs."
+        },
+        {
+          "n": "Baby Dragon",
+          "por_que": "Con Time Wizard forma Thousand Dragon, que ya tenés. Clásico de Joey y barata."
+        },
+        {
+          "n": "Meteor Dragon",
+          "por_que": "Con Red-Eyes forma Meteor Black Dragon (3500 ATK). Tenés 9 Meteor Black Dragon y ningún Meteor Dragon."
+        },
+        {
+          "n": "Inferno Fire Blast",
+          "por_que": "Con Red-Eyes en campo, 2400 de daño directo. Común de la época."
+        }
+      ],
+      "cards": [
+        {
+          "n": "Red-Eyes Black Dragon",
+          "q": 3,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Black Dragon's Chick",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Summoned Skull",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Thunder Dragon",
+          "q": 3,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Curse of Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Gaia The Fierce Knight",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Lord of D.",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Time Wizard",
+          "q": 1,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
+        },
+        {
+          "n": "Koumori Dragon",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "La Jinn the Mystical Genie of the Lamp",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Rude Kaiser",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Battle Ox",
+          "q": 2,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Mystical Elf",
+          "q": 1,
+          "part": "main",
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Polymerization",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "b": "B",
+          "nw": 1
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Change of Heart",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Fissure",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Stop Defense",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "De-Spell",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Graceful Dice",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Dragon Treasure",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Shield & Sword",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Skull Dice",
+          "q": 3,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Dice Re-Roll",
+          "q": 2,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Ultimate Offering",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Tribute to the Doomed",
+          "q": 1,
+          "part": "main",
+          "t": "spell",
+          "nw": 1
+        },
+        {
+          "n": "Ceasefire",
+          "q": 1,
+          "part": "main",
+          "t": "trap",
+          "nw": 1
+        },
+        {
+          "n": "Black Skull Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion",
+          "nw": 1
+        },
+        {
+          "n": "Gaia the Dragon Champion",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion",
+          "nw": 1
+        },
+        {
+          "n": "Twin-Headed Thunder Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion",
+          "nw": 1
+        }
+      ],
+      "ch": []
+    }
+  }
+}
