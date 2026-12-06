@@ -93,6 +93,8 @@ Cambios a los mazos existentes (sale → entra):
 
 - Se corrigió el tipo (`t`) de cinco cartas en `data/mazos.json` tras verificar todas las cartas de los ocho mazos contra la API de YGOPRODeck: **X-Head Cannon** (`normal`), **King's Knight** (`effect`), **Jack's Knight** (`normal`), **Gearfried the Iron Knight** (`effect`) y **Solemn Wishes** (`trap`, es Trampa Continua).
 - Se agregó la **Guía de juego** (`data/cartas.json` + `data/guias.json`) con explicaciones en español, estadísticas oficiales, alertas de erratas/cartas fake, flujo visual del truco principal, asistente por situación/mano y comparador de enfrentamientos para usar en la mesa.
+- Se descargaron los 240 dibujos centrales recortados (`assets/art/` vía `scripts/descargar_artes.py`) para mostrar el arte local sin CORS y habilitar el cambio de arte alterno persistente (en `localStorage`) para las 22 cartas con variantes.
+- Se agregó la sección **Cómo jugar** (`#reglas`) con fases del turno, tipos de invocación, velocidades de Magias/Trampas, dirigir vs. no dirigir, proteger ataques, cadenas, reglas de la casa y la regla clásica de la era GX (el primero sí roba carta en Turno 1 pero no ataca).
 
 ## Pendientes
 

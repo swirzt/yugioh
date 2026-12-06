@@ -73,10 +73,16 @@ def main():
     guias_path = ROOT / "data/guias.json"
     if cartas_path.exists():
         cartas_es = load("data/cartas.json").get("cartas", {})
+        art_dir = ROOT / "assets/art"
         for clave, mazo in mazos["mazos"].items():
             for c in mazo["cards"]:
                 if c["n"] not in cartas_es:
                     errores.append(f"{mazo['name']}: {c['n']} falta en data/cartas.json")
+        if art_dir.exists():
+            for nombre, info in cartas_es.items():
+                for aid in info.get("artes", []):
+                    if not (art_dir / f"{aid}.jpg").exists():
+                        errores.append(f"Arte faltante: assets/art/{aid}.jpg ({nombre})")
     if guias_path.exists():
         guias = load("data/guias.json").get("guias", {})
         for clave, mazo in mazos["mazos"].items():

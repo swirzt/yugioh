@@ -1,4 +1,4 @@
-// Carpeta de Duelos: carga los datos de /data y arma la página (carpeta + guía de juego en español).
+// Carpeta de Duelos: carga los datos de /data y arma la página (carpeta, guía de juego, reglas y artes locales).
 // Datos: data/config.json, data/mazos.json, data/ajustes.json, data/cartas.json, data/guias.json.
 const TCG='https://partner.tcgplayer.com/c/5616751/1830156/21018?u=';
 
@@ -53,10 +53,55 @@ function start(DATA){
   const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const api=n=>'https://db.ygoprodeck.com/api/v7/cardinfo.php?name='+encodeURIComponent(n);
   const img=id=>'https://images.ygoprodeck.com/images/cards/'+id+'.jpg';
+  const localArt=id=>'assets/art/'+id+'.jpg';
   const wiki=n=>'https://yugipedia.com/wiki/'+encodeURIComponent(n.replace(/ /g,'_'));
 
   let state={};try{state=JSON.parse(localStorage.getItem('ygo-check')||'{}')}catch(e){}
   const save=()=>{try{localStorage.setItem('ygo-check',JSON.stringify(state))}catch(e){}};
+
+  // Preferencias de arte alterno por nombre de carta
+  let artPref={};try{artPref=JSON.parse(localStorage.getItem('ygo-art')||'{}')}catch(e){}
+  const saveArt=()=>{try{localStorage.setItem('ygo-art',JSON.stringify(artPref))}catch(e){}};
+
+  function artList(cardName){
+    const info=DATA.cartas[cardName];
+    if(!info)return [];
+    if(Array.isArray(info.artes)&&info.artes.length)return info.artes;
+    return info.id?[info.id]:[];
+  }
+  function artIndex(cardName){
+    const list=artList(cardName);
+    if(!list.length)return 0;
+    const saved=artPref[cardName];
+    const idx=saved?list.indexOf(String(saved)):0;
+    return idx>=0?idx:0;
+  }
+  function getArtId(cardName){
+    const list=artList(cardName);
+    if(!list.length)return '';
+    return list[artIndex(cardName)];
+  }
+  function cycleArt(cardName,delta=1){
+    const list=artList(cardName);
+    if(list.length<2)return;
+    const nextIdx=(artIndex(cardName)+delta+list.length)%list.length;
+    const nextId=list[nextIdx];
+    artPref[cardName]=nextId;
+    saveArt();
+    // Actualiza en vivo todas las imágenes y contadores visibles de esta carta sin perder scroll ni filtros
+    const src=localArt(nextId);
+    document.querySelectorAll('img[data-art-img]').forEach(el=>{
+      if(el.dataset.artImg===cardName){el.src=src;el.hidden=false}
+    });
+    document.querySelectorAll('[data-art-label]').forEach(el=>{
+      if(el.dataset.artLabel===cardName){
+        el.textContent=el.dataset.artFormat==='short'?`⇄ ${nextIdx+1}/${list.length}`:`Arte ${nextIdx+1}/${list.length}`;
+      }
+    });
+    document.querySelectorAll('a[data-art-full]').forEach(el=>{
+      if(el.dataset.artFull===cardName)el.href=img(nextId);
+    });
+  }
 
   let tab=DATA.armados[0];
   let guideDeck=null;
@@ -80,7 +125,7 @@ function start(DATA){
     if(h==='#guia'){tab='guia';guideDeck=null;return}
     const mg=h.match(/^#guia-([A-H])$/);
     if(mg&&DATA.decks[mg[1]]){tab='guia';guideDeck=mg[1];return}
-    if(/^#(A|B|C|D|E|F|G|H|col|ana)$/.test(h)){tab=h.slice(1)}
+    if(/^#(A|B|C|D|E|F|G|H|col|ana|reglas)$/.test(h)){tab=h.slice(1)}
   }
   applyHash();
 
@@ -105,7 +150,8 @@ function start(DATA){
 
   function links(c,deckKey){
     const hasEs=Boolean(DATA.cartas[c.n]);
-    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}<a href="${img(c.id)}" target="_blank" rel="noopener">Imagen</a><a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a><a href="${TCG+c.prints[0].u}" target="_blank" rel="noopener">TCGplayer</a></span>`;
+    const fullId=hasEs?getArtId(c.n):c.id;
+    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}<a href="${img(fullId)}" ${hasEs?`data-art-full="${esc(c.n)}"`:''} target="_blank" rel="noopener">Carta</a><a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a><a href="${TCG+c.prints[0].u}" target="_blank" rel="noopener">TCGplayer</a></span>`;
   }
 
   function stock(c,k){
@@ -140,7 +186,21 @@ function start(DATA){
     return `<button type="button" class="cchip" style="--t:var(--${frame})" data-card="${esc(cardName)}" data-deck="${esc(deckKey||'')}">${esc(cardName)}${atk}</button>`;
   }
 
-  // ===== Modal de detalle de carta en español =====
+  function thumbHtml(cardName,deckKey,sizeCls){
+    const info=DATA.cartas[cardName];
+    const aid=getArtId(cardName);
+    if(!info||!aid)return '';
+    return `<button type="button" class="art-thumb-btn" data-card="${esc(cardName)}" data-deck="${esc(deckKey||'')}" title="Ver ficha en español de ${esc(cardName)}"><img class="art-thumb ${sizeCls}" style="--t:var(--${info.frame})" data-art-img="${esc(cardName)}" src="${localArt(aid)}" alt="${esc(cardName)}" loading="lazy" onerror="this.hidden=true"></button>`;
+  }
+
+  function artSwitchBtn(cardName){
+    const list=artList(cardName);
+    if(list.length<2)return '';
+    const idx=artIndex(cardName);
+    return `<button type="button" class="art-switch" data-art-cycle="${esc(cardName)}" data-art-label="${esc(cardName)}" data-art-format="short" title="Cambiar al arte alterno (se recuerda en este navegador)">⇄ ${idx+1}/${list.length}</button>`;
+  }
+
+  // ===== Modal de detalle de carta en español + selector de arte alterno =====
   const modal=document.getElementById('card-modal');
   function openCardModal(cardName,deckKey){
     const info=DATA.cartas[cardName];
@@ -148,8 +208,9 @@ function start(DATA){
     const deck=deckKey&&DATA.decks[deckKey];
     const deckCard=deck&&deck.cards.find(c=>c.n===cardName);
     const tip=cardTip(cardName,deckKey);
-    const colEntry=DATA.col.find(c=>c.n===cardName);
-    const artId=info.id||(colEntry&&colEntry.id)||'';
+    const artes=artList(cardName);
+    const idx=artIndex(cardName);
+    const curId=getArtId(cardName);
 
     modal.innerHTML=`<div class="cm-inner" style="--t:var(--${info.frame})">
       <div class="cm-top">
@@ -162,7 +223,14 @@ function start(DATA){
       ${cardStatsLine(info)}
       ${info.mat?`<div class="cmat">Materiales: ${esc(info.mat)}</div>`:''}
       <div class="cm-art-wrap">
-        ${artId?`<img class="cm-art" src="${img(artId)}" alt="${esc(cardName)}" loading="lazy" onerror="this.hidden=true">`:''}
+        ${curId?`<div class="cm-art-box">
+          <img class="cm-art" data-art-img="${esc(cardName)}" src="${localArt(curId)}" alt="${esc(cardName)}" onerror="this.hidden=true">
+          ${artes.length>1?`<div class="cm-art-ctrl">
+            <button type="button" class="art-nav" data-art-prev="${esc(cardName)}" aria-label="Arte anterior">←</button>
+            <span class="art-count" data-art-label="${esc(cardName)}">Arte ${idx+1}/${artes.length}</span>
+            <button type="button" class="art-nav" data-art-next="${esc(cardName)}" aria-label="Arte siguiente">→</button>
+          </div>`:''}
+        </div>`:''}
         <div class="cm-art-col">
           <p class="cefecto"><b>Qué hace:</b> ${esc(info.efecto)}</p>
           ${info.ojo?`<div class="cojo"><b>Ojo / Reglas:</b> ${esc(info.ojo)}</div>`:''}
@@ -170,13 +238,18 @@ function start(DATA){
         </div>
       </div>
       <div class="ccard-foot">
-        ${artId?`<a href="${img(artId)}" target="_blank" rel="noopener">Abrir imagen grande</a> · `:''}
+        ${curId?`<a href="${img(curId)}" data-art-full="${esc(cardName)}" target="_blank" rel="noopener">Ver carta completa</a> · `:''}
         <a href="${wiki(cardName)}" target="_blank" rel="noopener">Yugipedia</a> ·
         <a href="${api(cardName)}" target="_blank" rel="noopener">API YGOPRODeck</a>
       </div>
     </div>`;
 
     modal.querySelector('.cm-close').onclick=()=>modal.close();
+    const prev=modal.querySelector('[data-art-prev]');
+    const next=modal.querySelector('[data-art-next]');
+    if(prev)prev.onclick=()=>cycleArt(cardName,-1);
+    if(next)next.onclick=()=>cycleArt(cardName,1);
+
     if(typeof modal.showModal==='function'){
       if(!modal.open)modal.showModal();
     }else{
@@ -187,8 +260,14 @@ function start(DATA){
     modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
   }
 
-  // Delegación global para cualquier chip/botón de carta
+  // Delegación global para abrir ficha de carta o rotar arte alterno
   document.getElementById('view').addEventListener('click',e=>{
+    const cyc=e.target.closest('[data-art-cycle]');
+    if(cyc){
+      e.stopPropagation();
+      cycleArt(cyc.dataset.artCycle,1);
+      return;
+    }
     const btn=e.target.closest('[data-card]');
     if(btn&&!btn.classList.contains('hand-chip')){
       openCardModal(btn.dataset.card,btn.dataset.deck||'');
@@ -202,6 +281,7 @@ function start(DATA){
     t.innerHTML=
       `<span class="tlabel">Modo Duelo</span>`+
       `<button class="tab tab-guide" role="tab" id="tab-guia" aria-selected="${tab==='guia'}" data-k="guia"><span class="dot"></span>Guía de juego</button>`+
+      `<button class="tab tab-rules" role="tab" id="tab-reglas" style="--k:var(--e)" aria-selected="${tab==='reglas'}" data-k="reglas"><span class="dot"></span>Cómo jugar</button>`+
       `<span class="tlabel">Armar mazos (carpeta)</span>`+
       BUILD.map(k=>btn([k,DATA.decks[k]])).join('')+
       `<span class="tlabel">Análisis y colección</span>`+
@@ -210,10 +290,7 @@ function start(DATA){
       `<button class="tab" role="tab" id="tab-col" aria-selected="${tab==='col'}" data-k="col"><span class="dot"></span>Buscar en la colección</button>`;
     t.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
       const next=b.dataset.k;
-      if(next==='guia'&&tab==='guia'){
-        // Si ya estás en Guía de juego y volvés a tocar la pestaña, volvés al selector de mazos
-        guideDeck=null;
-      }
+      if(next==='guia'&&tab==='guia')guideDeck=null;
       tab=next;
       syncHash();
       render();
@@ -229,10 +306,14 @@ function start(DATA){
         <div>
           <div class="eyebrow">Modo Duelo · Referencia para la mesa</div>
           <h2>Elegí tu mazo para jugar</h2>
-          <p class="lede">Cada guía trae el plan de juego, el flujo del truco principal, un asistente según las cartas de tu mano y la explicación en español de todas las cartas (con sus estadísticas oficiales y alertas de erratas).</p>
+          <p class="lede">Cada guía trae el plan de juego, el flujo del truco principal, un asistente según tu mano y el texto oficial de todas las cartas con sus dibujos (y cambio de arte alterno).</p>
         </div>
       </div>
       <div class="gbody">
+        <div class="rules-banner">
+          <p><b>¿Hace mucho que no jugás o hay dudas de reglas?</b> Revisá las fases, el robo del Turno 1, dirigir vs. no dirigir, magias rápidas y acuerdos rápidos.</p>
+          <button type="button" class="btn" id="picker-to-rules">Abrir Cómo jugar →</button>
+        </div>
         <div class="deck-grid">
           ${BUILD.map(k=>{
             const d=DATA.decks[k],g=DATA.guias[k];
@@ -248,6 +329,7 @@ function start(DATA){
           }).join('')}
         </div>
       </div>`;
+    document.getElementById('picker-to-rules').onclick=()=>{tab='reglas';syncHash();render()};
     v.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{
       guideDeck=b.dataset.pick;
       cardFilterState.q='';cardFilterState.f='all';
@@ -279,6 +361,7 @@ function start(DATA){
           </div>
         </div>
         <div class="band-actions">
+          <button type="button" class="btn" id="g-to-rules">Cómo jugar</button>
           <button type="button" class="btn" id="g-to-list">Ver lista / carpeta →</button>
         </div>
       </div>
@@ -291,6 +374,7 @@ function start(DATA){
       <div class="gbody" id="g-content"></div>`;
 
     document.getElementById('g-all').onclick=()=>{guideDeck=null;syncHash();render()};
+    document.getElementById('g-to-rules').onclick=()=>{tab='reglas';syncHash();render()};
     document.getElementById('g-to-list').onclick=()=>{tab=k;syncHash();render()};
     v.querySelectorAll('[data-gdeck]').forEach(b=>b.onclick=()=>{
       guideDeck=b.dataset.gdeck;
@@ -356,7 +440,7 @@ function start(DATA){
 
       <section class="gsec">
         <h3>Combos y sinergias existentes</h3>
-        <p class="note">Tocá cualquier carta para ver su texto oficial en español, stats y aclaraciones.</p>
+        <p class="note">Tocá cualquier carta para ver su dibujo, texto oficial en español, stats y aclaraciones.</p>
         <div class="combo-grid">
           ${g.combos.map(cb=>`<div class="combo-card">
             <div class="combo-head"><h4>${esc(cb.titulo)}</h4></div>
@@ -388,13 +472,11 @@ function start(DATA){
     const selSit=SITUATIONS.find(s=>s.id===sitSel[k])||SITUATIONS[0];
     const hand=handSel[k];
 
-    // Cartas del mazo que matchean la situación elegida
     const sitCards=d.cards.filter(c=>{
       const info=DATA.cartas[c.n];
       return info&&info.roles&&info.roles.some(r=>selSit.roles.includes(r));
     });
 
-    // Análisis de mano seleccionada
     const selectedArr=[...hand];
     const readyCombos=[];
     const nearCombos=[];
@@ -430,12 +512,17 @@ function start(DATA){
               const info=DATA.cartas[c.n];
               const tip=cardTip(c.n,k);
               return `<div class="rec-item" style="--t:var(--${info.frame})">
-                <div class="rec-item-head">
-                  <div><b>${c.q}× ${esc(c.n)}</b> <span class="mono">${info.atk!==undefined?`ATK ${info.atk}/${info.def}`:esc(info.tipo)}</span></div>
-                  <button type="button" class="btn btn-sm" data-card="${esc(c.n)}" data-deck="${k}">Ver texto ES</button>
+                <div class="rec-row">
+                  ${thumbHtml(c.n,k,'rec-art')}
+                  <div class="rec-body">
+                    <div class="rec-item-head">
+                      <div><b>${c.q}× ${esc(c.n)}</b> <span class="mono">${info.atk!==undefined?`ATK ${info.atk}/${info.def}`:esc(info.tipo)}</span></div>
+                      <button type="button" class="btn btn-sm" data-card="${esc(c.n)}" data-deck="${k}">Ver texto ES</button>
+                    </div>
+                    <p>${esc(tip||info.efecto)}</p>
+                    ${info.ojo?`<div class="cojo"><b>Ojo:</b> ${esc(info.ojo)}</div>`:''}
+                  </div>
                 </div>
-                <p>${esc(tip||info.efecto)}</p>
-                ${info.ojo?`<div class="cojo"><b>Ojo:</b> ${esc(info.ojo)}</div>`:''}
               </div>`;
             }).join('')}
           </div>`:`<p class="note">Este mazo no tiene cartas dedicadas para esta situación: apoyate en tu plan principal.</p>`}
@@ -489,13 +576,18 @@ function start(DATA){
               ${handDetails.map(({n,info})=>{
                 const tip=cardTip(n,k);
                 return `<div class="rec-item" style="--t:var(--${info.frame})">
-                  <div class="rec-item-head">
-                    <div><b>${esc(n)}</b> · <span class="mono">${info.atk!==undefined?`Nv.${info.lvl} · ${info.atk}/${info.def}`:esc(info.tipo)}</span></div>
-                    <button type="button" class="btn btn-sm" data-card="${esc(n)}" data-deck="${k}">Ver texto ES</button>
+                  <div class="rec-row">
+                    ${thumbHtml(n,k,'rec-art')}
+                    <div class="rec-body">
+                      <div class="rec-item-head">
+                        <div><b>${esc(n)}</b> · <span class="mono">${info.atk!==undefined?`Nv.${info.lvl} · ${info.atk}/${info.def}`:esc(info.tipo)}</span></div>
+                        <button type="button" class="btn btn-sm" data-card="${esc(n)}" data-deck="${k}">Ver texto ES</button>
+                      </div>
+                      <p><b>Qué hace:</b> ${esc(info.efecto)}</p>
+                      ${tip?`<p class="ctip"><b>Consejo:</b> ${esc(tip)}</p>`:''}
+                      ${info.ojo?`<div class="cojo"><b>Ojo:</b> ${esc(info.ojo)}</div>`:''}
+                    </div>
                   </div>
-                  <p><b>Qué hace:</b> ${esc(info.efecto)}</p>
-                  ${tip?`<p class="ctip"><b>Consejo:</b> ${esc(tip)}</p>`:''}
-                  ${info.ojo?`<div class="cojo"><b>Ojo:</b> ${esc(info.ojo)}</div>`:''}
                 </div>`;
               }).join('')}
             </div>
@@ -537,7 +629,7 @@ function start(DATA){
     box.innerHTML=`
       <section class="gsec">
         <h3>Explicación de todas las cartas del mazo en español</h3>
-        <p class="note">Con estadísticas oficiales de YGOPRODeck para chequear rápido si tu carta física tiene texto roto, ATK mal impreso o errata.</p>
+        <p class="note">Con dibujo central y estadísticas oficiales. En las cartas que tienen arte alterno tocá <b>⇄</b> para elegir el dibujo igual al de tu carta física (se recuerda en este navegador).</p>
         <div class="search">
           <input id="gc-q" type="search" value="${esc(cardFilterState.q)}" placeholder="Buscar por nombre, efecto o palabra (ej. reborn, destruir, dragón...)" aria-label="Buscar carta del mazo">
         </div>
@@ -574,17 +666,25 @@ function start(DATA){
         const info=DATA.cartas[c.n];
         const tip=cardTip(c.n,k);
         return `<article class="ccard" style="--t:var(--${info.frame})">
-          <div class="ccard-head">
-            <div class="ccard-name">${esc(c.n)}</div>
-            <span class="ccard-qty">${c.q}×${c.part==='extra'?' · Extra':''}</span>
+          <div class="ccard-top">
+            <div class="ccard-art-col">
+              ${thumbHtml(c.n,k,'ccard-art')}
+              ${artSwitchBtn(c.n)}
+            </div>
+            <div class="ccard-meta">
+              <div class="ccard-head">
+                <div class="ccard-name">${esc(c.n)}</div>
+                <span class="ccard-qty">${c.q}×${c.part==='extra'?' · Extra':''}</span>
+              </div>
+              ${cardStatsLine(info)}
+            </div>
           </div>
-          ${cardStatsLine(info)}
           ${info.mat?`<div class="cmat">Materiales: ${esc(info.mat)}</div>`:''}
           <p class="cefecto">${esc(info.efecto)}</p>
           ${info.ojo?`<div class="cojo"><b>Ojo / Errata:</b> ${esc(info.ojo)}</div>`:''}
           ${tip?`<p class="ctip"><b>Tip:</b> ${esc(tip)}</p>`:''}
           <div class="ccard-foot">
-            <button type="button" class="btn btn-sm" data-card="${esc(c.n)}" data-deck="${k}">Ver imagen y ficha</button>
+            <button type="button" class="btn btn-sm" data-card="${esc(c.n)}" data-deck="${k}">Ampliar ficha</button>
             <a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a>
           </div>
         </article>`;
@@ -650,6 +750,193 @@ function start(DATA){
     });
   }
 
+  // ===== Vista: Cómo jugar (Reglas básicas · Era Clásica / GX) =====
+  function renderRules(){
+    const v=document.getElementById('view');
+    v.style.setProperty('--k','var(--e)');
+
+    const chips=names=>`<div class="cchips">${names.map(n=>cardChip(n,'')).join('')}</div>`;
+    v.innerHTML=`
+      <div class="band">
+        <div>
+          <div class="eyebrow">Manual rápido para la mesa · Era Clásica / GX</div>
+          <h2>Cómo jugar</h2>
+          <p class="lede">Todo lo esencial para jugar sin trabarse: fases del turno, quién levanta carta, tipos de invocación, magias rápidas, trampas continuas, qué significa dirigir o proteger y los acuerdos de la casa.</p>
+        </div>
+        <div class="band-actions">
+          <button type="button" class="btn btn-accent" id="rules-to-guide">Elegir mi mazo →</button>
+        </div>
+      </div>
+      <div class="rjumps">
+        <button type="button" class="rjump" data-jump="r-inicio">Inicio y Turno 1</button>
+        <button type="button" class="rjump" data-jump="r-fases">Fases del turno</button>
+        <button type="button" class="rjump" data-jump="r-invocar">Invocaciones</button>
+        <button type="button" class="rjump" data-jump="r-magias">Magias y Trampas</button>
+        <button type="button" class="rjump" data-jump="r-dirigir">Dirigir (Target)</button>
+        <button type="button" class="rjump" data-jump="r-proteger">Proteger y zonas</button>
+        <button type="button" class="rjump" data-jump="r-cadenas">Cadenas</button>
+        <button type="button" class="rjump" data-jump="r-casa">Reglas de la casa</button>
+      </div>
+      <div class="gbody">
+        <section class="gsec" id="r-inicio">
+          <h3>Arranque del duelo (reglas de la era clásica / GX)</h3>
+          <div class="rquick">
+            <div class="rstat"><b>8000 LP</b><span>Cada jugador arranca con 8000 Puntos de Vida. Gana quien deje al rival en 0 (o junte Exodia / deje al rival sin cartas para robar).</span></div>
+            <div class="rstat"><b>5 cartas iniciales</b><span>Mezclás, cortás y robás 5. El Extra Deck (Fusiones) va aparte boca abajo.</span></div>
+            <div class="rstat"><b>Turno 1: SÍ levanta · NO ataca</b><span>Quien empieza roba su 6.ª carta en su Draw Phase, pero no tiene Battle Phase ese turno.</span></div>
+            <div class="rstat"><b>Máximo 6 en mano</b><span>Al final de TU turno, si tenés más de 6 cartas en mano, descartás hasta quedar en 6 (salvo con Infinite Cards).</span></div>
+          </div>
+          <div class="rcallout">
+            <b>¿Por qué acá el que empieza SÍ roba carta (y no usamos la regla actual)?</b>
+            <p>En el Yu-Gi-Oh! moderno (desde 2014) el jugador 1 no levanta carta porque con combos de 1 sola carta arma 5 negaciones en el primer turno. En <b>esta carpeta (era clásica / GX)</b>, abrir primero suele ser bajar 1 monstruo de nivel 4 y colocar 1 trampa sin poder pegar. El segundo jugador ya tiene ventaja natural porque ve tu mesa, puede responder con <i>Dark Hole</i>, <i>Fissure</i> o <i>Change of Heart</i> y <b>es el primero en atacar</b>. Por eso la regla clásica (robar 6 en Turno 1 sin atacar) deja los 8 mazos mucho más parejos y evita que los mazos de tributos o fusiones se traben al arrancar.</p>
+            <p><i>Nota práctica:</i> para evitar enredos viejos, jugamos <b>sin prioridad de ignición</b> (si bajás un monstruo con efecto activable como Exiled Force o BLS, el rival puede responder con Bottomless Trap Hole antes de que actives el efecto).</p>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-fases">
+          <h3>Las 6 fases de cada turno (en orden)</h3>
+          <div class="flow">
+            <div class="flow-step">
+              <b>1 · Draw Phase (Robo)</b>
+              <p>Levantás 1 carta de arriba de tu mazo. (También el que empieza en el Turno 1). Si tenés que robar y no te quedan cartas en el mazo, perdés.</p>
+            </div>
+            <div class="flow-step">
+              <b>2 · Standby Phase (Espera)</b>
+              <p>Se resuelven efectos de mantenimiento o espera antes de jugar.</p>
+              ${chips(['Messenger of Peace','Destiny HERO - Fear Monger','Sinister Serpent','Destiny HERO - Dogma'])}
+            </div>
+            <div class="flow-step">
+              <b>3 · Main Phase 1 (Principal 1)</b>
+              <p>Tu momento fuerte: <b>1 Invocación Normal / Sacrificio / Colocación</b>, Invocaciones Especiales ilimitadas, activar Magias, colocar Trampas boca abajo y cambiar la posición de monstruos que ya estaban desde el turno anterior.</p>
+            </div>
+            <div class="flow-step">
+              <b>4 · Battle Phase (Batalla)</b>
+              <p>Atacás con tus monstruos en Ataque (cada uno ataca 1 vez, salvo efectos como Mataza). <b>Se saltea en el Turno 1 del duelo.</b></p>
+              <p><i>Ataque vs. Ataque:</i> muere el menor ATK y la diferencia va a los LP. <i>Ataque vs. Defensa:</i> si tu ATK supera su DEF muere sin daño a LP (salvo daño perforante como Ancient Gear Golem o Spear Dragon).</p>
+            </div>
+            <div class="flow-step">
+              <b>5 · Main Phase 2 (Principal 2)</b>
+              <p>Después de pelear podés seguir bajando Magias, colocando Trampas, haciendo Invocaciones Especiales o tu Invocación Normal si todavía no la usaste. No podés cambiar la posición de un monstruo que ya atacó.</p>
+            </div>
+            <div class="flow-step">
+              <b>6 · End Phase (Final)</b>
+              <p>Terminan efectos de "hasta el final del turno" y se disparan cierres. Si tenés más de 6 cartas en mano, descartás el sobrante.</p>
+              ${chips(['Change of Heart','Interdimensional Matter Transporter','Elemental HERO Aqua Neos','Mystic Swordsman LV2'])}
+            </div>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-invocar">
+          <h3>Tipos de Invocación</h3>
+          <div class="tbl">
+            <table class="rtbl">
+              <tr><th>Tipo</th><th>Cómo se hace</th><th>¿Gasta tu Normal?</th></tr>
+              <tr><td><b>Invocación Normal</b></td><td>Monstruo de <b>Nivel 1 a 4</b> desde tu mano en <b>Ataque boca arriba</b>.</td><td>Sí (1 por turno)</td></tr>
+              <tr><td><b>Por Sacrificio (Tributo)</b></td><td><b>Nivel 5 o 6</b> pide 1 sacrificio; <b>Nivel 7 o más</b> pide 2 sacrificios (mandás tus monstruos del campo al cementerio).</td><td>Sí (cuenta como tu Normal)</td></tr>
+              <tr><td><b>Colocar boca abajo (Set)</b></td><td>Bajás un monstruo en <b>Defensa boca abajo</b> (si es Nivel 5+ igual pide tributos).</td><td>Sí (cuenta como tu Normal)</td></tr>
+              <tr><td><b>Invocación por Volteo (Flip)</b></td><td>En tu Main Phase das vuelta boca arriba (en Ataque) un monstruo tuyo que ya estaba boca abajo desde un turno anterior. Activa su efecto <b>FLIP</b>.</td><td>No (es cambio de posición)</td></tr>
+              <tr><td><b>Invocación Especial</b></td><td>Por efecto de carta (<i>Monster Reborn</i>, <i>Polymerization</i>, <i>BLS</i>, <i>Marauding Captain</i>, fusiones XYZ). Se puede hacer <b>las veces que puedas</b> en el turno.</td><td><b>No</b></td></tr>
+            </table>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-magias">
+          <h3>Magias y Trampas: velocidades y cuándo se juegan</h3>
+          <div class="gboxes">
+            <div class="gbox">
+              <h4>Magias Normales, Continuas, Equipo y Campo</h4>
+              <p>Se juegan <b>solo en tu Main Phase 1 o 2</b>. Las <b>Normales</b> hacen su efecto y van al cementerio. Las <b>Continuas</b> (<i>Level Limit - Area B</i>, <i>Messenger of Peace</i>), de <b>Equipo</b> (<i>United We Stand</i>, <i>Snatch Steal</i>) y de <b>Campo</b> (<i>Harpies' Hunting Ground</i>) quedan boca arriba en mesa.</p>
+            </div>
+            <div class="gbox tint">
+              <h4>Magias de Juego Rápido (ícono de rayo ⚡)</h4>
+              <p>Son las más flexibles: en <b>tu turno</b> podés activarlas directo desde la mano en cualquier fase (¡incluso en tu Battle Phase!). Si las <b>colocás boca abajo</b>, funcionan como una Trampa: no podés usarlas ese mismo turno, pero sí responder en el <b>turno del rival</b>.</p>
+              ${chips(['Mystical Space Typhoon','Magical Dimension','Scapegoat','Rush Recklessly','Graceful Dice','Ring of Defense','Bubble Shuffle'])}
+            </div>
+            <div class="gbox">
+              <h4>Trampas Normales y Continuas</h4>
+              <p><b>SIEMPRE</b> se colocan boca abajo en tu turno y recién pueden activarse a partir del turno siguiente (en el turno rival o en tu próximo turno). Las <b>Continuas</b> (<i>Call of the Haunted</i>, <i>Gravity Bind</i>, <i>Ultimate Offering</i>, <i>Solemn Wishes</i>) permanecen en campo mientras estén activas.</p>
+            </div>
+            <div class="gbox">
+              <h4>Regla de oro: destruir NO es negar (MST)</h4>
+              <p>Si el rival activa una Magia o Trampa <b>Normal</b> (como <i>Dark Hole</i>, <i>Monster Reborn</i> o <i>Magic Cylinder</i>) y vos le tirás <i>Mystical Space Typhoon</i> o <i>Dust Tornado</i>, <b>NO la negás</b>: igual resuelve su efecto.</p>
+              <p>En cambio, si destruís en cadena una carta <b>Continua, de Equipo o de Campo</b> (como <i>Call of the Haunted</i>, <i>Snatch Steal</i> o <i>Swords of Revealing Light</i>), como necesita quedar en mesa para funcionar, <b>su efecto NO se aplica</b>.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-dirigir">
+          <h3>¿Qué significa "Dirigir" (seleccionar objetivo / Target)?</h3>
+          <p class="glead">Una carta <b>dirige</b> cuando al activarla tenés que señalar con el dedo una carta puntual ("elegí 1 monstruo..."). Si afecta a todo el campo o elige automáticamente por una condición ("el de menor ATK", "todos los monstruos"), <b>NO dirige</b>. En tus mazos esto es clave por <b>Lord of D.</b> (protege Dragones solo contra efectos que dirigen) y <b>Spirit Reaper</b> (se autodestruye apenas un efecto lo dirige).</p>
+          <div class="target-grid">
+            <div class="target-box yes">
+              <h4>SÍ dirigen (Lord of D. los frena · matan a Spirit Reaper)</h4>
+              <p>Señalás una carta concreta al activarla:</p>
+              ${chips(['Sakuretsu Armor','Magic Cylinder','Compulsory Evacuation Device','Snatch Steal','Change of Heart','Trap Hole','Raigeki Break','Tribute to the Doomed','Spellbinding Circle','Rush Recklessly'])}
+            </div>
+            <div class="target-box no">
+              <h4>NO dirigen (atraviesan Lord of D.!)</h4>
+              <p>Afectan a varios o eligen al resolverse sin señalar antes:</p>
+              ${chips(['Dark Hole','Fissure','Torrential Tribute','Bottomless Trap Hole','Hammer Shot','Dimension Wall','Heavy Storm','Magical Dimension','Time Wizard','Ceasefire'])}
+            </div>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-proteger">
+          <h3>Proteger ataques, indestructibles y zonas</h3>
+          <div class="gboxes">
+            <div class="gbox">
+              <h4>"No puede ser destruido en batalla"</h4>
+              <p>Cartas como <b>Marshmallon</b>, <b>Spirit Reaper</b>, <b>Phoenix Enforcer</b> o <b>Gyroid</b> no mueren por golpes de monstruos, PERO:</p>
+              <p>• <b>Sí mueren por efectos</b> (<i>Fissure</i>, <i>Dark Hole</i>, <i>Exiled Force</i>, <i>Bottomless</i>, <i>Raigeki Break</i>).</p>
+              <p>• Si están en Posición de Ataque, <b>el daño de batalla igual te entra</b> salvo que la carta diga lo contrario.</p>
+              ${chips(['Marshmallon','Spirit Reaper','Elemental HERO Phoenix Enforcer','Gyroid'])}
+            </div>
+            <div class="gbox">
+              <h4>Frenar ataques vs. "Guardaespaldas"</h4>
+              <p>• <b>Frenar daño/ataque:</b> <i>Waboku</i> evita daño y destrucción en batalla todo el turno; <i>Kuriboh</i> evita el daño de 1 combate desde la mano (¡funciona hasta contra Ancient Gear Golem!); <i>Threatening Roar</i> impide declarar ataques (activala <b>antes</b> de que ataque!).</p>
+              <p>• <b>Guardaespaldas:</b> <i>Marauding Captain</i>, <i>Amazoness Tiger</i> y <i>Magician's Valkyria</i> obligan al rival a atacarles a ellos primero. Si tenés <b>2 Marauding Captain</b> juntos, el rival no puede atacar a ningún Guerrero.</p>
+              ${chips(['Waboku','Kuriboh','Threatening Roar','Marauding Captain','Amazoness Tiger','Staunch Defender'])}
+            </div>
+            <div class="gbox">
+              <h4>Destruir vs. Desterrar vs. Devolver a la mano</h4>
+              <p>• <b>Destruir:</b> va al Cementerio (puede volver con <i>Monster Reborn</i> si no tiene restricción).</p>
+              <p>• <b>Desterrar (Banish):</b> sale fuera del juego (<i>Bottomless Trap Hole</i>, <i>D.D. Warrior</i>, <i>BLS</i>, <i>Nobleman of Crossout</i>). No se puede revivir con <i>Monster Reborn</i>.</p>
+              <p>• <b>Devolver a la mano:</b> (<i>Compulsory</i>, <i>Wall of Illusion</i>) si era un Monstruo de Fusión, vuelve directo al <b>Extra Deck</b>!</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-cadenas">
+          <h3>Cadenas: cuando respondés a una carta</h3>
+          <div class="chain-demo">
+            <p>Cuando un jugador activa una carta y el otro responde con una Trampa o Magia de Juego Rápido, se forma una <b>Cadena</b>. <b>Siempre se resuelve al revés: lo último que se activó pasa primero.</b></p>
+            <ol>
+              <li><b>Ejemplo 1:</b> Atacás con Blue-Eyes → rival activa <b>Magic Cylinder</b> (Cadena 1) → vos respondés con <b>Ring of Defense</b> (Cadena 2). Se resuelve primero Ring of Defense y el daño de Magic Cylinder queda en 0.</li>
+              <li><b>Ejemplo 2:</b> Rival activa <b>Heavy Storm</b> (Cadena 1) → vos encadenás tu <b>Jar of Greed</b> o <b>Waboku</b> boca abajo (Cadena 2). Primero robás la carta / activás la protección de Waboku, y recién después Heavy Storm limpia la mesa.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="gsec" id="r-casa">
+          <h3>Acuerdos rápidos antes de empezar (Reglas de la casa)</h3>
+          <p class="note">Como varias cartas son clásicas/fake y tuvieron erratas oficiales años después, conviene acordar estos 5 puntos en 30 segundos antes de mezclar:</p>
+          <ul class="rules-list">
+            <li><b>Card of Sanctity (Exodia):</b> en el anime (y como se pensó el mazo) ambos roban hasta tener 6 cartas. En la carta oficial actual destierras todo tu campo y mano para robar 2. Definan cuál usan antes de empezar.</li>
+            <li><b>Sinister Serpent (Exodia):</b> clásica de la era GX (vuelve a la mano en cada Standby Phase infinitamente) vs. errata moderna (vuelve una vez y se destierra al turno siguiente).</li>
+            <li><b>Sangan y Witch of the Black Forest:</b> clásica GX (podés usar la carta buscada en el mismo turno) vs. errata moderna (no podés activarla ese turno — igual si buscás la 5.ª pieza de Exodia ganás al instante!).</li>
+            <li><b>Re-Fusion (HEROs):</b> oficialmente Phoenix Enforcer y Mariner solo entran por Fusión y no reviven con Re-Fusion; en casual pueden permitirlo si quieren darle una mano a HEROs.</li>
+            <li><b>Polymerization compartida:</b> si juegan entre sí Magos, HEROs o Dragones de Joey, uno se queda la Polymerization física y el otro la reemplaza por un <b>Kuriboh</b> de repuesto.</li>
+          </ul>
+        </section>
+      </div>`;
+
+    document.getElementById('rules-to-guide').onclick=()=>{tab='guia';syncHash();render()};
+    v.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{
+      const el=document.getElementById(b.dataset.jump);
+      if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  }
+
   // ===== Vista original: Lista / Carpeta de cada mazo =====
   function deckText(k){
     const d=DATA.decks[k];let s=d.name+'\n';
@@ -666,7 +953,7 @@ function start(DATA){
     let groups='';
     for(const[t,l]of TYPES){const cs=d.cards.filter(c=>c.t===t);if(!cs.length)continue;
       groups+=`<div class="group" style="--t:var(--${t})"><h4><span class="sw"></span>${l} <small>${cs.reduce((s,c)=>s+c.q,0)}</small></h4><div class="rows">`+
-      cs.map(c=>{const id='ck-'+k+'-'+c.n.replace(/[^a-z0-9]/gi,'');return `<div class="row${st[c.n]?' done':''}"><input type="checkbox" id="${id}" data-n="${esc(c.n)}" ${st[c.n]?'checked':''} aria-label="Separada: ${esc(c.n)}"><span class="qty">${c.q}×</span><label for="${id}"><div class="nm">${esc(c.n)}</div>${c.b?`<span class="loan">Préstamo de ${esc(DATA.decks[c.b].name)}</span>`:''}${c.nw&&!['G','H'].includes(k)?`<span class="newtag">Nueva en el mazo</span>`:''}<div class="pr">${stock(c,k)}</div></label>${links(c,k)}</div>`}).join('')+`</div></div>`}
+      cs.map(c=>{const id='ck-'+k+'-'+c.n.replace(/[^a-z0-9]/gi,'');return `<div class="row${st[c.n]?' done':''}"><input type="checkbox" id="${id}" data-n="${esc(c.n)}" ${st[c.n]?'checked':''} aria-label="Separada: ${esc(c.n)}"><span class="qty">${c.q}×</span><div class="row-art">${thumbHtml(c.n,k,'mini-art')}<label for="${id}"><div class="nm">${esc(c.n)}</div>${c.b?`<span class="loan">Préstamo de ${esc(DATA.decks[c.b].name)}</span>`:''}${c.nw&&!['G','H'].includes(k)?`<span class="newtag">Nueva en el mazo</span>`:''}<div class="pr">${stock(c,k)}</div></label></div>${links(c,k)}</div>`}).join('')+`</div></div>`}
     v.innerHTML=`<div class="band"><div><div class="eyebrow">${esc(d.sub)}</div><h2>${esc(d.name)}</h2><div class="band-actions"><span class="lvl">Nivel de poder: ${esc(d.lvl)}</span><button type="button" class="btn btn-accent" id="open-guide">Abrir guía de juego →</button></div></div>
      <div class="counts"><div><b>${mon+sp+tr}</b><span>Main</span></div><div><b>${mon}</b><span>Monstruos</span></div><div><b>${sp}</b><span>Magias</span></div><div><b>${tr}</b><span>Trampas</span></div><div><b>${sum(extra,()=>1)}</b><span>Extra</span></div></div></div>
      <div class="cols"><div class="main">
@@ -699,7 +986,7 @@ function start(DATA){
       let r=DATA.col.filter(c=>(!s||c.n.toLowerCase().includes(s))&&(fv==='all'||(fv==='new'?c.dl>0:fv==='free'?c.w.reduce((a,b)=>a+(b[2]?0:b[1]),0)<c.own:c.w.some(w=>w[0]===fv))));
       document.getElementById('cnt').textContent=r.length+' resultados'+(r.length>200?' (mostrando 200)':'');
       document.getElementById('res').innerHTML=r.slice(0,200).map(c=>{const u=c.w.reduce((a,b)=>a+(b[2]?0:b[1]),0);
-        return `<div class="row crow"><div><div class="nm">${esc(c.n)}${c.dl>0?` <span class="newtag">+${c.dl} nuevas</span>`:''}</div><div class="pr"><span class="stock">${c.own} ${c.own===1?'copia':'copias'}</span></div></div><div class="use">${c.w.map(([k,n,b])=>`<span class="pill" style="--k:${KCOL[k]}">${esc(SHORT[k])} ×${n}${b?' (prestada)':''}</span>`).join('')}${u<c.own?`<span class="pill free">libres ×${c.own-u}</span>`:''}</div>${links(c,'')}</div>`}).join('')};
+        return `<div class="row crow"><div class="row-art">${thumbHtml(c.n,'','mini-art')}<div><div class="nm">${esc(c.n)}${c.dl>0?` <span class="newtag">+${c.dl} nuevas</span>`:''}</div><div class="pr"><span class="stock">${c.own} ${c.own===1?'copia':'copias'}</span></div></div></div><div class="use">${c.w.map(([k,n,b])=>`<span class="pill" style="--k:${KCOL[k]}">${esc(SHORT[k])} ×${n}${b?' (prestada)':''}</span>`).join('')}${u<c.own?`<span class="pill free">libres ×${c.own-u}</span>`:''}</div>${links(c,'')}</div>`}).join('')};
     q.oninput=draw;f.onchange=draw;draw();
   }
 
@@ -739,6 +1026,7 @@ function start(DATA){
   function render(){
     renderTabs();
     if(tab==='guia')renderGuide();
+    else if(tab==='reglas')renderRules();
     else if(tab==='col')renderCol();
     else if(tab==='ana')renderAna();
     else renderDeck(tab);

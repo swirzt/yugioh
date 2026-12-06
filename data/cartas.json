@@ -15,7 +15,10 @@
       "raza": "Guerrero",
       "atk": 1400,
       "def": 1000,
-      "ojo": "Podés sacrificarla a ella misma como uno de los 2 monstruos, y el efecto se puede activar más de una vez por turno si tenés más monstruos."
+      "ojo": "Podés sacrificarla a ella misma como uno de los 2 monstruos, y el efecto se puede activar más de una vez por turno si tenés más monstruos.",
+      "artes": [
+        "91869203"
+      ]
     },
     "Amazoness Blowpiper": {
       "id": "73574678",
@@ -31,7 +34,10 @@
       "atr": "TIERRA",
       "raza": "Guerrero",
       "atk": 800,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "73574678"
+      ]
     },
     "Amazoness Fighter": {
       "id": "55821894",
@@ -48,7 +54,10 @@
       "raza": "Guerrero",
       "atk": 1500,
       "def": 1300,
-      "ojo": "Aunque no recibís daño, ella SÍ se destruye en batalla si choca contra un monstruo con más ATK."
+      "ojo": "Aunque no recibís daño, ella SÍ se destruye en batalla si choca contra un monstruo con más ATK.",
+      "artes": [
+        "55821894"
+      ]
     },
     "Amazoness Paladin": {
       "id": "47480070",
@@ -64,7 +73,10 @@
       "atr": "TIERRA",
       "raza": "Guerrero",
       "atk": 1700,
-      "def": 300
+      "def": 300,
+      "artes": [
+        "47480070"
+      ]
     },
     "Amazoness Swords Woman": {
       "id": "94004268",
@@ -82,7 +94,10 @@
       "raza": "Guerrero",
       "atk": 1500,
       "def": 1600,
-      "ojo": "No impide que ella se destruya en batalla, pero convierte a los monstruos gigantes del rival en un problema para él."
+      "ojo": "No impide que ella se destruya en batalla, pero convierte a los monstruos gigantes del rival en un problema para él.",
+      "artes": [
+        "94004268"
+      ]
     },
     "Amazoness Tiger": {
       "id": "10979723",
@@ -100,7 +115,10 @@
       "raza": "Bestia",
       "atk": 1100,
       "def": 1500,
-      "ojo": "Se cuenta a sí misma porque su nombre incluye 'Amazoness'. Con 1 sola en campo ya tiene 1500 ATK."
+      "ojo": "Se cuenta a sí misma porque su nombre incluye 'Amazoness'. Con 1 sola en campo ya tiene 1500 ATK.",
+      "artes": [
+        "10979723"
+      ]
     },
     "Ancient Gear": {
       "id": "31557782",
@@ -116,7 +134,10 @@
       "raza": "Máquina",
       "atk": 100,
       "def": 800,
-      "ojo": "Su efecto solo funciona si controlás otra carta llamada exactamente 'Ancient Gear' (no sirve con Golem o Soldier)."
+      "ojo": "Su efecto solo funciona si controlás otra carta llamada exactamente 'Ancient Gear' (no sirve con Golem o Soldier).",
+      "artes": [
+        "31557782"
+      ]
     },
     "Ancient Gear Beast": {
       "id": "10509340",
@@ -133,7 +154,10 @@
       "raza": "Máquina",
       "atk": 2000,
       "def": 2000,
-      "ojo": "No se puede revivir con Monster Reborn. Solo entra por Invocación por Sacrificio (1 tributo o con Ancient Gear Castle)."
+      "ojo": "No se puede revivir con Monster Reborn. Solo entra por Invocación por Sacrificio (1 tributo o con Ancient Gear Castle).",
+      "artes": [
+        "10509340"
+      ]
     },
     "Ancient Gear Castle": {
       "id": "92001300",
@@ -145,7 +169,10 @@
         "boost"
       ],
       "tipo": "Magia Continua",
-      "ojo": "Los contadores se juntan también con las Invocaciones Normales/Colocaciones del RIVAL, no solo las tuyas."
+      "ojo": "Los contadores se juntan también con las Invocaciones Normales/Colocaciones del RIVAL, no solo las tuyas.",
+      "artes": [
+        "92001300"
+      ]
     },
     "Ancient Gear Engineer": {
       "id": "1953925",
@@ -160,7 +187,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1500,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "1953925"
+      ]
     },
     "Ancient Gear Golem": {
       "id": "83104731",
@@ -176,7 +206,10 @@
       "raza": "Máquina",
       "atk": 3000,
       "def": 3000,
-      "ojo": "NO se puede revivir con Monster Reborn! Si cae al cementerio, recuperalo a la mano con Monster Reincarnation para volver a tributarlo."
+      "ojo": "NO se puede revivir con Monster Reborn! Si cae al cementerio, recuperalo a la mano con Monster Reincarnation para volver a tributarlo.",
+      "artes": [
+        "83104731"
+      ]
     },
     "Ancient Gear Soldier": {
       "id": "56094445",
@@ -191,7 +224,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1300,
-      "def": 1300
+      "def": 1300,
+      "artes": [
+        "56094445"
+      ]
     },
     "Battle Ox": {
       "id": "5053103",
@@ -206,7 +242,10 @@
       "atr": "TIERRA",
       "raza": "Guerrero-Bestia",
       "atk": 1700,
-      "def": 1000
+      "def": 1000,
+      "artes": [
+        "5053103"
+      ]
     },
     "Black Dragon's Chick": {
       "id": "36262024",
@@ -223,7 +262,10 @@
       "raza": "Dragón",
       "atk": 800,
       "def": 500,
-      "ojo": "Tiene que estar boca arriba en el campo para activar su efecto (no se descarta de la mano)."
+      "ojo": "Tiene que estar boca arriba en el campo para activar su efecto (no se descarta de la mano).",
+      "artes": [
+        "36262024"
+      ]
     },
     "Black Luster Soldier - Envoy of the Beginning": {
       "id": "72989439",
@@ -241,7 +283,10 @@
       "raza": "Guerrero",
       "atk": 3000,
       "def": 2500,
-      "ojo": "Los materiales (1 LUZ y 1 OSCURIDAD) se destierran del CEMENTERIO, no del campo ni de la mano. Una vez invocado bien, sí se puede revivir después con Monster Reborn."
+      "ojo": "Los materiales (1 LUZ y 1 OSCURIDAD) se destierran del CEMENTERIO, no del campo ni de la mano. Una vez invocado bien, sí se puede revivir después con Monster Reborn.",
+      "artes": [
+        "72989439"
+      ]
     },
     "Black Skull Dragon": {
       "id": "11901678",
@@ -258,10 +303,13 @@
       "raza": "Dragón",
       "atk": 3200,
       "def": 2500,
-      "mat": "Summoned Skull + Red-Eyes Black Dragon"
+      "mat": "Summoned Skull + Red-Eyes Black Dragon",
+      "artes": [
+        "11901678"
+      ]
     },
     "Blue-Eyes Ultimate Dragon": {
-      "id": "23995348",
+      "id": "23995346",
       "frame": "fusion",
       "efecto": "Monstruo de Fusión sin efecto adicional (4500 ATK / 3800 DEF). El monstruo con más ATK de toda la carpeta.",
       "tip": "En Kaiba no usás Polymerization: juntá los 3 Blue-Eyes en cementerio o campo y bajalo de una con Dragon's Mirror!",
@@ -275,10 +323,15 @@
       "raza": "Dragón",
       "atk": 4500,
       "def": 3800,
-      "mat": "Blue-Eyes White Dragon ×3"
+      "mat": "Blue-Eyes White Dragon ×3",
+      "artes": [
+        "23995346",
+        "23995348",
+        "23995347"
+      ]
     },
     "Blue-Eyes White Dragon": {
-      "id": "89631144",
+      "id": "89631139",
       "frame": "normal",
       "efecto": "Monstruo Normal (sin efecto). 3000 ATK / 2500 DEF, Nivel 8 (pide 2 tributos).",
       "tip": "No te apures a tributar dos monstruos si el rival tiene trampas. Muchas veces rinde más descartarlo con Card Destruction y revivirlo con Monster Reborn, Premature Burial o Call of the Haunted.",
@@ -291,7 +344,17 @@
       "atr": "LUZ",
       "raza": "Dragón",
       "atk": 3000,
-      "def": 2500
+      "def": 2500,
+      "artes": [
+        "89631139",
+        "89631144",
+        "89631140",
+        "89631141",
+        "89631142",
+        "89631143",
+        "89631145",
+        "89631146"
+      ]
     },
     "Bottomless Trap Hole": {
       "id": "29401950",
@@ -303,7 +366,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "No selecciona objetivo (pasa por encima de Lord of D.!). Si el monstruo tiene menos de 1500 ATK, no podés activarla."
+      "ojo": "No selecciona objetivo (pasa por encima de Lord of D.!). Si el monstruo tiene menos de 1500 ATK, no podés activarla.",
+      "artes": [
+        "29401950"
+      ]
     },
     "Bubble Shuffle": {
       "id": "61968753",
@@ -315,10 +381,13 @@
         "defensa"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "Ambos monstruos tienen que estar boca arriba en Posición de ATAQUE para poder activarla."
+      "ojo": "Ambos monstruos tienen que estar boca arriba en Posición de ATAQUE para poder activarla.",
+      "artes": [
+        "61968753"
+      ]
     },
     "Buster Blader": {
-      "id": "78193832",
+      "id": "78193831",
       "frame": "effect",
       "efecto": "Gana 500 ATK por cada monstruo tipo Dragón en el campo y en el cementerio del rival.",
       "tip": "Contra Dragones de Kaiba o Dragones de Joey es un monstruo imparable (fácil pasa los 4000 ATK). Además es material de Dark Paladin.",
@@ -332,7 +401,11 @@
       "raza": "Guerrero",
       "atk": 2600,
       "def": 2300,
-      "ojo": "Solo cuenta los Dragones del RIVAL (en campo y cementerio). En cambio Dark Paladin cuenta los Dragones de ambos jugadores."
+      "ojo": "Solo cuenta los Dragones del RIVAL (en campo y cementerio). En cambio Dark Paladin cuenta los Dragones de ambos jugadores.",
+      "artes": [
+        "78193831",
+        "78193832"
+      ]
     },
     "Call of the Haunted": {
       "id": "97077563",
@@ -345,7 +418,10 @@
         "combo"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (como Ancient Gear Golem) ni fusiones XYZ."
+      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (como Ancient Gear Golem) ni fusiones XYZ.",
+      "artes": [
+        "97077563"
+      ]
     },
     "Card Destruction": {
       "id": "72892473",
@@ -357,7 +433,10 @@
         "cementerio"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Si tu mano tiene 0 cartas además de esta, no podés activarla (al menos un jugador tiene que poder descartar 1 carta)."
+      "ojo": "Si tu mano tiene 0 cartas además de esta, no podés activarla (al menos un jugador tiene que poder descartar 1 carta).",
+      "artes": [
+        "72892473"
+      ]
     },
     "Card of Sanctity": {
       "id": "42664989",
@@ -369,7 +448,10 @@
         "combo"
       ],
       "tipo": "Magia Normal",
-      "ojo": "¡MUY IMPORTANTE! Las cartas fake suelen tener texto roto o el efecto del anime ('ambos roban hasta 6'). La carta oficial de Konami destierra todo tu campo y mano para robar solo 2. Definan antes de empezar cuál usan!"
+      "ojo": "¡MUY IMPORTANTE! Las cartas fake suelen tener texto roto o el efecto del anime ('ambos roban hasta 6'). La carta oficial de Konami destierra todo tu campo y mano para robar solo 2. Definan antes de empezar cuál usan!",
+      "artes": [
+        "42664989"
+      ]
     },
     "Ceasefire": {
       "id": "36468556",
@@ -381,7 +463,10 @@
         "remocion"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Para activarla tiene que haber al menos 1 monstruo boca abajo O 1 Monstruo de Efecto en el campo."
+      "ojo": "Para activarla tiene que haber al menos 1 monstruo boca abajo O 1 Monstruo de Efecto en el campo.",
+      "artes": [
+        "36468556"
+      ]
     },
     "Chain Destruction": {
       "id": "1248895",
@@ -392,7 +477,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Ojo: NO destruye al monstruo que acaba de entrar al campo, solo limpia sus copias del mazo y la mano del rival."
+      "ojo": "Ojo: NO destruye al monstruo que acaba de entrar al campo, solo limpia sus copias del mazo y la mano del rival.",
+      "artes": [
+        "1248895"
+      ]
     },
     "Change of Heart": {
       "id": "4031928",
@@ -405,7 +493,10 @@
         "combo"
       ],
       "tipo": "Magia Normal",
-      "ojo": "El monstruo vuelve al rival al final del turno solo si sigue en el campo. Si lo sacrificás o lo fusionás, se va al cementerio del rival."
+      "ojo": "El monstruo vuelve al rival al final del turno solo si sigue en el campo. Si lo sacrificás o lo fusionás, se va al cementerio del rival.",
+      "artes": [
+        "4031928"
+      ]
     },
     "Chaos Sorcerer": {
       "id": "9596126",
@@ -423,7 +514,10 @@
       "raza": "Lanzador de Conjuros",
       "atk": 2300,
       "def": 2000,
-      "ojo": "Solo puede desterrar monstruos BOCA ARRIBA, y el turno que usa el efecto no puede atacar."
+      "ojo": "Solo puede desterrar monstruos BOCA ARRIBA, y el turno que usa el efecto no puede atacar.",
+      "artes": [
+        "9596126"
+      ]
     },
     "Compulsory Evacuation Device": {
       "id": "94192409",
@@ -435,7 +529,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Si se la tirás a una Fusión (como Dark Paladin, XYZ o Phoenix Enforcer), vuelve al Extra Deck en vez de a la mano."
+      "ojo": "Si se la tirás a una Fusión (como Dark Paladin, XYZ o Phoenix Enforcer), vuelve al Extra Deck en vez de a la mano.",
+      "artes": [
+        "94192409"
+      ]
     },
     "Curse of Dragon": {
       "id": "28279543",
@@ -450,7 +547,10 @@
       "atr": "OSCURIDAD",
       "raza": "Dragón",
       "atk": 2000,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "28279543"
+      ]
     },
     "Cyber Gymnast": {
       "id": "76763417",
@@ -467,7 +567,10 @@
       "raza": "Guerrero",
       "atk": 800,
       "def": 1800,
-      "ojo": "Solo destruye monstruos en Posición de ATAQUE boca arriba."
+      "ojo": "Solo destruye monstruos en Posición de ATAQUE boca arriba.",
+      "artes": [
+        "76763417"
+      ]
     },
     "Cyber Jar": {
       "id": "34124316",
@@ -485,7 +588,10 @@
       "raza": "Roca",
       "atk": 900,
       "def": 900,
-      "ojo": "Las cartas que NO son monstruos de nivel 4 o menos (Magias, Trampas y monstruos de nivel 5+) van a la MANO, no al cementerio."
+      "ojo": "Las cartas que NO son monstruos de nivel 4 o menos (Magias, Trampas y monstruos de nivel 5+) van a la MANO, no al cementerio.",
+      "artes": [
+        "34124316"
+      ]
     },
     "Cyber Phoenix": {
       "id": "3370104",
@@ -503,7 +609,10 @@
       "raza": "Máquina",
       "atk": 1200,
       "def": 1600,
-      "ojo": "Ojo: también niega TUS PROPIAS Magias/Trampas que elijan 1 Máquina (como Machine Conversion Factory o Reinforcements)."
+      "ojo": "Ojo: también niega TUS PROPIAS Magias/Trampas que elijan 1 Máquina (como Machine Conversion Factory o Reinforcements).",
+      "artes": [
+        "3370104"
+      ]
     },
     "Cyber Shadow Gardna": {
       "id": "90440725",
@@ -514,7 +623,10 @@
         "defensa"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "Solo podés activarla durante la Main Phase de tu RIVAL, no en la Battle Phase ni en tu turno."
+      "ojo": "Solo podés activarla durante la Main Phase de tu RIVAL, no en la Battle Phase ni en tu turno.",
+      "artes": [
+        "90440725"
+      ]
     },
     "D - Time": {
       "id": "99075257",
@@ -525,7 +637,10 @@
         "buscador",
         "combo"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "99075257"
+      ]
     },
     "D.D. Warrior": {
       "id": "37043180",
@@ -542,7 +657,10 @@
       "raza": "Guerrero",
       "atk": 1200,
       "def": 1000,
-      "ojo": "El efecto es OBLIGATORIO y ocurre después del cálculo de daño (igual recibís el daño de batalla si chocó en ataque)."
+      "ojo": "El efecto es OBLIGATORIO y ocurre después del cálculo de daño (igual recibís el daño de batalla si chocó en ataque).",
+      "artes": [
+        "37043180"
+      ]
     },
     "Dark Blade": {
       "id": "11321183",
@@ -557,7 +675,10 @@
       "atr": "OSCURIDAD",
       "raza": "Guerrero",
       "atk": 1800,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "11321183"
+      ]
     },
     "Dark Hole": {
       "id": "53129443",
@@ -568,10 +689,13 @@
         "remocion"
       ],
       "tipo": "Magia Normal",
-      "ojo": "No selecciona objetivo, así que destruye Dragones aunque esté Lord of D. en campo, y destruye a Spirit Reaper y Marshmallon."
+      "ojo": "No selecciona objetivo, así que destruye Dragones aunque esté Lord of D. en campo, y destruye a Spirit Reaper y Marshmallon.",
+      "artes": [
+        "53129443"
+      ]
     },
     "Dark Magician": {
-      "id": "46986419",
+      "id": "46986414",
       "frame": "normal",
       "efecto": "Monstruo Normal (sin efecto). 2500 ATK / 2100 DEF, Nivel 7 (pide 2 tributos).",
       "tip": "Evitá gastar 2 tributos si podés bajarlo con Magical Dimension o revivirlo con Monster Reborn / Call of the Haunted. También sirve para fusionar Dark Paladin y potenciar a Dark Magician Girl.",
@@ -584,10 +708,21 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 2500,
-      "def": 2100
+      "def": 2100,
+      "artes": [
+        "46986414",
+        "46986419",
+        "46986421",
+        "46986420",
+        "46986415",
+        "46986416",
+        "46986417",
+        "46986418",
+        "36996508"
+      ]
     },
     "Dark Magician Girl": {
-      "id": "38033125",
+      "id": "38033121",
       "frame": "effect",
       "efecto": "Gana 300 ATK por cada 'Dark Magician' o 'Magician of Black Chaos' en los cementerios de ambos jugadores.",
       "tip": "Solo pide 1 tributo (o entra con Magical Dimension). Con 2 Dark Magician en cementerio ya llega a 2600 ATK.",
@@ -600,10 +735,18 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 2000,
-      "def": 1700
+      "def": 1700,
+      "artes": [
+        "38033121",
+        "38033125",
+        "38033124",
+        "38033123",
+        "38033122",
+        "38033126"
+      ]
     },
     "Dark Paladin": {
-      "id": "98502115",
+      "id": "98502113",
       "frame": "fusion",
       "efecto": "Debe ser Invocado por Fusión. Cuando se activa cualquier Carta Mágica, podés descartar 1 carta para negar y destruir esa Magia (las veces que quieras por turno mientras tengas mano). Además gana 500 ATK por cada Dragón en el campo y en ambos cementerios.",
       "tip": "Contra Dragones de Kaiba o Dragones de Joey gana solo: anula Monster Reborn, Dark Hole y Dragon's Mirror, y se infla a más de 4000 ATK.",
@@ -619,7 +762,12 @@
       "atk": 2900,
       "def": 2400,
       "mat": "Dark Magician + Buster Blader",
-      "ojo": "No puede ser Invocado de Modo Especial del cementerio (no sirve Monster Reborn). Su negación NO es una vez por turno."
+      "ojo": "No puede ser Invocado de Modo Especial del cementerio (no sirve Monster Reborn). Su negación NO es una vez por turno.",
+      "artes": [
+        "98502113",
+        "98502115",
+        "98502114"
+      ]
     },
     "De-Spell": {
       "id": "19159413",
@@ -630,7 +778,10 @@
         "backrow"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Solo destruye MAGIAS, nunca Trampas. Al menos si le apuntás a una carta boca abajo, espiás qué trampa tiene el rival."
+      "ojo": "Solo destruye MAGIAS, nunca Trampas. Al menos si le apuntás a una carta boca abajo, espiás qué trampa tiene el rival.",
+      "artes": [
+        "19159413"
+      ]
     },
     "Destiny HERO - Dasher": {
       "id": "81866673",
@@ -648,7 +799,10 @@
       "raza": "Guerrero",
       "atk": 2100,
       "def": 1000,
-      "ojo": "Su efecto de cementerio solo se puede usar UNA vez por duelo por cada copia que esté en el cementerio, y solo con la carta que robás en tu Draw Phase."
+      "ojo": "Su efecto de cementerio solo se puede usar UNA vez por duelo por cada copia que esté en el cementerio, y solo con la carta que robás en tu Draw Phase.",
+      "artes": [
+        "81866673"
+      ]
     },
     "Destiny HERO - Dogma": {
       "id": "17132130",
@@ -664,7 +818,10 @@
       "raza": "Guerrero",
       "atk": 3400,
       "def": 2400,
-      "ojo": "Al menos UNO de los 3 sacrificios tiene que ser un 'Destiny HERO'. No se puede revivir del cementerio con Monster Reborn."
+      "ojo": "Al menos UNO de los 3 sacrificios tiene que ser un 'Destiny HERO'. No se puede revivir del cementerio con Monster Reborn.",
+      "artes": [
+        "17132130"
+      ]
     },
     "Destiny HERO - Dreadmaster": {
       "id": "40591390",
@@ -682,7 +839,10 @@
       "raza": "Guerrero",
       "atk": "?",
       "def": "?",
-      "ojo": "¡Ojo! Sin otros Destiny HERO en tu campo su ATK es 0. Y NO se invoca solo desde la mano: entra por 2 tributos o revivido (Monster Reborn, Fear Monger, Dasher)."
+      "ojo": "¡Ojo! Sin otros Destiny HERO en tu campo su ATK es 0. Y NO se invoca solo desde la mano: entra por 2 tributos o revivido (Monster Reborn, Fear Monger, Dasher).",
+      "artes": [
+        "40591390"
+      ]
     },
     "Destiny HERO - Fear Monger": {
       "id": "80744121",
@@ -700,7 +860,10 @@
       "raza": "Guerrero",
       "atk": 1000,
       "def": 1000,
-      "ojo": "Solo activa su efecto si fue destruido EN BATALLA (no por Fissure o Dark Hole)."
+      "ojo": "Solo activa su efecto si fue destruido EN BATALLA (no por Fissure o Dark Hole).",
+      "artes": [
+        "80744121"
+      ]
     },
     "Destiny Signal": {
       "id": "35464895",
@@ -712,7 +875,10 @@
         "defensa",
         "combo"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "35464895"
+      ]
     },
     "Dian Keto the Cure Master": {
       "id": "84257640",
@@ -722,7 +888,11 @@
       "roles": [
         "defensa"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "84257640",
+        "84257639"
+      ]
     },
     "Dice Re-Roll": {
       "id": "83241722",
@@ -734,7 +904,10 @@
         "boost"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Es una Trampa Normal: tiene que estar colocada desde el turno anterior. Activás Dice Re-Roll antes o en cadena, y podés repetir la tirada mala."
+      "ojo": "Es una Trampa Normal: tiene que estar colocada desde el turno anterior. Activás Dice Re-Roll antes o en cadena, y podés repetir la tirada mala.",
+      "artes": [
+        "83241722"
+      ]
     },
     "Dimension Wall": {
       "id": "67095270",
@@ -746,7 +919,10 @@
         "cierre"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Ojo: el ataque NO se niega (si tenías un monstruo débil en ataque, igual se destruye, pero el daño se lo come el rival)."
+      "ojo": "Ojo: el ataque NO se niega (si tenías un monstruo débil en ataque, igual se destruye, pero el daño se lo come el rival).",
+      "artes": [
+        "67095270"
+      ]
     },
     "Dragon Treasure": {
       "id": "1435851",
@@ -756,7 +932,10 @@
       "roles": [
         "boost"
       ],
-      "tipo": "Magia de Equipo"
+      "tipo": "Magia de Equipo",
+      "artes": [
+        "1435851"
+      ]
     },
     "Dragon's Mirror": {
       "id": "71490127",
@@ -769,7 +948,10 @@
         "cementerio"
       ],
       "tipo": "Magia Normal",
-      "ojo": "A diferencia de Polymerization, NO usa cartas de la mano: solo de tu CAMPO o CEMENTERIO."
+      "ojo": "A diferencia de Polymerization, NO usa cartas de la mano: solo de tu CAMPO o CEMENTERIO.",
+      "artes": [
+        "71490127"
+      ]
     },
     "Draining Shield": {
       "id": "43250041",
@@ -779,7 +961,10 @@
       "roles": [
         "defensa"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "43250041"
+      ]
     },
     "Drillroid": {
       "id": "71218746",
@@ -796,7 +981,10 @@
       "raza": "Máquina",
       "atk": 1600,
       "def": 1600,
-      "ojo": "Si ataca a un monstruo boca abajo, lo destruye SIN voltearlo (así que NO se activa Magician of Faith ni Cyber Jar ni el 1000 de daño de Marshmallon)."
+      "ojo": "Si ataca a un monstruo boca abajo, lo destruye SIN voltearlo (así que NO se activa Magician of Faith ni Cyber Jar ni el 1000 de daño de Marshmallon).",
+      "artes": [
+        "71218746"
+      ]
     },
     "Dust Tornado": {
       "id": "60082869",
@@ -806,7 +994,10 @@
       "roles": [
         "backrow"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "60082869"
+      ]
     },
     "E - Emergency Call": {
       "id": "213326",
@@ -818,7 +1009,10 @@
         "apertura",
         "combo"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "213326"
+      ]
     },
     "Elegant Egotist": {
       "id": "90219263",
@@ -830,7 +1024,10 @@
         "buscador"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Harpie Lady Sisters NO se puede bajar normal: esta es la única forma de invocarla por primera vez."
+      "ojo": "Harpie Lady Sisters NO se puede bajar normal: esta es la única forma de invocarla por primera vez.",
+      "artes": [
+        "90219263"
+      ]
     },
     "Elemental HERO Aqua Neos": {
       "id": "55171412",
@@ -848,7 +1045,10 @@
       "atk": 2500,
       "def": 2000,
       "mat": "Elemental HERO Neos + Neo-Spacian Aqua Dolphin (en campo, sin Poly)",
-      "ojo": "Vuelve al Extra Deck automáticamente en tu End Phase, así que dejate alguna trampa defensiva para no quedar regalado."
+      "ojo": "Vuelve al Extra Deck automáticamente en tu End Phase, así que dejate alguna trampa defensiva para no quedar regalado.",
+      "artes": [
+        "55171412"
+      ]
     },
     "Elemental HERO Bubbleman": {
       "id": "79979666",
@@ -865,7 +1065,10 @@
       "raza": "Guerrero",
       "atk": 800,
       "def": 1200,
-      "ojo": "Para robar las 2 cartas tu campo tiene que estar 100% VACÍO (ni una trampa boca abajo) y tu mano vacía."
+      "ojo": "Para robar las 2 cartas tu campo tiene que estar 100% VACÍO (ni una trampa boca abajo) y tu mano vacía.",
+      "artes": [
+        "79979666"
+      ]
     },
     "Elemental HERO Burstinatrix": {
       "id": "58932615",
@@ -880,7 +1083,11 @@
       "atr": "FUEGO",
       "raza": "Guerrero",
       "atk": 1200,
-      "def": 800
+      "def": 800,
+      "artes": [
+        "58932615",
+        "58932616"
+      ]
     },
     "Elemental HERO Mariner": {
       "id": "14225239",
@@ -897,7 +1104,10 @@
       "raza": "Guerrero",
       "atk": 1400,
       "def": 1000,
-      "mat": "Elemental HERO Bubbleman + Elemental HERO Avian (o The Light - Hex-Sealed Fusion)"
+      "mat": "Elemental HERO Bubbleman + Elemental HERO Avian (o The Light - Hex-Sealed Fusion)",
+      "artes": [
+        "14225239"
+      ]
     },
     "Elemental HERO Neos": {
       "id": "89943723",
@@ -913,7 +1123,11 @@
       "atr": "LUZ",
       "raza": "Guerrero",
       "atk": 2500,
-      "def": 2000
+      "def": 2000,
+      "artes": [
+        "89943723",
+        "89943724"
+      ]
     },
     "Elemental HERO Phoenix Enforcer": {
       "id": "41436536",
@@ -932,7 +1146,10 @@
       "atk": 2100,
       "def": 1200,
       "mat": "Elemental HERO Avian (o The Light - Hex-Sealed Fusion) + Elemental HERO Burstinatrix",
-      "ojo": "¡Ojo con confusión común! Esta carta NO gana ATK por HEROs en cementerio (ese es Shining Phoenix Enforcer). Su único efecto es ser indestructible en batalla."
+      "ojo": "¡Ojo con confusión común! Esta carta NO gana ATK por HEROs en cementerio (ese es Shining Phoenix Enforcer). Su único efecto es ser indestructible en batalla.",
+      "artes": [
+        "41436536"
+      ]
     },
     "Elemental HERO Sparkman": {
       "id": "20721928",
@@ -947,7 +1164,11 @@
       "atr": "LUZ",
       "raza": "Guerrero",
       "atk": 1600,
-      "def": 1400
+      "def": 1400,
+      "artes": [
+        "20721928",
+        "20721929"
+      ]
     },
     "Elemental Recharge": {
       "id": "36586443",
@@ -957,7 +1178,10 @@
       "roles": [
         "defensa"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "36586443"
+      ]
     },
     "Exiled Force": {
       "id": "74131780",
@@ -973,7 +1197,10 @@
       "raza": "Guerrero",
       "atk": 1000,
       "def": 1000,
-      "ojo": "Como se sacrifica como costo, su efecto se resuelve incluso contra cartas que niegan monstruos en campo."
+      "ojo": "Como se sacrifica como costo, su efecto se resuelve incluso contra cartas que niegan monstruos en campo.",
+      "artes": [
+        "74131780"
+      ]
     },
     "Exodia the Forbidden One": {
       "id": "33396948",
@@ -990,7 +1217,10 @@
       "raza": "Lanzador de Conjuros",
       "atk": 1000,
       "def": 1000,
-      "ojo": "La victoria de Exodia NO se puede negar ni encadenar: apenas terminás de resolver el robo/búsqueda que junta las 5 piezas, ganás (incluso bajo la errata moderna de Witch of the Black Forest!)."
+      "ojo": "La victoria de Exodia NO se puede negar ni encadenar: apenas terminás de resolver el robo/búsqueda que junta las 5 piezas, ganás (incluso bajo la errata moderna de Witch of the Black Forest!).",
+      "artes": [
+        "33396948"
+      ]
     },
     "Fissure": {
       "id": "66788016",
@@ -1001,7 +1231,10 @@
         "remocion"
       ],
       "tipo": "Magia Normal",
-      "ojo": "NO selecciona objetivo y solo mira monstruos BOCA ARRIBA. Si hay un bicho chico al lado de un jefe, primero matá al chico en batalla y después tirá Fissure en Main Phase 2!"
+      "ojo": "NO selecciona objetivo y solo mira monstruos BOCA ARRIBA. Si hay un bicho chico al lado de un jefe, primero matá al chico en batalla y después tirá Fissure en Main Phase 2!",
+      "artes": [
+        "66788016"
+      ]
     },
     "Follow Wind": {
       "id": "98252586",
@@ -1011,7 +1244,10 @@
       "roles": [
         "boost"
       ],
-      "tipo": "Magia de Equipo"
+      "tipo": "Magia de Equipo",
+      "artes": [
+        "98252586"
+      ]
     },
     "Gaia The Fierce Knight": {
       "id": "6368038",
@@ -1027,7 +1263,11 @@
       "atr": "TIERRA",
       "raza": "Guerrero",
       "atk": 2300,
-      "def": 2100
+      "def": 2100,
+      "artes": [
+        "6368038",
+        "6368039"
+      ]
     },
     "Gaia the Dragon Champion": {
       "id": "66889139",
@@ -1044,7 +1284,10 @@
       "raza": "Dragón",
       "atk": 2600,
       "def": 2100,
-      "mat": "Gaia The Fierce Knight + Curse of Dragon"
+      "mat": "Gaia The Fierce Knight + Curse of Dragon",
+      "artes": [
+        "66889139"
+      ]
     },
     "Gearfried the Iron Knight": {
       "id": "423705",
@@ -1061,7 +1304,10 @@
       "raza": "Guerrero",
       "atk": 1800,
       "def": 1600,
-      "ojo": "¡Ojo! NO le equipes tu propia United We Stand ni lo revivas con Premature Burial (al destruirse Premature Burial, Gearfried también muere!)."
+      "ojo": "¡Ojo! NO le equipes tu propia United We Stand ni lo revivas con Premature Burial (al destruirse Premature Burial, Gearfried también muere!).",
+      "artes": [
+        "423705"
+      ]
     },
     "Gearfried the Swordmaster": {
       "id": "57046845",
@@ -1079,7 +1325,10 @@
       "raza": "Guerrero",
       "atk": 2600,
       "def": 2200,
-      "ojo": "No se puede revivir con Monster Reborn ni bajar con tributos: solo entra mediante Release Restraint."
+      "ojo": "No se puede revivir con Monster Reborn ni bajar con tributos: solo entra mediante Release Restraint.",
+      "artes": [
+        "57046845"
+      ]
     },
     "Gene-Warped Warwolf": {
       "id": "69247929",
@@ -1095,7 +1344,10 @@
       "raza": "Guerrero-Bestia",
       "atk": 2000,
       "def": 100,
-      "ojo": "Tiene solo 100 DEF: ojo si el rival te lo gira a defensa."
+      "ojo": "Tiene solo 100 DEF: ojo si el rival te lo gira a defensa.",
+      "artes": [
+        "69247929"
+      ]
     },
     "Giant Soldier of Stone": {
       "id": "13039848",
@@ -1111,7 +1363,10 @@
       "atr": "TIERRA",
       "raza": "Roca",
       "atk": 1300,
-      "def": 2000
+      "def": 2000,
+      "artes": [
+        "13039848"
+      ]
     },
     "Giant Trunade": {
       "id": "42703248",
@@ -1124,7 +1379,10 @@
         "cierre"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Si devolvés tu Premature Burial a la mano con Giant Trunade, el monstruo revivido NO se destruye (porque Premature Burial fue devuelta, no destruida!)."
+      "ojo": "Si devolvés tu Premature Burial a la mano con Giant Trunade, el monstruo revivido NO se destruye (porque Premature Burial fue devuelta, no destruida!).",
+      "artes": [
+        "42703248"
+      ]
     },
     "Gilford the Lightning": {
       "id": "36354007",
@@ -1141,7 +1399,11 @@
       "raza": "Guerrero",
       "atk": 2800,
       "def": 1400,
-      "ojo": "Tiene que ser Invocado por Sacrificio con 3 tributos para barrer la mesa (si lo bajás con 2 tributos o Monster Reborn es solo un 2800 sin efecto)."
+      "ojo": "Tiene que ser Invocado por Sacrificio con 3 tributos para barrer la mesa (si lo bajás con 2 tributos o Monster Reborn es solo un 2800 sin efecto).",
+      "artes": [
+        "36354007",
+        "36354008"
+      ]
     },
     "Graceful Dice": {
       "id": "74137509",
@@ -1153,7 +1415,10 @@
         "defensa",
         "combo"
       ],
-      "tipo": "Magia de Juego Rápido"
+      "tipo": "Magia de Juego Rápido",
+      "artes": [
+        "74137509"
+      ]
     },
     "Gravity Bind": {
       "id": "85742772",
@@ -1165,7 +1430,10 @@
         "combo"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "Los monstruos de Nivel 3 o menor (como Mataza, Mystic Swordsman LV2, Spirit Reaper, Kuriboh) SÍ pueden seguir atacando."
+      "ojo": "Los monstruos de Nivel 3 o menor (como Mataza, Mystic Swordsman LV2, Spirit Reaper, Kuriboh) SÍ pueden seguir atacando.",
+      "artes": [
+        "85742772"
+      ]
     },
     "Green Gadget": {
       "id": "41172955",
@@ -1182,7 +1450,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1400,
-      "def": 600
+      "def": 600,
+      "artes": [
+        "41172955"
+      ]
     },
     "Gyroid": {
       "id": "18325492",
@@ -1198,7 +1469,10 @@
       "atr": "VIENTO",
       "raza": "Máquina",
       "atk": 1000,
-      "def": 1000
+      "def": 1000,
+      "artes": [
+        "18325492"
+      ]
     },
     "Hammer Shot": {
       "id": "26412047",
@@ -1209,7 +1483,10 @@
         "remocion"
       ],
       "tipo": "Magia Normal",
-      "ojo": "¡CUIDADO! Cuenta los monstruos de AMBOS jugadores: si el monstruo con más ATK en ataque es TUYO, ¡te lo tenés que destruir vos!"
+      "ojo": "¡CUIDADO! Cuenta los monstruos de AMBOS jugadores: si el monstruo con más ATK en ataque es TUYO, ¡te lo tenés que destruir vos!",
+      "artes": [
+        "26412047"
+      ]
     },
     "Harpie Lady": {
       "id": "76812113",
@@ -1225,7 +1502,10 @@
       "atr": "VIENTO",
       "raza": "Bestia Alada",
       "atk": 1300,
-      "def": 1400
+      "def": 1400,
+      "artes": [
+        "76812113"
+      ]
     },
     "Harpie Lady Sisters": {
       "id": "12206212",
@@ -1242,7 +1522,10 @@
       "raza": "Bestia Alada",
       "atk": 1950,
       "def": 2100,
-      "ojo": "Si te toca en la mano sin Harpie Lady ni Elegant Egotist, se traba (podés descartarla con Card Destruction o Lady Ninja Yae)."
+      "ojo": "Si te toca en la mano sin Harpie Lady ni Elegant Egotist, se traba (podés descartarla con Card Destruction o Lady Ninja Yae).",
+      "artes": [
+        "12206212"
+      ]
     },
     "Harpie's Pet Baby Dragon": {
       "id": "6924874",
@@ -1259,7 +1542,10 @@
       "atr": "VIENTO",
       "raza": "Dragón",
       "atk": 1200,
-      "def": 600
+      "def": 600,
+      "artes": [
+        "6924874"
+      ]
     },
     "Harpies' Hunting Ground": {
       "id": "75782277",
@@ -1272,7 +1558,10 @@
         "combo"
       ],
       "tipo": "Magia de Campo",
-      "ojo": "¡Ojo! La destrucción es OBLIGATORIA: si el rival no tiene Magias ni Trampas, tenés que destruir una tuya (incluso el propio Hunting Ground)."
+      "ojo": "¡Ojo! La destrucción es OBLIGATORIA: si el rival no tiene Magias ni Trampas, tenés que destruir una tuya (incluso el propio Hunting Ground).",
+      "artes": [
+        "75782277"
+      ]
     },
     "Heavy Storm": {
       "id": "19613556",
@@ -1284,7 +1573,10 @@
         "cierre"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Destruye también tus propias Magias/Trampas (como Swords of Revealing Light o Call of the Haunted), así que pensá el orden antes de tirarla."
+      "ojo": "Destruye también tus propias Magias/Trampas (como Swords of Revealing Light o Call of the Haunted), así que pensá el orden antes de tirarla.",
+      "artes": [
+        "19613556"
+      ]
     },
     "Hero Barrier": {
       "id": "44676200",
@@ -1295,7 +1587,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Necesitás tener un 'Elemental HERO' boca arriba en campo (un Destiny HERO no sirve para esta trampa)."
+      "ojo": "Necesitás tener un 'Elemental HERO' boca arriba en campo (un Destiny HERO no sirve para esta trampa).",
+      "artes": [
+        "44676200"
+      ]
     },
     "Indomitable Fighter Lei Lei": {
       "id": "84173492",
@@ -1312,7 +1607,10 @@
       "raza": "Guerrero-Bestia",
       "atk": 2300,
       "def": 0,
-      "ojo": "Queda con 0 DEF después de atacar, así que protegelo con trampas (Waboku, Sakuretsu) o sacrificalo en el turno siguiente."
+      "ojo": "Queda con 0 DEF después de atacar, así que protegelo con trampas (Waboku, Sakuretsu) o sacrificalo en el turno siguiente.",
+      "artes": [
+        "84173492"
+      ]
     },
     "Infinite Cards": {
       "id": "94163677",
@@ -1323,7 +1621,10 @@
         "combo",
         "buscador"
       ],
-      "tipo": "Magia Continua"
+      "tipo": "Magia Continua",
+      "artes": [
+        "94163677"
+      ]
     },
     "Interdimensional Matter Transporter": {
       "id": "36261276",
@@ -1334,7 +1635,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Si lo usás sobre un monstruo robado con Change of Heart, al volver en la End Phase igual regresa al rival. Con Snatch Steal en cambio se rompe el equipo."
+      "ojo": "Si lo usás sobre un monstruo robado con Change of Heart, al volver en la End Phase igual regresa al rival. Con Snatch Steal en cambio se rompe el equipo.",
+      "artes": [
+        "36261276"
+      ]
     },
     "Jack's Knight": {
       "id": "90876561",
@@ -1350,7 +1654,10 @@
       "atr": "LUZ",
       "raza": "Guerrero",
       "atk": 1900,
-      "def": 1000
+      "def": 1000,
+      "artes": [
+        "90876561"
+      ]
     },
     "Jar of Greed": {
       "id": "83968380",
@@ -1360,10 +1667,13 @@
       "roles": [
         "buscador"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "83968380"
+      ]
     },
     "Jinzo": {
-      "id": "77585514",
+      "id": "77585513",
       "frame": "effect",
       "efecto": "Mientras esté boca arriba, NO se pueden activar Cartas de Trampa y todos los efectos de Trampas en el campo quedan negados.",
       "tip": "Con 1 solo tributo (2400 ATK) anula Magic Cylinder, Sakuretsu Armor, Bottomless, Torrential, Gravity Bind y Call of the Haunted! Rey absoluto para cerrar partidas.",
@@ -1377,7 +1687,11 @@
       "raza": "Máquina",
       "atk": 2400,
       "def": 1500,
-      "ojo": "Anula TAMBIÉN tus propias Trampas (y si lo reviviste con Call of the Haunted, Call se niega y aunque la destruyan Jinzo no muere!)."
+      "ojo": "Anula TAMBIÉN tus propias Trampas (y si lo reviviste con Call of the Haunted, Call se niega y aunque la destruyan Jinzo no muere!).",
+      "artes": [
+        "77585513",
+        "77585514"
+      ]
     },
     "King's Knight": {
       "id": "64788463",
@@ -1394,7 +1708,10 @@
       "raza": "Guerrero",
       "atk": 1600,
       "def": 1400,
-      "ojo": "Solo funciona cuando es Invocado de Modo NORMAL (no con Monster Reborn) y si Jack's Knight sigue en el MAZO (no en tu mano)."
+      "ojo": "Solo funciona cuando es Invocado de Modo NORMAL (no con Monster Reborn) y si Jack's Knight sigue en el MAZO (no en tu mano).",
+      "artes": [
+        "64788463"
+      ]
     },
     "Koumori Dragon": {
       "id": "67724379",
@@ -1409,7 +1726,10 @@
       "atr": "OSCURIDAD",
       "raza": "Dragón",
       "atk": 1500,
-      "def": 1200
+      "def": 1200,
+      "artes": [
+        "67724379"
+      ]
     },
     "Kuriboh": {
       "id": "40640057",
@@ -1425,7 +1745,12 @@
       "raza": "Demonio",
       "atk": 300,
       "def": 200,
-      "ojo": "Evita el DAÑO a tus LP, pero si el rival atacó a un monstruo tuyo, tu monstruo igual se destruye en batalla."
+      "ojo": "Evita el DAÑO a tus LP, pero si el rival atacó a un monstruo tuyo, tu monstruo igual se destruye en batalla.",
+      "artes": [
+        "40640057",
+        "40640058",
+        "40640059"
+      ]
     },
     "La Jinn the Mystical Genie of the Lamp": {
       "id": "97590748",
@@ -1440,7 +1765,11 @@
       "atr": "OSCURIDAD",
       "raza": "Demonio",
       "atk": 1800,
-      "def": 1000
+      "def": 1000,
+      "artes": [
+        "97590748",
+        "97590747"
+      ]
     },
     "Lady Ninja Yae": {
       "id": "82005435",
@@ -1457,7 +1786,10 @@
       "raza": "Guerrero",
       "atk": 1100,
       "def": 200,
-      "ojo": "Solo podés descartar monstruos VIENTO (las Harpías, Queen Bird, Pet Baby Dragon u otra Lady Ninja Yae — las Amazonas son TIERRA, no sirven)."
+      "ojo": "Solo podés descartar monstruos VIENTO (las Harpías, Queen Bird, Pet Baby Dragon u otra Lady Ninja Yae — las Amazonas son TIERRA, no sirven).",
+      "artes": [
+        "82005435"
+      ]
     },
     "Left Arm of the Forbidden One": {
       "id": "7902349",
@@ -1472,7 +1804,10 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 200,
-      "def": 300
+      "def": 300,
+      "artes": [
+        "7902349"
+      ]
     },
     "Left Leg of the Forbidden One": {
       "id": "44519536",
@@ -1487,7 +1822,10 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 200,
-      "def": 300
+      "def": 300,
+      "artes": [
+        "44519536"
+      ]
     },
     "Legendary Sword": {
       "id": "61854111",
@@ -1497,7 +1835,10 @@
       "roles": [
         "boost"
       ],
-      "tipo": "Magia de Equipo"
+      "tipo": "Magia de Equipo",
+      "artes": [
+        "61854111"
+      ]
     },
     "Level Limit - Area B": {
       "id": "3136426",
@@ -1509,7 +1850,10 @@
         "combo"
       ],
       "tipo": "Magia Continua",
-      "ojo": "Afecta a ambos jugadores, pero en Exodia vos no querés atacar de todas formas."
+      "ojo": "Afecta a ambos jugadores, pero en Exodia vos no querés atacar de todas formas.",
+      "artes": [
+        "3136426"
+      ]
     },
     "Lord of D.": {
       "id": "17985575",
@@ -1526,7 +1870,10 @@
       "raza": "Lanzador de Conjuros",
       "atk": 1200,
       "def": 1100,
-      "ojo": "¡Ojo! NO protege contra efectos que NO seleccionan objetivo (Dark Hole, Fissure, Torrential Tribute, Bottomless Trap Hole, Hammer Shot). Y protege también a los Dragones del RIVAL."
+      "ojo": "¡Ojo! NO protege contra efectos que NO seleccionan objetivo (Dark Hole, Fissure, Torrential Tribute, Bottomless Trap Hole, Hammer Shot). Y protege también a los Dragones del RIVAL.",
+      "artes": [
+        "17985575"
+      ]
     },
     "Machine Conversion Factory": {
       "id": "25769732",
@@ -1536,7 +1883,10 @@
       "roles": [
         "boost"
       ],
-      "tipo": "Magia de Equipo"
+      "tipo": "Magia de Equipo",
+      "artes": [
+        "25769732"
+      ]
     },
     "Mad Dog of Darkness": {
       "id": "79182538",
@@ -1551,7 +1901,10 @@
       "atr": "OSCURIDAD",
       "raza": "Bestia",
       "atk": 1900,
-      "def": 1400
+      "def": 1400,
+      "artes": [
+        "79182538"
+      ]
     },
     "Magic Cylinder": {
       "id": "62279055",
@@ -1563,7 +1916,10 @@
         "cierre"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Selecciona objetivo, así que NO funciona contra Dragones si hay un Lord of D. en campo, ni contra Ancient Gear cuando atacan."
+      "ojo": "Selecciona objetivo, así que NO funciona contra Dragones si hay un Lord of D. en campo, ni contra Ancient Gear cuando atacan.",
+      "artes": [
+        "62279055"
+      ]
     },
     "Magical Dimension": {
       "id": "28553439",
@@ -1576,7 +1932,10 @@
         "cierre"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "La destrucción al final es opcional y NO selecciona objetivo (pasa por encima de Lord of D.!). Y al ser Juego Rápido, podés usarla en tu Battle Phase para pegar doble o en el turno rival!"
+      "ojo": "La destrucción al final es opcional y NO selecciona objetivo (pasa por encima de Lord of D.!). Y al ser Juego Rápido, podés usarla en tu Battle Phase para pegar doble o en el turno rival!",
+      "artes": [
+        "28553439"
+      ]
     },
     "Magical Hats": {
       "id": "81210420",
@@ -1588,7 +1947,10 @@
         "combo"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Solo se activa en la Battle Phase del RIVAL. Las 2 cartas sacadas del mazo NO activan sus efectos normales y van al cementerio al terminar la Battle Phase."
+      "ojo": "Solo se activa en la Battle Phase del RIVAL. Las 2 cartas sacadas del mazo NO activan sus efectos normales y van al cementerio al terminar la Battle Phase.",
+      "artes": [
+        "81210420"
+      ]
     },
     "Magician of Faith": {
       "id": "31560081",
@@ -1605,7 +1967,10 @@
       "atr": "LUZ",
       "raza": "Lanzador de Conjuros",
       "atk": 300,
-      "def": 400
+      "def": 400,
+      "artes": [
+        "31560081"
+      ]
     },
     "Magician's Valkyria": {
       "id": "80304126",
@@ -1621,7 +1986,10 @@
       "atr": "LUZ",
       "raza": "Lanzador de Conjuros",
       "atk": 1600,
-      "def": 1800
+      "def": 1800,
+      "artes": [
+        "80304126"
+      ]
     },
     "Marauding Captain": {
       "id": "2460565",
@@ -1639,7 +2007,10 @@
       "raza": "Guerrero",
       "atk": 1200,
       "def": 400,
-      "ojo": "Su efecto de bajar de la mano funciona con CUALQUIER monstruo de nivel 4 o menos (incluso Mystic Swordsman LV4)."
+      "ojo": "Su efecto de bajar de la mano funciona con CUALQUIER monstruo de nivel 4 o menos (incluso Mystic Swordsman LV4).",
+      "artes": [
+        "2460565"
+      ]
     },
     "Marshmallon": {
       "id": "31305911",
@@ -1656,7 +2027,10 @@
       "raza": "Hada",
       "atk": 300,
       "def": 500,
-      "ojo": "Solo hace los 1000 de daño si estaba BOCA ABAJO cuando lo atacaron. Igual sigue siendo indestructible en batalla boca arriba."
+      "ojo": "Solo hace los 1000 de daño si estaba BOCA ABAJO cuando lo atacaron. Igual sigue siendo indestructible en batalla boca arriba.",
+      "artes": [
+        "31305911"
+      ]
     },
     "Masked Dragon": {
       "id": "39191307",
@@ -1673,7 +2047,10 @@
       "raza": "Dragón",
       "atk": 1400,
       "def": 1100,
-      "ojo": "¡Ojo con error común! Lord of D. es Lanzador de Conjuros y Y-Dragon Head es Máquina, así que Masked Dragon NO los puede buscar. Solo busca monstruos tipo Dragón de 1500 ATK o menos."
+      "ojo": "¡Ojo con error común! Lord of D. es Lanzador de Conjuros y Y-Dragon Head es Máquina, así que Masked Dragon NO los puede buscar. Solo busca monstruos tipo Dragón de 1500 ATK o menos.",
+      "artes": [
+        "39191307"
+      ]
     },
     "Mataza the Zapper": {
       "id": "22609617",
@@ -1690,7 +2067,10 @@
       "atr": "OSCURIDAD",
       "raza": "Guerrero",
       "atk": 1300,
-      "def": 800
+      "def": 800,
+      "artes": [
+        "22609617"
+      ]
     },
     "Mechanicalchaser": {
       "id": "7359741",
@@ -1705,7 +2085,10 @@
       "atr": "OSCURIDAD",
       "raza": "Máquina",
       "atk": 1850,
-      "def": 800
+      "def": 800,
+      "artes": [
+        "7359741"
+      ]
     },
     "Messenger of Peace": {
       "id": "44656491",
@@ -1716,7 +2099,10 @@
         "defensa",
         "combo"
       ],
-      "tipo": "Magia Continua"
+      "tipo": "Magia Continua",
+      "artes": [
+        "44656491"
+      ]
     },
     "Mobius the Frost Monarch": {
       "id": "4929256",
@@ -1733,10 +2119,13 @@
       "raza": "Aqua",
       "atk": 2400,
       "def": 1000,
-      "ojo": "Su efecto solo se activa al ser Invocado por SACRIFICIO (no con Monster Reborn)."
+      "ojo": "Su efecto solo se activa al ser Invocado por SACRIFICIO (no con Monster Reborn).",
+      "artes": [
+        "4929256"
+      ]
     },
     "Monster Reborn": {
-      "id": "83764719",
+      "id": "83764718",
       "frame": "spell",
       "efecto": "Elegí 1 monstruo en CUALQUIER cementerio (tuyo o del rival!) e Invocalo de Modo Especial a tu campo.",
       "tip": "Podés revivir tu propio jefe caído (Blue-Eyes, Dark Magician, Red-Eyes) O robar el mejor monstruo que acabás de destruirle al rival!",
@@ -1746,7 +2135,11 @@
         "combo"
       ],
       "tipo": "Magia Normal",
-      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (Ancient Gear Golem/Beast) ni fusiones que no fueron invocadas correctamente primero (o las XYZ que nunca se reviven del cementerio)."
+      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (Ancient Gear Golem/Beast) ni fusiones que no fueron invocadas correctamente primero (o las XYZ que nunca se reviven del cementerio).",
+      "artes": [
+        "83764718",
+        "83764719"
+      ]
     },
     "Monster Reincarnation": {
       "id": "74848038",
@@ -1757,7 +2150,10 @@
         "cementerio",
         "buscador"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "74848038"
+      ]
     },
     "Mystic Swordsman LV2": {
       "id": "47507260",
@@ -1775,7 +2171,10 @@
       "raza": "Guerrero",
       "atk": 900,
       "def": 0,
-      "ojo": "¡Regla clave! Si destruye un bicho boca abajo con su efecto, NO cuenta como destruido 'por batalla', así que para evolucionar a LV4 tiene que matar en combate a un monstruo boca arriba (ej. con Rush Recklessly o Reinforcements)."
+      "ojo": "¡Regla clave! Si destruye un bicho boca abajo con su efecto, NO cuenta como destruido 'por batalla', así que para evolucionar a LV4 tiene que matar en combate a un monstruo boca arriba (ej. con Rush Recklessly o Reinforcements).",
+      "artes": [
+        "47507260"
+      ]
     },
     "Mystic Swordsman LV4": {
       "id": "74591968",
@@ -1792,7 +2191,10 @@
       "raza": "Guerrero",
       "atk": 1900,
       "def": 1600,
-      "ojo": "No se puede bajar normal en ataque: si no tenés Marauding Captain ni LV2, tenés que Colocarlo boca abajo en defensa (1600 DEF) y voltearlo en el turno siguiente."
+      "ojo": "No se puede bajar normal en ataque: si no tenés Marauding Captain ni LV2, tenés que Colocarlo boca abajo en defensa (1600 DEF) y voltearlo en el turno siguiente.",
+      "artes": [
+        "74591968"
+      ]
     },
     "Mystical Elf": {
       "id": "15025844",
@@ -1808,7 +2210,10 @@
       "atr": "LUZ",
       "raza": "Lanzador de Conjuros",
       "atk": 800,
-      "def": 2000
+      "def": 2000,
+      "artes": [
+        "15025844"
+      ]
     },
     "Mystical Space Typhoon": {
       "id": "5318639",
@@ -1819,7 +2224,10 @@
         "backrow"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "¡Clásico mito de Yu-Gi-Oh!: MST destruye, NO NIEGA efectos de Magias/Trampas Normales. Si se la tirás a Dark Hole o Magic Cylinder, Dark Hole igual se resuelve!"
+      "ojo": "¡Clásico mito de Yu-Gi-Oh!: MST destruye, NO NIEGA efectos de Magias/Trampas Normales. Si se la tirás a Dark Hole o Magic Cylinder, Dark Hole igual se resuelve!",
+      "artes": [
+        "5318639"
+      ]
     },
     "Neo-Spacian Aqua Dolphin": {
       "id": "17955766",
@@ -1835,7 +2243,10 @@
       "atr": "AGUA",
       "raza": "Guerrero",
       "atk": 600,
-      "def": 800
+      "def": 800,
+      "artes": [
+        "17955766"
+      ]
     },
     "Neo-Spacian Dark Panther": {
       "id": "43237273",
@@ -1852,7 +2263,10 @@
       "raza": "Bestia",
       "atk": 1000,
       "def": 500,
-      "ojo": "Solo copia nombre y efecto, NO copia el ATK/DEF del monstruo rival."
+      "ojo": "Solo copia nombre y efecto, NO copia el ATK/DEF del monstruo rival.",
+      "artes": [
+        "43237273"
+      ]
     },
     "Nobleman of Crossout": {
       "id": "71044499",
@@ -1862,7 +2276,10 @@
       "roles": [
         "remocion"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "71044499"
+      ]
     },
     "Ojama Trio": {
       "id": "29843091",
@@ -1875,7 +2292,10 @@
         "cierre"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Necesitás que el rival tenga al menos 3 espacios libres en su zona de monstruos para poder activarla."
+      "ojo": "Necesitás que el rival tenga al menos 3 espacios libres en su zona de monstruos para poder activarla.",
+      "artes": [
+        "29843091"
+      ]
     },
     "Painful Choice": {
       "id": "74191942",
@@ -1888,7 +2308,10 @@
         "combo"
       ],
       "tipo": "Magia Normal",
-      "ojo": "¡MUCHO CUIDADO en Exodia! Nunca pongas una pieza de Exodia entre las 5 si no querés que el rival la mande al cementerio (porque siempre va a elegir darte otra y tirarte la pieza!). Usala con cartas de relleno/muros/Sinister Serpent para achicar el mazo en 5 cartas."
+      "ojo": "¡MUCHO CUIDADO en Exodia! Nunca pongas una pieza de Exodia entre las 5 si no querés que el rival la mande al cementerio (porque siempre va a elegir darte otra y tirarte la pieza!). Usala con cartas de relleno/muros/Sinister Serpent para achicar el mazo en 5 cartas.",
+      "artes": [
+        "74191942"
+      ]
     },
     "Polymerization": {
       "id": "24094653",
@@ -1900,7 +2323,11 @@
         "cierre"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Hoy tenés 1 sola copia física compartida entre Magos, HEROs y Dragones de Joey (si se enfrentan dos de ellos, uno la reemplaza por Kuriboh)."
+      "ojo": "Hoy tenés 1 sola copia física compartida entre Magos, HEROs y Dragones de Joey (si se enfrentan dos de ellos, uno la reemplaza por Kuriboh).",
+      "artes": [
+        "24094653",
+        "27847700"
+      ]
     },
     "Pot of Avarice": {
       "id": "67169062",
@@ -1912,7 +2339,10 @@
         "cementerio"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Necesitás tener al menos 5 MONSTRUOS en tu cementerio para activarla (Magias y Trampas no cuentan)."
+      "ojo": "Necesitás tener al menos 5 MONSTRUOS en tu cementerio para activarla (Magias y Trampas no cuentan).",
+      "artes": [
+        "67169062"
+      ]
     },
     "Premature Burial": {
       "id": "70828912",
@@ -1925,7 +2355,10 @@
         "cierre"
       ],
       "tipo": "Magia de Equipo",
-      "ojo": "Solo revivís de TU cementerio (no del rival), y solo en Posición de ATAQUE. No la uses sobre Gearfried the Iron Knight!"
+      "ojo": "Solo revivís de TU cementerio (no del rival), y solo en Posición de ATAQUE. No la uses sobre Gearfried the Iron Knight!",
+      "artes": [
+        "70828912"
+      ]
     },
     "Queen Bird": {
       "id": "73081602",
@@ -1942,7 +2375,10 @@
       "raza": "Bestia Alada",
       "atk": 1200,
       "def": 2000,
-      "ojo": "¡Ojo! Es Nivel 5 (pide 1 tributo), no Nivel 4. Muchas veces rinde más descartarla para Lady Ninja Yae o Card Destruction."
+      "ojo": "¡Ojo! Es Nivel 5 (pide 1 tributo), no Nivel 4. Muchas veces rinde más descartarla para Lady Ninja Yae o Card Destruction.",
+      "artes": [
+        "73081602"
+      ]
     },
     "Queen's Knight": {
       "id": "25652259",
@@ -1959,7 +2395,10 @@
       "atr": "LUZ",
       "raza": "Guerrero",
       "atk": 1500,
-      "def": 1600
+      "def": 1600,
+      "artes": [
+        "25652259"
+      ]
     },
     "R - Righteous Justice": {
       "id": "37318031",
@@ -1970,7 +2409,10 @@
         "backrow"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Tenés que destruir la cantidad EXACTA: si controlás 2 Elemental HEROs y el rival solo tiene 1 trampa, ¡tenés que romper una carta tuya también (así que tirala cuando el rival tenga al menos tantas cartas como tus HEROs)!"
+      "ojo": "Tenés que destruir la cantidad EXACTA: si controlás 2 Elemental HEROs y el rival solo tiene 1 trampa, ¡tenés que romper una carta tuya también (así que tirala cuando el rival tenga al menos tantas cartas como tus HEROs)!",
+      "artes": [
+        "37318031"
+      ]
     },
     "Raigeki Break": {
       "id": "4178474",
@@ -1982,7 +2424,10 @@
         "backrow",
         "defensa"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "4178474"
+      ]
     },
     "Re-Fusion": {
       "id": "74694807",
@@ -1994,7 +2439,10 @@
         "combo"
       ],
       "tipo": "Magia de Equipo",
-      "ojo": "¡Ojo con regla oficial! Phoenix Enforcer y Mariner dicen 'solo puede ser Invocado por Fusión y no de otra forma', así que oficialmente Re-Fusion NO los puede revivir (sí puede revivir a Aqua Neos si ya fue invocado primero). Acuerden en mesa si permiten usar Re-Fusion con Phoenix Enforcer/Mariner como regla casual!"
+      "ojo": "¡Ojo con regla oficial! Phoenix Enforcer y Mariner dicen 'solo puede ser Invocado por Fusión y no de otra forma', así que oficialmente Re-Fusion NO los puede revivir (sí puede revivir a Aqua Neos si ya fue invocado primero). Acuerden en mesa si permiten usar Re-Fusion con Phoenix Enforcer/Mariner como regla casual!",
+      "artes": [
+        "74694807"
+      ]
     },
     "Reckless Greed": {
       "id": "37576645",
@@ -2004,7 +2452,10 @@
       "roles": [
         "buscador"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "37576645"
+      ]
     },
     "Red Gadget": {
       "id": "86445415",
@@ -2021,7 +2472,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1300,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "86445415"
+      ]
     },
     "Red-Eyes Black Dragon": {
       "id": "74677422",
@@ -2037,7 +2491,15 @@
       "atr": "OSCURIDAD",
       "raza": "Dragón",
       "atk": 2400,
-      "def": 2000
+      "def": 2000,
+      "artes": [
+        "74677422",
+        "74677423",
+        "74677424",
+        "74677425",
+        "74677426",
+        "74677427"
+      ]
     },
     "Reinforcement of the Army": {
       "id": "32807846",
@@ -2049,7 +2511,10 @@
         "apertura",
         "combo"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "32807846"
+      ]
     },
     "Reinforcements": {
       "id": "17814387",
@@ -2061,7 +2526,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "No la uses sobre Spirit Reaper (como hace objetivo, Spirit Reaper se autodestruye!)."
+      "ojo": "No la uses sobre Spirit Reaper (como hace objetivo, Spirit Reaper se autodestruye!).",
+      "artes": [
+        "17814387"
+      ]
     },
     "Release Restraint": {
       "id": "75417459",
@@ -2072,7 +2540,10 @@
         "combo",
         "cierre"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "75417459"
+      ]
     },
     "Reload": {
       "id": "22589918",
@@ -2083,7 +2554,10 @@
         "buscador"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "Como gastás Reload en jugarla, terminás con 1 carta menos en mano que antes, así que guardala para cuando tu mano realmente esté trabada (o tengas varias piezas? Ojo: ¡te devuelve también las piezas de Exodia al mazo!)."
+      "ojo": "Como gastás Reload en jugarla, terminás con 1 carta menos en mano que antes, así que guardala para cuando tu mano realmente esté trabada (o tengas varias piezas? Ojo: ¡te devuelve también las piezas de Exodia al mazo!).",
+      "artes": [
+        "22589918"
+      ]
     },
     "Right Arm of the Forbidden One": {
       "id": "70903634",
@@ -2098,7 +2572,10 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 200,
-      "def": 300
+      "def": 300,
+      "artes": [
+        "70903634"
+      ]
     },
     "Right Leg of the Forbidden One": {
       "id": "8124921",
@@ -2113,7 +2590,10 @@
       "atr": "OSCURIDAD",
       "raza": "Lanzador de Conjuros",
       "atk": 200,
-      "def": 300
+      "def": 300,
+      "artes": [
+        "8124921"
+      ]
     },
     "Ring of Defense": {
       "id": "58641905",
@@ -2124,7 +2604,10 @@
         "defensa"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "Es MAGIA de Juego Rápido (no Trampa). Con la errata oficial solo frena daño de TRAMPAS (como Magic Cylinder o Ceasefire)."
+      "ojo": "Es MAGIA de Juego Rápido (no Trampa). Con la errata oficial solo frena daño de TRAMPAS (como Magic Cylinder o Ceasefire).",
+      "artes": [
+        "58641905"
+      ]
     },
     "Rising Air Current": {
       "id": "45778932",
@@ -2134,7 +2617,10 @@
       "roles": [
         "boost"
       ],
-      "tipo": "Magia de Campo"
+      "tipo": "Magia de Campo",
+      "artes": [
+        "45778932"
+      ]
     },
     "Rude Kaiser": {
       "id": "26378150",
@@ -2150,7 +2636,10 @@
       "raza": "Guerrero-Bestia",
       "atk": 1800,
       "def": 1600,
-      "ojo": "¡Ojo! Aunque tiene 1800 ATK, es Nivel 5 (pide 1 tributo!). Mucha gente se lo confunde con Nivel 4."
+      "ojo": "¡Ojo! Aunque tiene 1800 ATK, es Nivel 5 (pide 1 tributo!). Mucha gente se lo confunde con Nivel 4.",
+      "artes": [
+        "26378150"
+      ]
     },
     "Rush Recklessly": {
       "id": "70046172",
@@ -2162,7 +2651,10 @@
         "defensa"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "No la uses sobre Spirit Reaper (lo destruye por hacerle objetivo)."
+      "ojo": "No la uses sobre Spirit Reaper (lo destruye por hacerle objetivo).",
+      "artes": [
+        "70046172"
+      ]
     },
     "Sakuretsu Armor": {
       "id": "56120475",
@@ -2174,7 +2666,10 @@
         "remocion"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Selecciona objetivo (no afecta a Dragones con Lord of D. en campo) y no se puede activar cuando ataca un Ancient Gear."
+      "ojo": "Selecciona objetivo (no afecta a Dragones con Lord of D. en campo) y no se puede activar cuando ataca un Ancient Gear.",
+      "artes": [
+        "56120475"
+      ]
     },
     "Sangan": {
       "id": "26202165",
@@ -2192,7 +2687,10 @@
       "raza": "Demonio",
       "atk": 1000,
       "def": 600,
-      "ojo": "Errata moderna vs era GX: en la errata actual no podés activar la carta buscada en ese mismo turno; en las reglas clásicas de la era GX sí se podía. Acuerden cuál prefieren!"
+      "ojo": "Errata moderna vs era GX: en la errata actual no podés activar la carta buscada en ese mismo turno; en las reglas clásicas de la era GX sí se podía. Acuerden cuál prefieren!",
+      "artes": [
+        "26202165"
+      ]
     },
     "Scapegoat": {
       "id": "73915051",
@@ -2204,7 +2702,10 @@
         "combo"
       ],
       "tipo": "Magia de Juego Rápido",
-      "ojo": "Las fichas NO sirven para tributar por Dark Magician o Summoned Skull, y necesitás 4 espacios de monstruo vacíos para activarla."
+      "ojo": "Las fichas NO sirven para tributar por Dark Magician o Summoned Skull, y necesitás 4 espacios de monstruo vacíos para activarla.",
+      "artes": [
+        "73915051"
+      ]
     },
     "Shield & Sword": {
       "id": "52097679",
@@ -2215,7 +2716,10 @@
         "remocion",
         "boost"
       ],
-      "tipo": "Magia Normal"
+      "tipo": "Magia Normal",
+      "artes": [
+        "52097679"
+      ]
     },
     "Sinister Serpent": {
       "id": "8131171",
@@ -2233,7 +2737,10 @@
       "raza": "Reptil",
       "atk": 300,
       "def": 250,
-      "ojo": "Tiene errata moderna muy distinta a la clásica de la era GX (donde volvía todos los turnos). Como están jugando formato clásico casual, acuerden si usan la clásica (infinita) o la moderna."
+      "ojo": "Tiene errata moderna muy distinta a la clásica de la era GX (donde volvía todos los turnos). Como están jugando formato clásico casual, acuerden si usan la clásica (infinita) o la moderna.",
+      "artes": [
+        "8131171"
+      ]
     },
     "Skull Dice": {
       "id": "126218",
@@ -2245,7 +2752,10 @@
         "boost",
         "combo"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "126218"
+      ]
     },
     "Snatch Steal": {
       "id": "45986603",
@@ -2258,7 +2768,10 @@
         "combo"
       ],
       "tipo": "Magia de Equipo",
-      "ojo": "NO funciona sobre Gearfried the Iron Knight ni sobre Mataza the Zapper, y si se la equipás a Spirit Reaper, Spirit Reaper se autodestruye."
+      "ojo": "NO funciona sobre Gearfried the Iron Knight ni sobre Mataza the Zapper, y si se la equipás a Spirit Reaper, Spirit Reaper se autodestruye.",
+      "artes": [
+        "45986603"
+      ]
     },
     "Solemn Wishes": {
       "id": "35346968",
@@ -2269,7 +2782,10 @@
         "defensa"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "¡Ojo! Es TRAMPA Continua (se coloca un turno antes), no Magia. Si robás varias cartas juntas de un solo efecto, ganás 500 LP por el robo (no 500 por cada carta)."
+      "ojo": "¡Ojo! Es TRAMPA Continua (se coloca un turno antes), no Magia. Si robás varias cartas juntas de un solo efecto, ganás 500 LP por el robo (no 500 por cada carta).",
+      "artes": [
+        "35346968"
+      ]
     },
     "Spear Dragon": {
       "id": "31553716",
@@ -2285,7 +2801,10 @@
       "atr": "VIENTO",
       "raza": "Dragón",
       "atk": 1900,
-      "def": 0
+      "def": 0,
+      "artes": [
+        "31553716"
+      ]
     },
     "Spellbinding Circle": {
       "id": "18807109",
@@ -2296,7 +2815,11 @@
         "defensa"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "El rival todavía puede SACRIFICAR ese monstruo congelado para bajar otro (en ese caso Spellbinding Circle queda ocupando lugar en tu campo)."
+      "ojo": "El rival todavía puede SACRIFICAR ese monstruo congelado para bajar otro (en ese caso Spellbinding Circle queda ocupando lugar en tu campo).",
+      "artes": [
+        "18807109",
+        "18807108"
+      ]
     },
     "Spirit Reaper": {
       "id": "23205979",
@@ -2314,7 +2837,10 @@
       "raza": "Zombi",
       "atk": 300,
       "def": 200,
-      "ojo": "Se autodestruye si CUALQUIER carta le hace objetivo (incluso tus propias Reinforcements, Rush Recklessly o Call of the Haunted si la usás después — ¡ojo!)."
+      "ojo": "Se autodestruye si CUALQUIER carta le hace objetivo (incluso tus propias Reinforcements, Rush Recklessly o Call of the Haunted si la usás después — ¡ojo!).",
+      "artes": [
+        "23205979"
+      ]
     },
     "Staunch Defender": {
       "id": "92854392",
@@ -2326,7 +2852,10 @@
         "combo"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "El monstruo que elegís tiene que estar BOCA ARRIBA en tu campo."
+      "ojo": "El monstruo que elegís tiene que estar BOCA ARRIBA en tu campo.",
+      "artes": [
+        "92854392"
+      ]
     },
     "Steamroid": {
       "id": "44729197",
@@ -2341,7 +2870,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1800,
-      "def": 1800
+      "def": 1800,
+      "artes": [
+        "44729197"
+      ]
     },
     "Stop Defense": {
       "id": "63102017",
@@ -2353,10 +2885,13 @@
         "cierre"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Si voltea un monstruo de VOLTEO (como Magician of Faith o Cyber Jar), ¡su efecto de Volteo SÍ se activa!"
+      "ojo": "Si voltea un monstruo de VOLTEO (como Magician of Faith o Cyber Jar), ¡su efecto de Volteo SÍ se activa!",
+      "artes": [
+        "63102017"
+      ]
     },
     "Summoned Skull": {
-      "id": "70781055",
+      "id": "70781052",
       "frame": "normal",
       "efecto": "Monstruo Normal (sin efecto). 2500 ATK / 1200 DEF, Nivel 6 (¡solo pide 1 tributo!).",
       "tip": "La mejor relación costo/poder de la era clásica: pega igual que Dark Magician pidiendo 1 solo sacrificio! Y en Red-Eyes se fusiona para crear a Black Skull Dragon (3200 ATK).",
@@ -2369,7 +2904,13 @@
       "atr": "OSCURIDAD",
       "raza": "Demonio",
       "atk": 2500,
-      "def": 1200
+      "def": 1200,
+      "artes": [
+        "70781052",
+        "70781055",
+        "70781054",
+        "70781053"
+      ]
     },
     "Swords of Revealing Light": {
       "id": "72302403",
@@ -2380,7 +2921,10 @@
         "defensa"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Cuenta 3 turnos del RIVAL (se destruye al final del 3.º turno rival). Si voltea un monstruo de Volteo, su efecto se activa."
+      "ojo": "Cuenta 3 turnos del RIVAL (se destruye al final del 3.º turno rival). Si voltea un monstruo de Volteo, su efecto se activa.",
+      "artes": [
+        "72302403"
+      ]
     },
     "The Light - Hex-Sealed Fusion": {
       "id": "15717011",
@@ -2396,7 +2940,10 @@
       "raza": "Roca",
       "atk": 1000,
       "def": 1600,
-      "ojo": "¡Ojo! Su segundo efecto (sin Polymerization) solo invoca Fusiones de atributo LUZ; como Phoenix Enforcer es FUEGO y Mariner es AGUA, en este mazo SÍ necesitás Polymerization."
+      "ojo": "¡Ojo! Su segundo efecto (sin Polymerization) solo invoca Fusiones de atributo LUZ; como Phoenix Enforcer es FUEGO y Mariner es AGUA, en este mazo SÍ necesitás Polymerization.",
+      "artes": [
+        "15717011"
+      ]
     },
     "The Unfriendly Amazon": {
       "id": "65475294",
@@ -2413,7 +2960,10 @@
       "raza": "Guerrero",
       "atk": 2000,
       "def": 1000,
-      "ojo": "Su nombre en inglés no contiene 'Amazoness', así que NO cuenta para los bonus de Amazoness Tiger o Paladin."
+      "ojo": "Su nombre en inglés no contiene 'Amazoness', así que NO cuenta para los bonus de Amazoness Tiger o Paladin.",
+      "artes": [
+        "65475294"
+      ]
     },
     "Threatening Roar": {
       "id": "36361633",
@@ -2424,7 +2974,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "Si el rival ya declaró un ataque, ese ataque en curso igual termina, pero no puede declarar más. Por eso conviene activarla ANTES de que ataque (al entrar a Battle Phase)!"
+      "ojo": "Si el rival ya declaró un ataque, ese ataque en curso igual termina, pero no puede declarar más. Por eso conviene activarla ANTES de que ataque (al entrar a Battle Phase)!",
+      "artes": [
+        "36361633"
+      ]
     },
     "Thunder Dragon": {
       "id": "31786629",
@@ -2440,7 +2993,10 @@
       "atr": "LUZ",
       "raza": "Trueno",
       "atk": 1600,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "31786629"
+      ]
     },
     "Time Wizard": {
       "id": "71625222",
@@ -2457,7 +3013,10 @@
       "raza": "Lanzador de Conjuros",
       "atk": 500,
       "def": 400,
-      "ojo": "¡El clásico truco de Joey! Nunca lo tires cuando vos tenés más monstruos fuertes en mesa que el rival."
+      "ojo": "¡El clásico truco de Joey! Nunca lo tires cuando vos tenés más monstruos fuertes en mesa que el rival.",
+      "artes": [
+        "71625222"
+      ]
     },
     "Torrential Tribute": {
       "id": "53582587",
@@ -2469,7 +3028,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "No selecciona objetivo (atraviesa Lord of D. y mata a Spirit Reaper y Marshmallon). Solo se activa en respuesta a una Invocación (no cuando un monstruo es Colocado boca abajo)."
+      "ojo": "No selecciona objetivo (atraviesa Lord of D. y mata a Spirit Reaper y Marshmallon). Solo se activa en respuesta a una Invocación (no cuando un monstruo es Colocado boca abajo).",
+      "artes": [
+        "53582587"
+      ]
     },
     "Trap Hole": {
       "id": "4206964",
@@ -2481,7 +3043,10 @@
         "defensa"
       ],
       "tipo": "Trampa Normal",
-      "ojo": "NO funciona contra Invocaciones ESPECIALES (Monster Reborn, fusiones, BLS) y NO frena a Jinzo."
+      "ojo": "NO funciona contra Invocaciones ESPECIALES (Monster Reborn, fusiones, BLS) y NO frena a Jinzo.",
+      "artes": [
+        "4206964"
+      ]
     },
     "Tribute to the Doomed": {
       "id": "79759861",
@@ -2492,7 +3057,10 @@
         "remocion"
       ],
       "tipo": "Magia Normal",
-      "ojo": "Es MAGIA Normal (la jugás en tu Main Phase), no Trampa."
+      "ojo": "Es MAGIA Normal (la jugás en tu Main Phase), no Trampa.",
+      "artes": [
+        "79759861"
+      ]
     },
     "Twin-Headed Thunder Dragon": {
       "id": "54752875",
@@ -2509,7 +3077,10 @@
       "raza": "Trueno",
       "atk": 2800,
       "def": 2100,
-      "mat": "Thunder Dragon + Thunder Dragon"
+      "mat": "Thunder Dragon + Thunder Dragon",
+      "artes": [
+        "54752875"
+      ]
     },
     "UFOroid": {
       "id": "7602840",
@@ -2526,7 +3097,10 @@
       "raza": "Máquina",
       "atk": 1200,
       "def": 1200,
-      "ojo": "Es Nivel 6 (pide 1 tributo). Si no te sirve tributarlo, podés descartarlo para Monster Reincarnation o Card Destruction."
+      "ojo": "Es Nivel 6 (pide 1 tributo). Si no te sirve tributarlo, podés descartarlo para Monster Reincarnation o Card Destruction.",
+      "artes": [
+        "7602840"
+      ]
     },
     "Ultimate Offering": {
       "id": "80604091",
@@ -2539,7 +3113,11 @@
         "defensa"
       ],
       "tipo": "Trampa Continua",
-      "ojo": "También podés activarla en la Battle Phase del rival para bajar un defensor sorpresa por 500 LP!"
+      "ojo": "También podés activarla en la Battle Phase del rival para bajar un defensor sorpresa por 500 LP!",
+      "artes": [
+        "80604091",
+        "80604092"
+      ]
     },
     "United We Stand": {
       "id": "56747793",
@@ -2552,7 +3130,10 @@
         "combo"
       ],
       "tipo": "Magia de Equipo",
-      "ojo": "No se la equipes a Gearfried the Iron Knight (la destruye) ni a Spirit Reaper (se autodestruye)."
+      "ojo": "No se la equipes a Gearfried the Iron Knight (la destruye) ni a Spirit Reaper (se autodestruye).",
+      "artes": [
+        "56747793"
+      ]
     },
     "Waboku": {
       "id": "12607053",
@@ -2562,7 +3143,10 @@
       "roles": [
         "defensa"
       ],
-      "tipo": "Trampa Normal"
+      "tipo": "Trampa Normal",
+      "artes": [
+        "12607053"
+      ]
     },
     "Wall of Illusion": {
       "id": "13945283",
@@ -2580,7 +3164,10 @@
       "raza": "Demonio",
       "atk": 1000,
       "def": 1850,
-      "ojo": "El efecto se activa incluso si Wall of Illusion es destruida en esa batalla (y también si estaba boca abajo cuando la atacaron)."
+      "ojo": "El efecto se activa incluso si Wall of Illusion es destruida en esa batalla (y también si estaba boca abajo cuando la atacaron).",
+      "artes": [
+        "13945283"
+      ]
     },
     "Warrior Dai Grepher": {
       "id": "75953262",
@@ -2595,7 +3182,10 @@
       "atr": "TIERRA",
       "raza": "Guerrero",
       "atk": 1700,
-      "def": 1600
+      "def": 1600,
+      "artes": [
+        "75953262"
+      ]
     },
     "Wingweaver": {
       "id": "31447217",
@@ -2610,7 +3200,10 @@
       "atr": "LUZ",
       "raza": "Hada",
       "atk": 2750,
-      "def": 2400
+      "def": 2400,
+      "artes": [
+        "31447217"
+      ]
     },
     "Witch of the Black Forest": {
       "id": "78010363",
@@ -2628,7 +3221,10 @@
       "raza": "Lanzador de Conjuros",
       "atk": 1100,
       "def": 1200,
-      "ojo": "Errata moderna vs era GX: con la errata actual no podés activar la carta buscada ese turno, PERO si buscás la 5.ª pieza de Exodia, ganás igual al instante porque Exodia no es un efecto que se active!"
+      "ojo": "Errata moderna vs era GX: con la errata actual no podés activar la carta buscada ese turno, PERO si buscás la 5.ª pieza de Exodia, ganás igual al instante porque Exodia no es un efecto que se active!",
+      "artes": [
+        "78010363"
+      ]
     },
     "Wroughtweiler": {
       "id": "6480253",
@@ -2646,7 +3242,10 @@
       "raza": "Máquina",
       "atk": 800,
       "def": 1200,
-      "ojo": "Tienen que existir AMBOS objetivos (1 Elemental HERO + 1 Polymerization) en tu cementerio para que se active."
+      "ojo": "Tienen que existir AMBOS objetivos (1 Elemental HERO + 1 Polymerization) en tu cementerio para que se active.",
+      "artes": [
+        "6480253"
+      ]
     },
     "X-Head Cannon": {
       "id": "62651957",
@@ -2662,7 +3261,10 @@
       "atr": "LUZ",
       "raza": "Máquina",
       "atk": 1800,
-      "def": 1500
+      "def": 1500,
+      "artes": [
+        "62651957"
+      ]
     },
     "XY-Dragon Cannon": {
       "id": "2111707",
@@ -2681,7 +3283,10 @@
       "atk": 2200,
       "def": 1900,
       "mat": "X-Head Cannon + Y-Dragon Head (en campo, sin Poly)",
-      "ojo": "Las piezas tienen que estar en tu CAMPO (no en mano). No se puede revivir con Monster Reborn. Solo destruye Magias/Trampas BOCA ARRIBA."
+      "ojo": "Las piezas tienen que estar en tu CAMPO (no en mano). No se puede revivir con Monster Reborn. Solo destruye Magias/Trampas BOCA ARRIBA.",
+      "artes": [
+        "2111707"
+      ]
     },
     "XYZ-Dragon Cannon": {
       "id": "91998119",
@@ -2701,7 +3306,12 @@
       "atk": 2800,
       "def": 2600,
       "mat": "X-Head Cannon + Y-Dragon Head + Z-Metal Tank (en campo, sin Poly)",
-      "ojo": "Los 3 tienen que estar en el CAMPO (boca arriba o equipados como Unión igual cuentan). No tiene límite de 'una vez por turno'. NO se puede revivir del cementerio."
+      "ojo": "Los 3 tienen que estar en el CAMPO (boca arriba o equipados como Unión igual cuentan). No tiene límite de 'una vez por turno'. NO se puede revivir del cementerio.",
+      "artes": [
+        "91998119",
+        "91998120",
+        "91998121"
+      ]
     },
     "Y-Dragon Head": {
       "id": "65622692",
@@ -2719,7 +3329,10 @@
       "raza": "Máquina",
       "atk": 1500,
       "def": 1600,
-      "ojo": "Aunque esté equipado como Magia a X-Head Cannon, igual cuenta en campo para desterrarlo e invocar XY o XYZ-Dragon Cannon!"
+      "ojo": "Aunque esté equipado como Magia a X-Head Cannon, igual cuenta en campo para desterrarlo e invocar XY o XYZ-Dragon Cannon!",
+      "artes": [
+        "65622692"
+      ]
     },
     "YZ-Tank Dragon": {
       "id": "25119460",
@@ -2737,7 +3350,10 @@
       "atk": 2100,
       "def": 2200,
       "mat": "Y-Dragon Head + Z-Metal Tank (en campo, sin Poly)",
-      "ojo": "Las piezas deben estar en tu CAMPO. No se puede revivir del cementerio. Solo destruye monstruos BOCA ABAJO."
+      "ojo": "Las piezas deben estar en tu CAMPO. No se puede revivir del cementerio. Solo destruye monstruos BOCA ABAJO.",
+      "artes": [
+        "25119460"
+      ]
     },
     "Yellow Gadget": {
       "id": "13839120",
@@ -2754,7 +3370,10 @@
       "atr": "TIERRA",
       "raza": "Máquina",
       "atk": 1200,
-      "def": 1200
+      "def": 1200,
+      "artes": [
+        "13839120"
+      ]
     },
     "Z-Metal Tank": {
       "id": "64500000",
@@ -2772,7 +3391,10 @@
       "raza": "Máquina",
       "atk": 1500,
       "def": 1300,
-      "ojo": "Equipado en la zona de Magias igual sirve para desterrarlo y hacer XYZ o YZ-Tank Dragon."
+      "ojo": "Equipado en la zona de Magias igual sirve para desterrarlo y hacer XYZ o YZ-Tank Dragon.",
+      "artes": [
+        "64500000"
+      ]
     }
   }
 }
