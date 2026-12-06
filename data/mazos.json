@@ -70,7 +70,7 @@
           "n": "X-Head Cannon",
           "q": 2,
           "part": "main",
-          "t": "effect"
+          "t": "normal"
         },
         {
           "n": "Y-Dragon Head",
@@ -379,13 +379,13 @@
           "n": "King's Knight",
           "q": 1,
           "part": "main",
-          "t": "normal"
+          "t": "effect"
         },
         {
           "n": "Jack's Knight",
           "q": 1,
           "part": "main",
-          "t": "effect"
+          "t": "normal"
         },
         {
           "n": "Sangan",
@@ -575,7 +575,7 @@
           "n": "Gearfried the Iron Knight",
           "q": 2,
           "part": "main",
-          "t": "normal",
+          "t": "effect",
           "nw": 1
         },
         {
@@ -1756,7 +1756,7 @@
           "n": "Solemn Wishes",
           "q": 1,
           "part": "main",
-          "t": "spell",
+          "t": "trap",
           "nw": 1
         },
         {

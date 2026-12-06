@@ -114,4 +114,145 @@ td.x{color:var(--trap);font-weight:700} td.o{color:var(--ok)}
 .tlabel{width:100%;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:4px}
 .tabs{justify-content:flex-end}
 @media (max-width:700px){.tabs{justify-content:flex-start}}
-@media (prefers-reduced-motion:no-preference){.tab,.btn,.links a{transition:border-color .15s}}
+@media (prefers-reduced-motion:no-preference){.tab,.btn,.links a,.deck-card,.cchip,.sit-btn,.hand-chip{transition:border-color .15s,background-color .15s,transform .12s}}
+
+/* ===== Guía de juego (Modo Duelo) ===== */
+.tab.tab-guide{background:color-mix(in srgb,var(--a) 12%,var(--paper));border-color:color-mix(in srgb,var(--a) 50%,var(--line));font-weight:600}
+.tab.tab-guide[aria-selected="true"]{background:var(--a);color:var(--paper);border-color:var(--a);box-shadow:none}
+.tab.tab-guide[aria-selected="true"] .dot{background:var(--paper)}
+.band-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.btn-accent{background:var(--k,var(--a));color:var(--paper);border-color:var(--k,var(--a));font-weight:600}
+.btn-accent:hover{opacity:.92}
+.btn-sm{padding:4px 9px;font-size:12px}
+.links button.link-es{font:inherit;font-size:12px;font-weight:600;color:var(--k,var(--a));background:color-mix(in srgb,var(--k,var(--a)) 10%,var(--paper));border:1px solid color-mix(in srgb,var(--k,var(--a)) 45%,var(--line));padding:2px 8px;border-radius:4px;cursor:pointer;white-space:nowrap}
+.links button.link-es:hover{border-color:var(--k,var(--a))}
+
+/* Deck picker grid */
+.gbody{padding:20px;display:flex;flex-direction:column;gap:22px}
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}
+.deck-card{text-align:left;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--k);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.deck-card:hover{border-color:var(--k);transform:translateY(-1px)}
+.deck-card h3{font-family:var(--display);font-weight:400;font-size:21px;margin:0;color:var(--k);text-transform:none;letter-spacing:.01em}
+.deck-card .dc-sub{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.deck-card .dc-tag{margin:0;font-size:14px;color:var(--ink)}
+.dc-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.meta-pill{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:500}
+.meta-pill.k{border:1px solid color-mix(in srgb,var(--k) 45%,var(--line));background:color-mix(in srgb,var(--k) 9%,var(--paper));color:var(--k);font-weight:600}
+
+/* Compact deck switcher inside guide */
+.gswitch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--chip) 55%,var(--paper))}
+.gswitch-lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-right:4px}
+.gpill{font:inherit;font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.gpill .dot{width:8px;height:8px;border-radius:50%;background:var(--k)}
+.gpill[aria-current="true"]{background:var(--k);color:var(--paper);border-color:var(--k);font-weight:600}
+.gpill[aria-current="true"] .dot{background:var(--paper)}
+
+/* Subtabs inside a deck guide */
+.gsubtabs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--k) 5%,var(--paper))}
+.gsub{font:inherit;font-size:14px;font-weight:500;padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.gsub[aria-selected="true"]{background:var(--k);color:var(--paper);border-color:var(--k);font-weight:600}
+
+/* Strategy blocks */
+.gsec{display:flex;flex-direction:column;gap:12px}
+.gsec h3{font-family:var(--display);font-weight:400;font-size:21px;margin:0;color:var(--ink);text-transform:none;letter-spacing:.01em}
+.glead{margin:0;font-size:15px;max-width:74ch}
+.gboxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.gbox{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--paper);display:flex;flex-direction:column;gap:8px}
+.gbox.tint{background:color-mix(in srgb,var(--k) 5%,var(--paper));border-color:color-mix(in srgb,var(--k) 30%,var(--line))}
+.gbox h4{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.gbox p{margin:0;font-size:14px}
+
+/* Clickable card chips */
+.cchips{display:flex;flex-wrap:wrap;gap:6px}
+.cchip{font:inherit;font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;border:1px solid var(--line);border-left:4px solid var(--t,var(--k));background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-align:left}
+.cchip:hover{border-color:var(--t,var(--k));background:color-mix(in srgb,var(--t,var(--k)) 10%,var(--paper))}
+.cchip small{font-family:var(--mono);font-weight:400;color:var(--muted);font-size:11px}
+
+/* Visual flow for main trick */
+.flow-wrap{border:1px solid color-mix(in srgb,var(--k) 35%,var(--line));border-radius:10px;padding:16px;background:color-mix(in srgb,var(--k) 4%,var(--paper));display:flex;flex-direction:column;gap:14px}
+.flow-title{font-weight:600;font-size:16px;color:var(--k);margin:0}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:stretch}
+.flow-step{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px;position:relative}
+.flow-step b{font-size:14px;color:var(--k)}
+.flow-step p{margin:0;font-size:13.5px;color:var(--ink)}
+.flow-result{border-left:4px solid var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--paper));padding:10px 14px;border-radius:6px;font-size:14px}
+.flow-result b{color:var(--ok)}
+
+/* Phases */
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.phase{border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.phase-lbl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--k)}
+.phase p{margin:0;font-size:14px}
+
+/* Combos */
+.combo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.combo-card{border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--paper)}
+.combo-card.combo-ready{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 7%,var(--paper))}
+.combo-card.combo-near{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 6%,var(--paper))}
+.combo-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.combo-card h4{margin:0;font-size:15px;font-weight:600;color:var(--ink)}
+.combo-card p{margin:0;font-size:14px}
+.combo-res{font-size:13px;color:var(--ok);font-weight:500}
+.badge-ready{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--ok);color:var(--paper)}
+.badge-near{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--warn);color:var(--paper)}
+
+/* Rules alert list */
+.rules-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.rules-list li{border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 7%,var(--paper));padding:9px 12px;border-radius:0 6px 6px 0;font-size:14px}
+
+/* Interactive "Qué juego ahora" */
+.sit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px}
+.sit-btn{font:inherit;font-size:13.5px;font-weight:500;text-align:left;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.sit-btn small{font-size:12px;color:var(--muted);font-weight:400}
+.sit-btn[aria-pressed="true"]{border-color:var(--k);background:color-mix(in srgb,var(--k) 11%,var(--paper));box-shadow:inset 0 0 0 1px var(--k)}
+.sit-out{border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:12px;background:color-mix(in srgb,var(--k) 4%,var(--paper))}
+.hand-picker{display:flex;flex-wrap:wrap;gap:6px}
+.hand-chip{font:inherit;font-size:12.5px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);border-left:4px solid var(--t,var(--muted));background:var(--paper);color:var(--ink);cursor:pointer}
+.hand-chip[aria-pressed="true"]{background:var(--k);color:var(--paper);border-color:var(--k);font-weight:600}
+.hand-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.rec-list{display:flex;flex-direction:column;gap:8px}
+.rec-item{border:1px solid var(--line);border-left:4px solid var(--t);border-radius:6px;padding:10px 12px;background:var(--paper);display:flex;flex-direction:column;gap:4px}
+.rec-item-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.rec-item p{margin:0;font-size:13.5px}
+
+/* Spanish Card Encyclopedia */
+.cfilters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fchip{font:inherit;font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.fchip[aria-pressed="true"]{background:var(--k);color:var(--paper);border-color:var(--k);font-weight:600}
+.fchip.warn-chip[aria-pressed="true"]{background:var(--warn);border-color:var(--warn)}
+.ccard-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.ccard{border:1px solid var(--line);border-left:5px solid var(--t);border-radius:8px;padding:13px 14px;background:var(--paper);display:flex;flex-direction:column;gap:8px}
+.ccard-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
+.ccard-name{font-weight:600;font-size:15.5px;line-height:1.25}
+.ccard-qty{font-family:var(--mono);font-size:12px;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--ink);font-weight:600}
+.cstats{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--muted);align-items:center}
+.cstats .stat-atk{font-family:var(--mono);font-weight:600;color:var(--ink);background:var(--chip);padding:1px 7px;border-radius:4px}
+.cmat{font-size:12.5px;font-weight:600;color:var(--fusion);background:color-mix(in srgb,var(--fusion) 10%,var(--paper));padding:4px 8px;border-radius:5px}
+.cefecto{margin:0;font-size:14px;color:var(--ink)}
+.cojo{font-size:13px;background:color-mix(in srgb,var(--warn) 10%,var(--paper));border-left:3px solid var(--warn);padding:7px 10px;border-radius:0 5px 5px 0;color:var(--ink)}
+.cojo b{color:var(--warn)}
+.ctip{font-size:13px;color:var(--muted);margin:0}
+.ctip b{color:var(--ink)}
+.ccard-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:4px;font-size:12px}
+
+/* Vs Rival */
+.vs-picker{display:flex;flex-wrap:wrap;gap:8px}
+.vs-btn{font:inherit;font-size:13.5px;font-weight:500;padding:8px 13px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.vs-btn .dot{width:9px;height:9px;border-radius:50%;background:var(--rk)}
+.vs-btn[aria-pressed="true"]{border-color:var(--rk);background:color-mix(in srgb,var(--rk) 12%,var(--paper));box-shadow:inset 0 0 0 1px var(--rk);font-weight:600}
+.clash-warn{border:1px dashed var(--warn);background:color-mix(in srgb,var(--warn) 10%,var(--paper));padding:11px 14px;border-radius:8px;font-size:14px}
+.clash-warn b{color:var(--warn)}
+.vs-box{border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:14px;background:var(--paper)}
+
+/* Card Modal */
+dialog.cmodal{border:1px solid var(--line);border-radius:12px;padding:0;max-width:560px;width:calc(100% - 28px);background:var(--paper);color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+dialog.cmodal::backdrop{background:rgba(12,16,24,.62);backdrop-filter:blur(2px)}
+.cm-inner{border-top:6px solid var(--t,var(--a));padding:18px;display:flex;flex-direction:column;gap:12px}
+.cm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.cm-top h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0;color:var(--ink);text-transform:none}
+.cm-close{font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;flex:0 0 auto}
+.cm-close:hover{border-color:var(--ink)}
+.cm-art-wrap{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.cm-art{width:150px;border-radius:6px;border:1px solid var(--line);display:block;background:var(--chip)}
+.cm-art-col{flex:1;min-width:200px;display:flex;flex-direction:column;gap:8px}
+@media (max-width:520px){.cm-art{width:120px}.gbody,.gsubtabs,.gswitch{padding-inline:14px}}

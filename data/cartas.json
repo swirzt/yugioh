@@ -1,0 +1,2778 @@
+{
+  "_doc": "Enciclopedia en español de todas las cartas usadas en los mazos: estadísticas oficiales (YGOPRODeck), explicación clara del efecto, alertas de reglas/erratas y tips de uso.",
+  "cartas": {
+    "Amazoness Archer": {
+      "id": "91869203",
+      "frame": "effect",
+      "efecto": "Podés sacrificar 2 monstruos de tu campo para hacerle 1200 puntos de daño directo al rival.",
+      "tip": "Usala para rematar cuando al rival le queda poca vida (1200 o menos) o para aprovechar un monstruo que robaste con Change of Heart.",
+      "roles": [
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1400,
+      "def": 1000,
+      "ojo": "Podés sacrificarla a ella misma como uno de los 2 monstruos, y el efecto se puede activar más de una vez por turno si tenés más monstruos."
+    },
+    "Amazoness Blowpiper": {
+      "id": "73574678",
+      "frame": "effect",
+      "efecto": "En cada una de tus Standby Phases, elegí 1 monstruo boca arriba del rival: pierde 500 ATK hasta el final del turno.",
+      "tip": "Bajala en defensa (1500 DEF) para debilitar monstruos grandes turno tras turno y poder pasarlos por arriba con tus otras Amazonas.",
+      "roles": [
+        "defensa",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 800,
+      "def": 1500
+    },
+    "Amazoness Fighter": {
+      "id": "55821894",
+      "frame": "effect",
+      "efecto": "No recibís daño de batalla en los combates que involucren a esta carta.",
+      "tip": "Sirve para chocar contra un monstruo enorme sin perder vida, o para aguantar si necesitás frenar daño.",
+      "roles": [
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1500,
+      "def": 1300,
+      "ojo": "Aunque no recibís daño, ella SÍ se destruye en batalla si choca contra un monstruo con más ATK."
+    },
+    "Amazoness Paladin": {
+      "id": "47480070",
+      "frame": "effect",
+      "efecto": "Gana 100 ATK por cada monstruo 'Amazoness' que controles (se cuenta a sí misma, así que sola ya tiene 1800 ATK).",
+      "tip": "Tu mejor atacante nivel 4 de las Amazonas. Junto con Amazoness Tiger y otras Amazonas pega muy fuerte.",
+      "roles": [
+        "apertura",
+        "boost"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1700,
+      "def": 300
+    },
+    "Amazoness Swords Woman": {
+      "id": "94004268",
+      "frame": "effect",
+      "efecto": "Cualquier daño de batalla que vos recibirías en un combate con esta carta lo recibe el rival en tu lugar.",
+      "tip": "Estrellala a propósito contra un Blue-Eyes o un Ancient Gear Golem (3000 ATK): tu rival se come 1500 de daño directo!",
+      "roles": [
+        "apertura",
+        "defensa",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1500,
+      "def": 1600,
+      "ojo": "No impide que ella se destruya en batalla, pero convierte a los monstruos gigantes del rival en un problema para él."
+    },
+    "Amazoness Tiger": {
+      "id": "10979723",
+      "frame": "effect",
+      "efecto": "Solo podés controlar 1 'Amazoness Tiger' a la vez. Gana 400 ATK por cada monstruo 'Amazoness' que controles (se cuenta a sí misma: sola tiene 1500 ATK). El rival no puede atacar a otros monstruos 'Amazoness' boca arriba mientras ella esté en campo.",
+      "tip": "Es tu guardaespaldas y pegadora: con 2 Amazonas más llega a 2300 ATK y obliga al rival a pegarle a ella.",
+      "roles": [
+        "apertura",
+        "defensa",
+        "boost"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Bestia",
+      "atk": 1100,
+      "def": 1500,
+      "ojo": "Se cuenta a sí misma porque su nombre incluye 'Amazoness'. Con 1 sola en campo ya tiene 1500 ATK."
+    },
+    "Ancient Gear": {
+      "id": "31557782",
+      "frame": "effect",
+      "efecto": "Si ya controlás otro 'Ancient Gear' (la carta de exactamente ese nombre, no cualquier Ancient Gear), podés invocar esta de Modo Especial desde la mano en Posición de Ataque.",
+      "tip": "En este mazo hay 1 sola copia, así que se usa principalmente como tributo extra o para sumar contadores con Ancient Gear Castle.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 2,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 100,
+      "def": 800,
+      "ojo": "Su efecto solo funciona si controlás otra carta llamada exactamente 'Ancient Gear' (no sirve con Golem o Soldier)."
+    },
+    "Ancient Gear Beast": {
+      "id": "10509340",
+      "frame": "effect",
+      "efecto": "NO puede ser Invocada de Modo Especial. Cuando ataca, el rival no puede activar Magias ni Trampas hasta que termine el Damage Step. Además, niega los efectos de los monstruos que destruya en batalla (incluso en el cementerio).",
+      "tip": "Excelente con 1 tributo: anula monstruos molestos como Sangan, Witch of the Black Forest, Spirit Reaper, Marshmallon o Wall of Illusion!",
+      "roles": [
+        "cierre",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 2000,
+      "def": 2000,
+      "ojo": "No se puede revivir con Monster Reborn. Solo entra por Invocación por Sacrificio (1 tributo o con Ancient Gear Castle)."
+    },
+    "Ancient Gear Castle": {
+      "id": "92001300",
+      "frame": "spell",
+      "efecto": "Todos los monstruos 'Ancient Gear' ganan 300 ATK. Cada vez que cualquier jugador Invoca de Modo Normal o Coloca un monstruo, poné 1 contador acá. Si vas a Invocar por Sacrificio un 'Ancient Gear', podés sacrificar esta Magia en lugar de monstruos si tiene al menos tantos contadores como tributos pide.",
+      "tip": "Bajala cuanto antes: con los Gadgets vas a sumar contadores rapidísimo y con 2 contadores bajás un Ancient Gear Golem sin sacrificar ningún monstruo!",
+      "roles": [
+        "combo",
+        "boost"
+      ],
+      "tipo": "Magia Continua",
+      "ojo": "Los contadores se juntan también con las Invocaciones Normales/Colocaciones del RIVAL, no solo las tuyas."
+    },
+    "Ancient Gear Engineer": {
+      "id": "1953925",
+      "frame": "effect",
+      "efecto": "Niega y destruye cualquier Trampa que la elija como objetivo. Cuando ataca, el rival no puede activar Magias ni Trampas hasta el final del Damage Step. Al final del Damage Step, si atacó, elegí y destruí 1 Magia o Trampa del rival.",
+      "tip": "Con 1 tributo entra segura contra trampas como Sakuretsu Armor o Compulsory y encima te limpia la fila trasera rival después de pegar.",
+      "roles": [
+        "backrow"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 5,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1500,
+      "def": 1500
+    },
+    "Ancient Gear Golem": {
+      "id": "83104731",
+      "frame": "effect",
+      "efecto": "NO puede ser Invocado de Modo Especial. Cuando ataca, el rival no puede activar Magias ni Trampas hasta el final del Damage Step. Hace daño perforante si ataca a un monstruo en Posición de Defensa.",
+      "tip": "Tu jefe principal (3000 ATK): ignora Magic Cylinder, Sakuretsu Armor, Waboku y atraviesa muros en defensa como Giant Soldier of Stone.",
+      "roles": [
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 8,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 3000,
+      "def": 3000,
+      "ojo": "NO se puede revivir con Monster Reborn! Si cae al cementerio, recuperalo a la mano con Monster Reincarnation para volver a tributarlo."
+    },
+    "Ancient Gear Soldier": {
+      "id": "56094445",
+      "frame": "effect",
+      "efecto": "Cuando esta carta ataca, tu rival no puede activar Magias ni Trampas hasta el final del Damage Step.",
+      "tip": "Útil para rematar sin miedo a Magic Cylinder o Sakuretsu Armor, o para aprovechar el +300 ATK de Ancient Gear Castle.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1300,
+      "def": 1300
+    },
+    "Battle Ox": {
+      "id": "5053103",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1700 ATK / 1000 DEF, Nivel 4.",
+      "tip": "Buen atacante de turno 1 para presionar temprano y después servir de tributo para Summoned Skull o Red-Eyes.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero-Bestia",
+      "atk": 1700,
+      "def": 1000
+    },
+    "Black Dragon's Chick": {
+      "id": "36262024",
+      "frame": "effect",
+      "efecto": "Podés mandar esta carta boca arriba de tu campo al cementerio para Invocar de Modo Especial 1 'Red-Eyes Black Dragon' desde tu mano.",
+      "tip": "Tu mejor atajo: bajás el pollito y el mismo turno ya tenés un Red-Eyes (2400 ATK) en campo sin pagar 2 tributos!",
+      "roles": [
+        "combo",
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Dragón",
+      "atk": 800,
+      "def": 500,
+      "ojo": "Tiene que estar boca arriba en el campo para activar su efecto (no se descarta de la mano)."
+    },
+    "Black Luster Soldier - Envoy of the Beginning": {
+      "id": "72989439",
+      "frame": "effect",
+      "efecto": "No se puede Invocar Normal/Colocar. Se Invoca de Modo Especial desde la mano desterrando 1 monstruo de LUZ y 1 de OSCURIDAD de tu cementerio. Una vez por turno podés elegir 1 efecto: (1) Desterrá 1 monstruo en el campo (este turno BLS no puede atacar); o (2) Si destruye un monstruo rival en batalla, puede hacer un segundo ataque seguido.",
+      "tip": "La carta más fuerte de Magos de Yugi. Usá su destierro contra muros indestructibles (Marshmallon, Spirit Reaper) o su doble ataque para cerrar el duelo.",
+      "roles": [
+        "cierre",
+        "remocion",
+        "cementerio"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 8,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 3000,
+      "def": 2500,
+      "ojo": "Los materiales (1 LUZ y 1 OSCURIDAD) se destierran del CEMENTERIO, no del campo ni de la mano. Una vez invocado bien, sí se puede revivir después con Monster Reborn."
+    },
+    "Black Skull Dragon": {
+      "id": "11901678",
+      "frame": "fusion",
+      "efecto": "Monstruo de Fusión sin efecto adicional (3200 ATK / 2500 DEF). Le gana en batalla incluso a Blue-Eyes White Dragon.",
+      "tip": "El remate soñado de Dragones de Joey: 3200 ATK pasa por encima de casi cualquier monstruo clásico.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 9,
+      "atr": "OSCURIDAD",
+      "raza": "Dragón",
+      "atk": 3200,
+      "def": 2500,
+      "mat": "Summoned Skull + Red-Eyes Black Dragon"
+    },
+    "Blue-Eyes Ultimate Dragon": {
+      "id": "23995348",
+      "frame": "fusion",
+      "efecto": "Monstruo de Fusión sin efecto adicional (4500 ATK / 3800 DEF). El monstruo con más ATK de toda la carpeta.",
+      "tip": "En Kaiba no usás Polymerization: juntá los 3 Blue-Eyes en cementerio o campo y bajalo de una con Dragon's Mirror!",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 12,
+      "atr": "LUZ",
+      "raza": "Dragón",
+      "atk": 4500,
+      "def": 3800,
+      "mat": "Blue-Eyes White Dragon ×3"
+    },
+    "Blue-Eyes White Dragon": {
+      "id": "89631144",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 3000 ATK / 2500 DEF, Nivel 8 (pide 2 tributos).",
+      "tip": "No te apures a tributar dos monstruos si el rival tiene trampas. Muchas veces rinde más descartarlo con Card Destruction y revivirlo con Monster Reborn, Premature Burial o Call of the Haunted.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 8,
+      "atr": "LUZ",
+      "raza": "Dragón",
+      "atk": 3000,
+      "def": 2500
+    },
+    "Bottomless Trap Hole": {
+      "id": "29401950",
+      "frame": "trap",
+      "efecto": "Cuando tu rival Invoca (Normal, Volteo o Especial) uno o más monstruos con 1500 o más ATK: destruí esos monstruos y desterralos del juego.",
+      "tip": "Guardala para monstruos grandes del rival (Blue-Eyes, Dark Magician, fusiones o jefes): al desterrarlos, no los puede revivir con Monster Reborn.",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "No selecciona objetivo (pasa por encima de Lord of D.!). Si el monstruo tiene menos de 1500 ATK, no podés activarla."
+    },
+    "Bubble Shuffle": {
+      "id": "61968753",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: elegí 1 'Elemental HERO Bubbleman' en Ataque tuyo y 1 monstruo en Ataque del rival; cambiá ambos a Defensa, sacrificá a Bubbleman e Invocá de Modo Especial 1 'Elemental HERO' desde tu mano.",
+      "tip": "Usala para bajar gratis a Elemental HERO Neos (2500 ATK) desde tu mano sin pagar 2 tributos, y además dejás al monstruo fuerte rival en defensa.",
+      "roles": [
+        "combo",
+        "defensa"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "Ambos monstruos tienen que estar boca arriba en Posición de ATAQUE para poder activarla."
+    },
+    "Buster Blader": {
+      "id": "78193832",
+      "frame": "effect",
+      "efecto": "Gana 500 ATK por cada monstruo tipo Dragón en el campo y en el cementerio del rival.",
+      "tip": "Contra Dragones de Kaiba o Dragones de Joey es un monstruo imparable (fácil pasa los 4000 ATK). Además es material de Dark Paladin.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 7,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 2600,
+      "def": 2300,
+      "ojo": "Solo cuenta los Dragones del RIVAL (en campo y cementerio). En cambio Dark Paladin cuenta los Dragones de ambos jugadores."
+    },
+    "Call of the Haunted": {
+      "id": "97077563",
+      "frame": "trap",
+      "efecto": "Trampa Continua: elegí 1 monstruo en tu cementerio e Invocalo de Modo Especial en Posición de Ataque. Si esta Trampa deja el campo, destruí ese monstruo. Si ese monstruo es destruido, destruí esta Trampa.",
+      "tip": "Como es Trampa, podés activarla en la End Phase del rival para que tu monstruo ya pueda atacar apenas empieza tu turno, o en respuesta a un ataque para bloquear.",
+      "roles": [
+        "cementerio",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (como Ancient Gear Golem) ni fusiones XYZ."
+    },
+    "Card Destruction": {
+      "id": "72892473",
+      "frame": "spell",
+      "efecto": "Ambos jugadores descartan toda su mano y roban la misma cantidad de cartas que descartaron.",
+      "tip": "Excelente cuando tu mano está trabada, cuando querés cargar monstruos grandes al cementerio para revivirlos, o para arruinarle la mano a un rival que jugó Exodia o buscó cartas.",
+      "roles": [
+        "buscador",
+        "cementerio"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Si tu mano tiene 0 cartas además de esta, no podés activarla (al menos un jugador tiene que poder descartar 1 carta)."
+    },
+    "Card of Sanctity": {
+      "id": "42664989",
+      "frame": "spell",
+      "efecto": "Oficial (TCG): Destierras TODAS tus otras cartas en campo y mano (al menos 1 en campo y 1 en mano) para robar hasta tener 2 cartas. Versión Anime (regla de la casa): Ambos jugadores roban hasta tener 6 cartas en mano.",
+      "tip": "Acuerden antes del duelo si juegan la versión Anime (como sugiere el mazo de Exodia) o la oficial. En versión Anime es tu mejor motor de robo con Infinite Cards.",
+      "roles": [
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "¡MUY IMPORTANTE! Las cartas fake suelen tener texto roto o el efecto del anime ('ambos roban hasta 6'). La carta oficial de Konami destierra todo tu campo y mano para robar solo 2. Definan antes de empezar cuál usan!"
+    },
+    "Ceasefire": {
+      "id": "36468556",
+      "frame": "trap",
+      "efecto": "Volteá boca arriba (en Defensa) todos los monstruos boca abajo en el campo (NO se activan sus efectos de Volteo) y hacele 500 de daño al rival por cada Monstruo de Efecto boca arriba en el campo (tuyos y suyos).",
+      "tip": "Te sirve tanto para cancelar un Magician of Faith / Cyber Jar / Marshmallon boca abajo sin disparar su efecto, como para meter 1500–2500 de daño sorpresa y ganar el duelo.",
+      "roles": [
+        "cierre",
+        "remocion"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Para activarla tiene que haber al menos 1 monstruo boca abajo O 1 Monstruo de Efecto en el campo."
+    },
+    "Chain Destruction": {
+      "id": "1248895",
+      "frame": "trap",
+      "efecto": "Cuando se Invoca un monstruo con 2000 o menos ATK: elegilo y destruí TODAS las otras copias con ese mismo nombre en la mano y el Main Deck de su dueño.",
+      "tip": "El monstruo en campo NO se destruye, solo las copias extra en mano y mazo. Muy molesta contra Gadgets, Giant Soldier of Stone, Wall of Illusion o Thunder Dragon.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Ojo: NO destruye al monstruo que acaba de entrar al campo, solo limpia sus copias del mazo y la mano del rival."
+    },
+    "Change of Heart": {
+      "id": "4031928",
+      "frame": "spell",
+      "efecto": "Elegí 1 monstruo del rival (boca arriba o boca abajo) y tomá su control hasta el final de este turno.",
+      "tip": "Una de las cartas más fuertes del juego: robá su monstruo más grande para pegar directo y, si todavía tenés tu Invocación Normal, sacrificalo en Main Phase 2 para bajar tu propio jefe!",
+      "roles": [
+        "remocion",
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "El monstruo vuelve al rival al final del turno solo si sigue en el campo. Si lo sacrificás o lo fusionás, se va al cementerio del rival."
+    },
+    "Chaos Sorcerer": {
+      "id": "9596126",
+      "frame": "effect",
+      "efecto": "No se puede Invocar Normal/Colocar. Se Invoca de Modo Especial desde la mano desterrando 1 monstruo de LUZ y 1 de OSCURIDAD de tu cementerio. Una vez por turno, podés elegir 1 monstruo boca arriba en el campo y desterrarlo (este turno Chaos Sorcerer no puede atacar).",
+      "tip": "Versión más accesible de Black Luster Soldier: sacá de encima cualquier jefe del rival sin mandarlo al cementerio.",
+      "roles": [
+        "cierre",
+        "remocion",
+        "cementerio"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 2300,
+      "def": 2000,
+      "ojo": "Solo puede desterrar monstruos BOCA ARRIBA, y el turno que usa el efecto no puede atacar."
+    },
+    "Compulsory Evacuation Device": {
+      "id": "94192409",
+      "frame": "trap",
+      "efecto": "Elegí 1 monstruo en el campo (tuyo o del rival) y devolvelo a la mano de su dueño.",
+      "tip": "Devastadora contra Fusiones (vuelven al Extra Deck!) y contra monstruos de 2 tributos que al rival le costó bajar. También podés rescatar un monstruo tuyo si le tiran una trampa.",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Si se la tirás a una Fusión (como Dark Paladin, XYZ o Phoenix Enforcer), vuelve al Extra Deck en vez de a la mano."
+    },
+    "Curse of Dragon": {
+      "id": "28279543",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2000 ATK / 1500 DEF, Nivel 5 (pide 1 tributo).",
+      "tip": "Con 1 tributo pega decente, y junto a Gaia The Fierce Knight + Polymerization forma a Gaia the Dragon Champion (2600 ATK).",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 5,
+      "atr": "OSCURIDAD",
+      "raza": "Dragón",
+      "atk": 2000,
+      "def": 1500
+    },
+    "Cyber Gymnast": {
+      "id": "76763417",
+      "frame": "effect",
+      "efecto": "Una vez por turno, podés descartar 1 carta para elegir y destruir 1 monstruo en Posición de Ataque boca arriba que controle el rival.",
+      "tip": "Tiene 1800 DEF para aguantar y te resuelve monstruos gigantes del rival descartando cualquier carta que te sobre.",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 800,
+      "def": 1800,
+      "ojo": "Solo destruye monstruos en Posición de ATAQUE boca arriba."
+    },
+    "Cyber Jar": {
+      "id": "34124316",
+      "frame": "effect",
+      "efecto": "VOLTEO: Destruí TODOS los monstruos en el campo. Después ambos jugadores muestran las 5 cartas de arriba de su mazo, Invocan de Modo Especial todos los monstruos de Nivel 4 o menos (en Ataque boca arriba o Defensa boca abajo) y se quedan el resto en la mano.",
+      "tip": "Botón de reinicio total cuando vas perdiendo en campo: limpia los jefes del rival y te llena la mano y la mesa.",
+      "roles": [
+        "remocion",
+        "buscador",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Volteo",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Roca",
+      "atk": 900,
+      "def": 900,
+      "ojo": "Las cartas que NO son monstruos de nivel 4 o menos (Magias, Trampas y monstruos de nivel 5+) van a la MANO, no al cementerio."
+    },
+    "Cyber Phoenix": {
+      "id": "3370104",
+      "frame": "effect",
+      "efecto": "Mientras esté en Posición de Ataque, niega cualquier efecto de Magia o Trampa que seleccione como objetivo a exactamente 1 Máquina tuya. Cuando es destruida en batalla y va al cementerio, robás 1 carta.",
+      "tip": "Dejala en Ataque para proteger a tus Gadgets y Golems contra Sakuretsu Armor, Compulsory, Snatch Steal o Change of Heart — y si te la matan en combate, robás carta!",
+      "roles": [
+        "apertura",
+        "defensa",
+        "buscador"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "FUEGO",
+      "raza": "Máquina",
+      "atk": 1200,
+      "def": 1600,
+      "ojo": "Ojo: también niega TUS PROPIAS Magias/Trampas que elijan 1 Máquina (como Machine Conversion Factory o Reinforcements)."
+    },
+    "Cyber Shadow Gardna": {
+      "id": "90440725",
+      "frame": "trap",
+      "efecto": "Trampa Continua: solo en la Main Phase del rival podés Invocarla de Modo Especial como monstruo Máquina (sigue contando como Trampa). Cuando un monstruo rival la ataca, copia el ATK y DEF del atacante. En la End Phase rival vuelve a colocarse boca abajo.",
+      "tip": "Muro molesto que empata en ataque contra el monstruo más grande del rival (si te ataca con Blue-Eyes, se vuelve 3000/2500 y se matan los dos, o lo frena de atacar!).",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "Solo podés activarla durante la Main Phase de tu RIVAL, no en la Battle Phase ni en tu turno."
+    },
+    "D - Time": {
+      "id": "99075257",
+      "frame": "trap",
+      "efecto": "Cuando un monstruo 'Elemental HERO' boca arriba que controlás deja el campo (destruido, devuelto, sacrificado, etc.): buscá 1 'Destiny HERO' de tu mazo con Nivel igual o menor al nivel original de ese Elemental HERO y agregalo a tu mano.",
+      "tip": "Si se va Sparkman (Lv4) o Bubbleman (Lv4), buscás Fear Monger. Si se va Neos (Lv7) o una Fusión (Lv6–7), podés buscar Dasher (Lv6)!",
+      "roles": [
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "D.D. Warrior": {
+      "id": "37043180",
+      "frame": "effect",
+      "efecto": "Después del cálculo de daño, cuando esta carta batalla contra un monstruo: desterrá a ambos monstruos (al rival y a D.D. Warrior).",
+      "tip": "Tu mejor respuesta contra monstruos indestructibles o enormes: estrellalo (o dejalo boca abajo) contra Blue-Eyes, Marshmallon o Spirit Reaper y se van los dos fuera del juego!",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1200,
+      "def": 1000,
+      "ojo": "El efecto es OBLIGATORIO y ocurre después del cálculo de daño (igual recibís el daño de batalla si chocó en ataque)."
+    },
+    "Dark Blade": {
+      "id": "11321183",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1800 ATK / 1500 DEF, Nivel 4.",
+      "tip": "Guerrero buscable con Reinforcement of the Army y excelente pegador desde el primer turno.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": 1800,
+      "def": 1500
+    },
+    "Dark Hole": {
+      "id": "53129443",
+      "frame": "spell",
+      "efecto": "Destruí TODOS los monstruos en el campo (tuyos y del rival).",
+      "tip": "Usala cuando el rival tiene ventaja de monstruos y vos tenés el campo vacío (o un monstruo que querés mandar al cementerio como Sangan o Witch), y después bajá tu monstruo para pegar directo.",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "No selecciona objetivo, así que destruye Dragones aunque esté Lord of D. en campo, y destruye a Spirit Reaper y Marshmallon."
+    },
+    "Dark Magician": {
+      "id": "46986419",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2500 ATK / 2100 DEF, Nivel 7 (pide 2 tributos).",
+      "tip": "Evitá gastar 2 tributos si podés bajarlo con Magical Dimension o revivirlo con Monster Reborn / Call of the Haunted. También sirve para fusionar Dark Paladin y potenciar a Dark Magician Girl.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 7,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 2500,
+      "def": 2100
+    },
+    "Dark Magician Girl": {
+      "id": "38033125",
+      "frame": "effect",
+      "efecto": "Gana 300 ATK por cada 'Dark Magician' o 'Magician of Black Chaos' en los cementerios de ambos jugadores.",
+      "tip": "Solo pide 1 tributo (o entra con Magical Dimension). Con 2 Dark Magician en cementerio ya llega a 2600 ATK.",
+      "roles": [
+        "cierre",
+        "boost"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 2000,
+      "def": 1700
+    },
+    "Dark Paladin": {
+      "id": "98502115",
+      "frame": "fusion",
+      "efecto": "Debe ser Invocado por Fusión. Cuando se activa cualquier Carta Mágica, podés descartar 1 carta para negar y destruir esa Magia (las veces que quieras por turno mientras tengas mano). Además gana 500 ATK por cada Dragón en el campo y en ambos cementerios.",
+      "tip": "Contra Dragones de Kaiba o Dragones de Joey gana solo: anula Monster Reborn, Dark Hole y Dragon's Mirror, y se infla a más de 4000 ATK.",
+      "roles": [
+        "cierre",
+        "combo",
+        "backrow"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 8,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 2900,
+      "def": 2400,
+      "mat": "Dark Magician + Buster Blader",
+      "ojo": "No puede ser Invocado de Modo Especial del cementerio (no sirve Monster Reborn). Su negación NO es una vez por turno."
+    },
+    "De-Spell": {
+      "id": "19159413",
+      "frame": "spell",
+      "efecto": "Elegí 1 Magia boca arriba o 1 carta Magia/Trampa boca abajo en el campo: si es una Magia, destruila. (Si estaba boca abajo, se muestra; si resulta ser Trampa, queda boca abajo sin destruirse).",
+      "tip": "Guardala para Magias Continuas o de Campo molestas (Swords of Revealing Light, Messenger of Peace, Level Limit - Area B, Harpies' Hunting Ground, United We Stand).",
+      "roles": [
+        "backrow"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Solo destruye MAGIAS, nunca Trampas. Al menos si le apuntás a una carta boca abajo, espiás qué trampa tiene el rival."
+    },
+    "Destiny HERO - Dasher": {
+      "id": "81866673",
+      "frame": "effect",
+      "efecto": "Una vez por turno, podés sacrificar otro monstruo para darle +1000 ATK (3100) hasta el final del turno. Si ataca, pasa a Defensa al final de la Battle Phase. Además, UNA SOLA VEZ mientras esté en tu cementerio, cuando robás un monstruo en tu Draw Phase, podés mostrarlo e Invocarlo de Modo Especial gratis!",
+      "tip": "Incluso muerto en el cementerio te da valor gigante: cuando robás a Elemental HERO Neos o Dreadmaster en tu Draw Phase, ¡lo bajás gratis sin tributos!",
+      "roles": [
+        "cierre",
+        "cementerio",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": 2100,
+      "def": 1000,
+      "ojo": "Su efecto de cementerio solo se puede usar UNA vez por duelo por cada copia que esté en el cementerio, y solo con la carta que robás en tu Draw Phase."
+    },
+    "Destiny HERO - Dogma": {
+      "id": "17132130",
+      "frame": "effect",
+      "efecto": "No se puede Invocar Normal/Colocar. Se Invoca de Modo Especial desde la mano sacrificando 3 monstruos (al menos 1 debe ser 'Destiny HERO'). En la siguiente Standby Phase del rival, si sigue boca arriba, la vida del rival se reduce a la MITAD.",
+      "tip": "3400 ATK y corta la vida del rival a la mitad. Usá Change of Heart o Monster Reborn para juntar el tercer tributo más fácil.",
+      "roles": [
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 8,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": 3400,
+      "def": 2400,
+      "ojo": "Al menos UNO de los 3 sacrificios tiene que ser un 'Destiny HERO'. No se puede revivir del cementerio con Monster Reborn."
+    },
+    "Destiny HERO - Dreadmaster": {
+      "id": "40591390",
+      "frame": "effect",
+      "efecto": "Su ATK y DEF son iguales a la suma del ATK original de TODOS los otros monstruos 'Destiny HERO' que controles. El turno en que es Invocado de Modo Especial, tus 'Destiny HERO' no pueden ser destruidos y no recibís daño de batalla con ellos. (Su efecto extra solo aplica si entra por 'Clock Tower Prison', que no está en el mazo).",
+      "tip": "No lo bajes solo (tendría 0 ATK!). Bajalo junto a Dasher (2100) o Fear Monger (1000), o revivilo con Fear Monger / Monster Reborn para activar su turno de protección.",
+      "roles": [
+        "cierre",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 8,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": "?",
+      "def": "?",
+      "ojo": "¡Ojo! Sin otros Destiny HERO en tu campo su ATK es 0. Y NO se invoca solo desde la mano: entra por 2 tributos o revivido (Monster Reborn, Fear Monger, Dasher)."
+    },
+    "Destiny HERO - Fear Monger": {
+      "id": "80744121",
+      "frame": "effect",
+      "efecto": "Si fue destruido en batalla y enviado al cementerio, durante tu próxima Standby Phase podés revivir de Modo Especial 1 monstruo 'Destiny HERO' de tu cementerio (excepto otro Fear Monger).",
+      "tip": "El puente ideal para revivir a Dasher (2100 ATK) o Dreadmaster sin pagar tributos! Si tenés Destiny Signal, buscá Fear Monger para preparar el turno siguiente.",
+      "roles": [
+        "cementerio",
+        "combo",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": 1000,
+      "def": 1000,
+      "ojo": "Solo activa su efecto si fue destruido EN BATALLA (no por Fissure o Dark Hole)."
+    },
+    "Destiny Signal": {
+      "id": "35464895",
+      "frame": "trap",
+      "efecto": "Cuando un monstruo tuyo es destruido en batalla y enviado al cementerio: Invocá de Modo Especial 1 'Destiny HERO' de Nivel 4 o menos desde tu mano o mazo.",
+      "tip": "En este mazo trae a Destiny HERO - Fear Monger directo del mazo (para aguantar y preparar revivir a Dasher/Dreadmaster).",
+      "roles": [
+        "buscador",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Dian Keto the Cure Master": {
+      "id": "84257640",
+      "frame": "spell",
+      "efecto": "Ganás 1000 Puntos de Vida.",
+      "tip": "En Exodia te compra un turno extra de supervivencia y paga 10 turnos de Messenger of Peace.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Dice Re-Roll": {
+      "id": "83241722",
+      "frame": "trap",
+      "efecto": "Una vez durante el resto de este turno, cuando cualquier jugador tire un dado, podés obligarlo a volver a tirar.",
+      "tip": "Usala en el mismo turno que Skull Dice o Graceful Dice si te sale un 1 o 2 (para mejorar tu tirada y dar vuelta un combate).",
+      "roles": [
+        "combo",
+        "boost"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Es una Trampa Normal: tiene que estar colocada desde el turno anterior. Activás Dice Re-Roll antes o en cadena, y podés repetir la tirada mala."
+    },
+    "Dimension Wall": {
+      "id": "67095270",
+      "frame": "trap",
+      "efecto": "Activala cuando un monstruo rival declara un ataque: en lugar de vos, tu rival recibe todo el daño de batalla de ese combate.",
+      "tip": "Parecida a Magic Cylinder pero aún mejor contra monstruos que no pueden ser seleccionados por efectos (como Dragones con Lord of D.): no hace objetivo!",
+      "roles": [
+        "defensa",
+        "cierre"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Ojo: el ataque NO se niega (si tenías un monstruo débil en ataque, igual se destruye, pero el daño se lo come el rival)."
+    },
+    "Dragon Treasure": {
+      "id": "1435851",
+      "frame": "spell",
+      "efecto": "Solo se equipa a un monstruo tipo Dragón: gana +300 ATK y +300 DEF.",
+      "tip": "Lleva a Red-Eyes a 2700 ATK (pasa por encima de Dark Magician y Summoned Skull!) y a Black Skull Dragon a 3500 ATK.",
+      "roles": [
+        "boost"
+      ],
+      "tipo": "Magia de Equipo"
+    },
+    "Dragon's Mirror": {
+      "id": "71490127",
+      "frame": "spell",
+      "efecto": "Invocá por Fusión 1 Monstruo de Fusión tipo Dragón desde tu Extra Deck, desterrando los materiales indicados desde tu campo o tu cementerio.",
+      "tip": "Tu gran remate en Kaiba: apenas juntes 3 Blue-Eyes entre campo y cementerio, bajás Blue-Eyes Ultimate Dragon (4500 ATK) con una sola carta!",
+      "roles": [
+        "cierre",
+        "combo",
+        "cementerio"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "A diferencia de Polymerization, NO usa cartas de la mano: solo de tu CAMPO o CEMENTERIO."
+    },
+    "Draining Shield": {
+      "id": "43250041",
+      "frame": "trap",
+      "efecto": "Cuando un monstruo rival declara un ataque: elegilo, negá ese ataque y ganá Puntos de Vida iguales a su ATK.",
+      "tip": "Te salva de un golpe grande y te cura 2500–3000 LP de golpe, dándote aire para remontar.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Drillroid": {
+      "id": "71218746",
+      "frame": "effect",
+      "efecto": "Si esta carta ataca a un monstruo en Posición de Defensa (boca arriba o boca abajo), destruilo por efecto antes del cálculo de daño.",
+      "tip": "Destructor de muros: limpia Giant Soldier of Stone, Wall of Illusion, Mystical Elf y hasta Marshmallon sin comerte daño ni activar efectos de Volteo!",
+      "roles": [
+        "apertura",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1600,
+      "def": 1600,
+      "ojo": "Si ataca a un monstruo boca abajo, lo destruye SIN voltearlo (así que NO se activa Magician of Faith ni Cyber Jar ni el 1000 de daño de Marshmallon)."
+    },
+    "Dust Tornado": {
+      "id": "60082869",
+      "frame": "trap",
+      "efecto": "Elegí y destruí 1 Magia o Trampa del rival. Después, podés Colocar 1 Magia o Trampa desde tu mano.",
+      "tip": "Activala en la End Phase del rival sobre una carta recién colocada antes de que pueda usarla, y aprovechá para bajar otra Trampa tuya lista para el turno siguiente.",
+      "roles": [
+        "backrow"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "E - Emergency Call": {
+      "id": "213326",
+      "frame": "spell",
+      "efecto": "Buscá 1 monstruo 'Elemental HERO' de tu mazo y agregalo a tu mano.",
+      "tip": "Tu mejor comodín en HEROs: traé Sparkman (1600 ATK) para pelear, Burstinatrix/Bubbleman si tenés Polymerization, o Neos si tenés Aqua Dolphin o Bubble Shuffle.",
+      "roles": [
+        "buscador",
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Elegant Egotist": {
+      "id": "90219263",
+      "frame": "spell",
+      "efecto": "Si hay una 'Harpie Lady' en el campo: Invocá de Modo Especial 1 'Harpie Lady' o 'Harpie Lady Sisters' desde tu mano o tu mazo.",
+      "tip": "La jugada estrella de las Harpías: con Harpie Lady en mesa bajás Harpie Lady Sisters directo del mazo (y si está Harpies' Hunting Ground, destruís otra Magia/Trampa rival!).",
+      "roles": [
+        "combo",
+        "buscador"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Harpie Lady Sisters NO se puede bajar normal: esta es la única forma de invocarla por primera vez."
+    },
+    "Elemental HERO Aqua Neos": {
+      "id": "55171412",
+      "frame": "fusion",
+      "efecto": "Se invoca de Modo Especial devolviendo a Neos y Aqua Dolphin de tu campo al mazo (SIN Polymerization). Una vez por turno podés descartar 1 carta para destruir 1 carta al azar de la mano rival. En la End Phase vuelve al Extra Deck.",
+      "tip": "2500 ATK sin gastar Polymerization y le sacás una carta de la mano al rival. Aprovechalo para pegar fuerte ese turno porque al final del turno vuelve al Extra Deck.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 7,
+      "atr": "AGUA",
+      "raza": "Guerrero",
+      "atk": 2500,
+      "def": 2000,
+      "mat": "Elemental HERO Neos + Neo-Spacian Aqua Dolphin (en campo, sin Poly)",
+      "ojo": "Vuelve al Extra Deck automáticamente en tu End Phase, así que dejate alguna trampa defensiva para no quedar regalado."
+    },
+    "Elemental HERO Bubbleman": {
+      "id": "79979666",
+      "frame": "effect",
+      "efecto": "Si es la ÚNICA carta en tu mano, podés Invocarlo de Modo Especial desde la mano. Cuando es Invocado, si no tenés NINGUNA otra carta en mano ni en el campo, podés robar 2 cartas.",
+      "tip": "Gran carta de remontada cuando te quedaste sin nada en mano ni mesa: baja gratis y te roba 2. También es material de Mariner y de Bubble Shuffle.",
+      "roles": [
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "AGUA",
+      "raza": "Guerrero",
+      "atk": 800,
+      "def": 1200,
+      "ojo": "Para robar las 2 cartas tu campo tiene que estar 100% VACÍO (ni una trampa boca abajo) y tu mano vacía."
+    },
+    "Elemental HERO Burstinatrix": {
+      "id": "58932615",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1200 ATK / 800 DEF, Nivel 3.",
+      "tip": "Material clave para fusionar a Elemental HERO Phoenix Enforcer junto a The Light - Hex-Sealed Fusion y Polymerization.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 3,
+      "atr": "FUEGO",
+      "raza": "Guerrero",
+      "atk": 1200,
+      "def": 800
+    },
+    "Elemental HERO Mariner": {
+      "id": "14225239",
+      "frame": "fusion",
+      "efecto": "Solo puede ser Invocado por Fusión. Mientras tengas al menos 1 carta boca abajo en tu zona de Magias y Trampas, puede atacar directamente a los Puntos de Vida del rival.",
+      "tip": "1400 de daño directo pasando por encima de cualquier muro defensivo. Ideal para cerrar duelos trabados.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 5,
+      "atr": "AGUA",
+      "raza": "Guerrero",
+      "atk": 1400,
+      "def": 1000,
+      "mat": "Elemental HERO Bubbleman + Elemental HERO Avian (o The Light - Hex-Sealed Fusion)"
+    },
+    "Elemental HERO Neos": {
+      "id": "89943723",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2500 ATK / 2000 DEF, Nivel 7 (pide 2 tributos).",
+      "tip": "No hace falta pagar 2 tributos: bajalo con Bubble Shuffle, Monster Reborn o el efecto de cementerio de Dasher! Junto a Aqua Dolphin forma a Aqua Neos.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 7,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 2500,
+      "def": 2000
+    },
+    "Elemental HERO Phoenix Enforcer": {
+      "id": "41436536",
+      "frame": "fusion",
+      "efecto": "Solo puede ser Invocado por Fusión. Esta carta NO puede ser destruida en batalla.",
+      "tip": "Excelente muro ofensivo de 2100 ATK: nadie lo puede bajar a golpes. Cuidalo de trampas/magias de destrucción (Fissure, Bottomless, Compulsory).",
+      "roles": [
+        "cierre",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 6,
+      "atr": "FUEGO",
+      "raza": "Guerrero",
+      "atk": 2100,
+      "def": 1200,
+      "mat": "Elemental HERO Avian (o The Light - Hex-Sealed Fusion) + Elemental HERO Burstinatrix",
+      "ojo": "¡Ojo con confusión común! Esta carta NO gana ATK por HEROs en cementerio (ese es Shining Phoenix Enforcer). Su único efecto es ser indestructible en batalla."
+    },
+    "Elemental HERO Sparkman": {
+      "id": "20721928",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1600 ATK / 1400 DEF, Nivel 4.",
+      "tip": "Tu mejor Elemental HERO de nivel 4 para pelear en los primeros turnos y habilitar Hero Barrier / R - Righteous Justice.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 1600,
+      "def": 1400
+    },
+    "Elemental Recharge": {
+      "id": "36586443",
+      "frame": "trap",
+      "efecto": "Ganás 1000 Puntos de Vida por cada monstruo 'Elemental HERO' boca arriba que controles.",
+      "tip": "Guardala para activarla en respuesta a una destrucción o cuando tengas 2 o 3 Elemental HEROs en mesa para curarte 2000–3000 LP.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Exiled Force": {
+      "id": "74131780",
+      "frame": "effect",
+      "efecto": "Podés sacrificar esta carta en tu campo para elegir y destruir 1 monstruo en el campo (boca arriba o boca abajo).",
+      "tip": "Buscable con Reinforcement of the Army! Es una 'remoción con patas' que liquida a Blue-Eyes, Marshmallon, Spirit Reaper o cualquier jefe sin importar su ATK.",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1000,
+      "def": 1000,
+      "ojo": "Como se sacrifica como costo, su efecto se resuelve incluso contra cartas que niegan monstruos en campo."
+    },
+    "Exodia the Forbidden One": {
+      "id": "33396948",
+      "frame": "effect",
+      "efecto": "Si tenés las 5 piezas (Cabeza + Brazo Izquierdo + Brazo Derecho + Pierna Izquierda + Pierna Derecha) juntas en tu mano, GANÁS EL DUELO instantáneamente.",
+      "tip": "NUNCA la bajes al campo salvo emergencia extrema: las 5 piezas tienen que estar en tu MANO al mismo tiempo.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 1000,
+      "def": 1000,
+      "ojo": "La victoria de Exodia NO se puede negar ni encadenar: apenas terminás de resolver el robo/búsqueda que junta las 5 piezas, ganás (incluso bajo la errata moderna de Witch of the Black Forest!)."
+    },
+    "Fissure": {
+      "id": "66788016",
+      "frame": "spell",
+      "efecto": "Destruí el monstruo boca arriba del rival que tenga el MENOR ATK (si empatan, elegís vos cuál).",
+      "tip": "Ideal cuando el rival tiene un solo monstruo gigante en campo: lo borra sin hacer objetivo (atraviesa Lord of D.!).",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "NO selecciona objetivo y solo mira monstruos BOCA ARRIBA. Si hay un bicho chico al lado de un jefe, primero matá al chico en batalla y después tirá Fissure en Main Phase 2!"
+    },
+    "Follow Wind": {
+      "id": "98252586",
+      "frame": "spell",
+      "efecto": "Solo se equipa a un monstruo Bestia Alada (Harpie Lady, Harpie Lady Sisters, Queen Bird): gana +300 ATK y +300 DEF.",
+      "tip": "Lleva a Harpie Lady Sisters a 2250 ATK (o 2450 con Harpies' Hunting Ground).",
+      "roles": [
+        "boost"
+      ],
+      "tipo": "Magia de Equipo"
+    },
+    "Gaia The Fierce Knight": {
+      "id": "6368038",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2300 ATK / 2100 DEF, Nivel 7 (pide 2 tributos).",
+      "tip": "Sirve principalmente como material de fusión con Curse of Dragon para bajar a Gaia the Dragon Champion (2600 ATK).",
+      "roles": [
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 7,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 2300,
+      "def": 2100
+    },
+    "Gaia the Dragon Champion": {
+      "id": "66889139",
+      "frame": "fusion",
+      "efecto": "Monstruo de Fusión sin efecto adicional (2600 ATK / 2100 DEF).",
+      "tip": "Fusión alternativa de Dragones de Joey (2600 ATK, tipo Dragón: se beneficia de Lord of D. y Dragon Treasure).",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 7,
+      "atr": "VIENTO",
+      "raza": "Dragón",
+      "atk": 2600,
+      "def": 2100,
+      "mat": "Gaia The Fierce Knight + Curse of Dragon"
+    },
+    "Gearfried the Iron Knight": {
+      "id": "423705",
+      "frame": "effect",
+      "efecto": "Si cualquier jugador equipa una Carta de Equipo a este monstruo, esa Carta de Equipo se destruye inmediatamente.",
+      "tip": "1800 ATK buscable con ROTA e INMUNE a Snatch Steal del rival! Además es la pieza obligatoria para activar Release Restraint y sacar a Gearfried the Swordmaster.",
+      "roles": [
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1800,
+      "def": 1600,
+      "ojo": "¡Ojo! NO le equipes tu propia United We Stand ni lo revivas con Premature Burial (al destruirse Premature Burial, Gearfried también muere!)."
+    },
+    "Gearfried the Swordmaster": {
+      "id": "57046845",
+      "frame": "effect",
+      "efecto": "No se puede Invocar Normal/Colocar. SOLO se Invoca de Modo Especial con 'Release Restraint'. Cada vez que le equipás una Carta de Equipo, elegí y destruí 1 monstruo del rival.",
+      "tip": "2600 ATK directo desde el mazo con Release Restraint. Si después le equipás United We Stand, ¡destruís un monstruo rival y encima se vuelve gigante!",
+      "roles": [
+        "cierre",
+        "remocion",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 7,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 2600,
+      "def": 2200,
+      "ojo": "No se puede revivir con Monster Reborn ni bajar con tributos: solo entra mediante Release Restraint."
+    },
+    "Gene-Warped Warwolf": {
+      "id": "69247929",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2000 ATK / 100 DEF, Nivel 4.",
+      "tip": "El nivel 4 sin desventajas con más ATK de toda la carpeta! Bajalo en turno 1 para meter presión inmediata o limpiar atacantes rivales.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero-Bestia",
+      "atk": 2000,
+      "def": 100,
+      "ojo": "Tiene solo 100 DEF: ojo si el rival te lo gira a defensa."
+    },
+    "Giant Soldier of Stone": {
+      "id": "13039848",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1300 ATK / 2000 DEF, Nivel 3.",
+      "tip": "Muro clásico de 2000 DEF que frena a casi todos los monstruos de nivel 4 y encima es Nivel 3 (pasa por debajo de Gravity Bind y Level Limit - Area B!).",
+      "roles": [
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 3,
+      "atr": "TIERRA",
+      "raza": "Roca",
+      "atk": 1300,
+      "def": 2000
+    },
+    "Giant Trunade": {
+      "id": "42703248",
+      "frame": "spell",
+      "efecto": "Devolvé TODAS las Cartas Mágicas y de Trampa del campo a la mano de sus dueños.",
+      "tip": "Usala el turno que vas a atacar para ganar y así esquivar todas las trampas del rival. Bonus: si tenés Premature Burial o Swords of Revealing Light, ¡te las devolvés a la mano para volver a usarlas!",
+      "roles": [
+        "backrow",
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Si devolvés tu Premature Burial a la mano con Giant Trunade, el monstruo revivido NO se destruye (porque Premature Burial fue devuelta, no destruida!)."
+    },
+    "Gilford the Lightning": {
+      "id": "36354007",
+      "frame": "effect",
+      "efecto": "Monstruo Nivel 8 (2800 ATK). Podés bajarlo normalmente con 2 tributos, O elegir sacrificar 3 monstruos para Invocarlo por Sacrificio: si lo hacés con 3, destruís TODOS los monstruos del rival.",
+      "tip": "El remate definitivo de Guerreros: con Marauding Captain juntás 3 bichos rápido, limpiás toda la mesa rival y pegás 2800 directo.",
+      "roles": [
+        "cierre",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 8,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 2800,
+      "def": 1400,
+      "ojo": "Tiene que ser Invocado por Sacrificio con 3 tributos para barrer la mesa (si lo bajás con 2 tributos o Monster Reborn es solo un 2800 sin efecto)."
+    },
+    "Graceful Dice": {
+      "id": "74137509",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: tirá un dado de 6 caras. Todos los monstruos que controlás ganan (resultado × 100) de ATK y DEF hasta el final del turno.",
+      "tip": "Como es de Juego Rápido, podés activarla en el Damage Step cuando te atacan o cuando atacás para dar vuelta el combate por sorpresa!",
+      "roles": [
+        "boost",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Magia de Juego Rápido"
+    },
+    "Gravity Bind": {
+      "id": "85742772",
+      "frame": "trap",
+      "efecto": "Trampa Continua: ningún monstruo de Nivel 4 o mayor puede declarar un ataque.",
+      "tip": "Pilar de Exodia: frena casi todos los atacantes y jefes del rival (incluidos Blue-Eyes, Dark Magician, Red-Eyes y Guerreros).",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "Los monstruos de Nivel 3 o menor (como Mataza, Mystic Swordsman LV2, Spirit Reaper, Kuriboh) SÍ pueden seguir atacando."
+    },
+    "Green Gadget": {
+      "id": "41172955",
+      "frame": "effect",
+      "efecto": "Cuando es Invocado de Modo Normal o Especial: podés buscar 1 'Red Gadget' de tu mazo y agregarlo a tu mano.",
+      "tip": "Completa la rueda infinita de Gadgets: Verde → Rojo → Amarillo → Verde. Nunca te quedás sin monstruos.",
+      "roles": [
+        "apertura",
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1400,
+      "def": 600
+    },
+    "Gyroid": {
+      "id": "18325492",
+      "frame": "effect",
+      "efecto": "Una vez por turno, esta carta no puede ser destruida en batalla.",
+      "tip": "Excelente muro de turno 1 en Máquinas: obliga al rival a gastar dos ataques para sacarla, dejándote un tributo vivo para el turno siguiente!",
+      "roles": [
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "VIENTO",
+      "raza": "Máquina",
+      "atk": 1000,
+      "def": 1000
+    },
+    "Hammer Shot": {
+      "id": "26412047",
+      "frame": "spell",
+      "efecto": "Destruí el monstruo boca arriba en Posición de Ataque con el MAYOR ATK del campo (si empatan, elegís vos).",
+      "tip": "A diferencia de Fissure, apunta al más GRANDE del rival (y no hace objetivo, pasa por encima de Lord of D.).",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "¡CUIDADO! Cuenta los monstruos de AMBOS jugadores: si el monstruo con más ATK en ataque es TUYO, ¡te lo tenés que destruir vos!"
+    },
+    "Harpie Lady": {
+      "id": "76812113",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1300 ATK / 1400 DEF, Nivel 4.",
+      "tip": "La llave del mazo de Mai: activa Elegant Egotist para traer a Harpie Lady Sisters, dispara Harpies' Hunting Ground y habilita los efectos de Harpie's Pet Baby Dragon.",
+      "roles": [
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "VIENTO",
+      "raza": "Bestia Alada",
+      "atk": 1300,
+      "def": 1400
+    },
+    "Harpie Lady Sisters": {
+      "id": "12206212",
+      "frame": "effect",
+      "efecto": "No se puede Invocar Normal/Colocar. Debe ser Invocada de Modo Especial primero con 'Elegant Egotist' (1950 ATK / 2100 DEF).",
+      "tip": "Con Harpies' Hunting Ground sube a 2150 ATK y al entrar destruye una Magia/Trampa rival. Con Follow Wind o Rising Air Current pega aún más fuerte.",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "VIENTO",
+      "raza": "Bestia Alada",
+      "atk": 1950,
+      "def": 2100,
+      "ojo": "Si te toca en la mano sin Harpie Lady ni Elegant Egotist, se traba (podés descartarla con Card Destruction o Lady Ninja Yae)."
+    },
+    "Harpie's Pet Baby Dragon": {
+      "id": "6924874",
+      "frame": "effect",
+      "efecto": "Gana efectos según cuántos otros monstruos 'Harpie' controles: (1+) el rival solo puede atacar a este dragón y no a tus otras Harpías; (2+) duplica su ATK/DEF original (pasa a 2400/1200); (3+) una vez por turno destruí 1 carta del rival.",
+      "tip": "Incluso con 1 sola Harpie Lady protege a tu Harpía. Con Harpie Lady + Sisters se transforma en un dragón de 2400 ATK!",
+      "roles": [
+        "boost",
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "VIENTO",
+      "raza": "Dragón",
+      "atk": 1200,
+      "def": 600
+    },
+    "Harpies' Hunting Ground": {
+      "id": "75782277",
+      "frame": "spell",
+      "efecto": "Magia de Campo: todas las Bestias Aladas ganan +200 ATK/DEF. Cada vez que una 'Harpie Lady' o 'Harpie Lady Sisters' es Invocada Normal o Especial, el jugador que la invocó DEBE elegir y destruir 1 Magia o Trampa en el campo.",
+      "tip": "Baja Harpie Lady (rompés 1 trampa rival) → activás Elegant Egotist para Sisters (rompés otra trampa rival)!",
+      "roles": [
+        "backrow",
+        "boost",
+        "combo"
+      ],
+      "tipo": "Magia de Campo",
+      "ojo": "¡Ojo! La destrucción es OBLIGATORIA: si el rival no tiene Magias ni Trampas, tenés que destruir una tuya (incluso el propio Hunting Ground)."
+    },
+    "Heavy Storm": {
+      "id": "19613556",
+      "frame": "spell",
+      "efecto": "Destruí TODAS las Cartas Mágicas y de Trampa en el campo (tuyas y del rival).",
+      "tip": "Guardala para cuando el rival acumule 2 o más trampas/magias (o para romper los candados de Exodia) y atacá tranquilo ese mismo turno!",
+      "roles": [
+        "backrow",
+        "cierre"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Destruye también tus propias Magias/Trampas (como Swords of Revealing Light o Call of the Haunted), así que pensá el orden antes de tirarla."
+    },
+    "Hero Barrier": {
+      "id": "44676200",
+      "frame": "trap",
+      "efecto": "Si controlás un monstruo 'Elemental HERO' boca arriba, negá 1 ataque de un monstruo rival.",
+      "tip": "Te salva a tus HEROs más débiles (Burstinatrix, Bubbleman) para poder fusionarlos en tu turno.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Necesitás tener un 'Elemental HERO' boca arriba en campo (un Destiny HERO no sirve para esta trampa)."
+    },
+    "Indomitable Fighter Lei Lei": {
+      "id": "84173492",
+      "frame": "effect",
+      "efecto": "2300 ATK / 0 DEF, Nivel 4! Si ataca, pasa a Posición de Defensa al final de la Battle Phase y no puede cambiar de posición hasta el final de tu próximo turno.",
+      "tip": "Un tanque de nivel 4 que liquida casi cualquier nivel 4 y hasta monstruos de 1 tributo. Usalo para romper un bicho clave rival o combinalo con United We Stand para rematar.",
+      "roles": [
+        "apertura",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero-Bestia",
+      "atk": 2300,
+      "def": 0,
+      "ojo": "Queda con 0 DEF después de atacar, así que protegelo con trampas (Waboku, Sakuretsu) o sacrificalo en el turno siguiente."
+    },
+    "Infinite Cards": {
+      "id": "94163677",
+      "frame": "spell",
+      "efecto": "Magia Continua: ninguno de los dos jugadores tiene límite de 6 cartas en la mano durante la End Phase.",
+      "tip": "Esencial en Exodia para acumular piezas y cartas de defensa sin tener que descartar nunca al final del turno.",
+      "roles": [
+        "combo",
+        "buscador"
+      ],
+      "tipo": "Magia Continua"
+    },
+    "Interdimensional Matter Transporter": {
+      "id": "36261276",
+      "frame": "trap",
+      "efecto": "Elegí 1 monstruo boca arriba que controles: desterralo hasta la End Phase de este turno (vuelve solo en la misma posición).",
+      "tip": "Salvavidas multiuso: esquivá Dark Hole, Fissure, Bottomless, Torrential Tribute o Sakuretsu Armor, y al final del turno tu jefe vuelve sano y salvo!",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Si lo usás sobre un monstruo robado con Change of Heart, al volver en la End Phase igual regresa al rival. Con Snatch Steal en cambio se rompe el equipo."
+    },
+    "Jack's Knight": {
+      "id": "90876561",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1900 ATK / 1000 DEF, Nivel 5, LUZ.",
+      "tip": "No gastes tributo en bajarlo: dejalo en el mazo para que lo invoque gratis el combo Queen's Knight + King's Knight! Además al cementerio sirve como monstruo de LUZ para Chaos Sorcerer / BLS.",
+      "roles": [
+        "combo",
+        "cementerio"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 5,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 1900,
+      "def": 1000
+    },
+    "Jar of Greed": {
+      "id": "83968380",
+      "frame": "trap",
+      "efecto": "Trampa Normal: robá 1 carta.",
+      "tip": "Colocala y activala en la End Phase del rival (o en cadena si te la intentan destruir con Mystical Space Typhoon / Dust Tornado: igual robás la carta!).",
+      "roles": [
+        "buscador"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Jinzo": {
+      "id": "77585514",
+      "frame": "effect",
+      "efecto": "Mientras esté boca arriba, NO se pueden activar Cartas de Trampa y todos los efectos de Trampas en el campo quedan negados.",
+      "tip": "Con 1 solo tributo (2400 ATK) anula Magic Cylinder, Sakuretsu Armor, Bottomless, Torrential, Gravity Bind y Call of the Haunted! Rey absoluto para cerrar partidas.",
+      "roles": [
+        "cierre",
+        "backrow"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "OSCURIDAD",
+      "raza": "Máquina",
+      "atk": 2400,
+      "def": 1500,
+      "ojo": "Anula TAMBIÉN tus propias Trampas (y si lo reviviste con Call of the Haunted, Call se niega y aunque la destruyan Jinzo no muere!)."
+    },
+    "King's Knight": {
+      "id": "64788463",
+      "frame": "effect",
+      "efecto": "Cuando es Invocado de Modo Normal mientras controlás a 'Queen's Knight': podés Invocar de Modo Especial a 'Jack's Knight' desde tu mazo.",
+      "tip": "Con Queen's Knight en mesa bajás King's Knight y de golpe tenés 3 monstruos (1500 + 1600 + 1900) para atacar o tributar por Dark Magician!",
+      "roles": [
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 1600,
+      "def": 1400,
+      "ojo": "Solo funciona cuando es Invocado de Modo NORMAL (no con Monster Reborn) y si Jack's Knight sigue en el MAZO (no en tu mano)."
+    },
+    "Koumori Dragon": {
+      "id": "67724379",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1500 ATK / 1200 DEF, Nivel 4, Dragón.",
+      "tip": "Dragón de nivel 4 que se protege con Lord of D., se potencia con Dragon Treasure (1800 ATK) y sirve de tributo.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Dragón",
+      "atk": 1500,
+      "def": 1200
+    },
+    "Kuriboh": {
+      "id": "40640057",
+      "frame": "effect",
+      "efecto": "Durante el cálculo de daño, cuando un monstruo rival ataca: podés descartar esta carta de tu mano para no recibir NINGÚN daño de batalla en ese combate.",
+      "tip": "Quedatelo en la mano! Nadie lo ve venir y te salva de ataques letales de Blue-Eyes o Ancient Gear Golem (incluso atraviesa el efecto de Ancient Gear Golem porque Kuriboh es monstruo, no Magia ni Trampa!).",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Demonio",
+      "atk": 300,
+      "def": 200,
+      "ojo": "Evita el DAÑO a tus LP, pero si el rival atacó a un monstruo tuyo, tu monstruo igual se destruye en batalla."
+    },
+    "La Jinn the Mystical Genie of the Lamp": {
+      "id": "97590748",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1800 ATK / 1000 DEF, Nivel 4.",
+      "tip": "Clásico golpeador de turno 1 en Dragones de Joey: pega fuerte desde el arranque y aguanta la mesa mientras preparás Red-Eyes.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Demonio",
+      "atk": 1800,
+      "def": 1000
+    },
+    "Lady Ninja Yae": {
+      "id": "82005435",
+      "frame": "effect",
+      "efecto": "Podés descartar 1 monstruo de atributo VIENTO de tu mano al cementerio para devolver TODAS las Cartas Mágicas y de Trampa del rival a su mano.",
+      "tip": "Descartá una Harpie Lady Sisters trabada, Queen Bird o un Pet Baby Dragon sobrante para limpiar todas las trampas del rival antes de atacar con todo!",
+      "roles": [
+        "backrow",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "VIENTO",
+      "raza": "Guerrero",
+      "atk": 1100,
+      "def": 200,
+      "ojo": "Solo podés descartar monstruos VIENTO (las Harpías, Queen Bird, Pet Baby Dragon u otra Lady Ninja Yae — las Amazonas son TIERRA, no sirven)."
+    },
+    "Left Arm of the Forbidden One": {
+      "id": "7902349",
+      "frame": "normal",
+      "efecto": "Pieza de Exodia (Monstruo Normal, 200/300). Juntá las 5 piezas en mano para ganar el duelo.",
+      "tip": "Mantenela en la mano! Si te la ves muy fea y tenés que bloquear, acordate que si va al cementerio podés traerla de vuelta solo reviviéndola y subiéndola, así que NO la arriesgues.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 200,
+      "def": 300
+    },
+    "Left Leg of the Forbidden One": {
+      "id": "44519536",
+      "frame": "normal",
+      "efecto": "Pieza de Exodia (Monstruo Normal, 200/300). Juntá las 5 piezas en mano para ganar el duelo.",
+      "tip": "Mantenela siempre a salvo en tu mano. Buscable con Witch of the Black Forest.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 200,
+      "def": 300
+    },
+    "Legendary Sword": {
+      "id": "61854111",
+      "frame": "spell",
+      "efecto": "Solo se equipa a un monstruo Guerrero (todas tus Amazonas, Lady Ninja Yae y Cyber Gymnast): gana +300 ATK y +300 DEF.",
+      "tip": "Ponésela a Amazoness Paladin o Fighter para superar a los nivel 4 de 1800–1900 ATK.",
+      "roles": [
+        "boost"
+      ],
+      "tipo": "Magia de Equipo"
+    },
+    "Level Limit - Area B": {
+      "id": "3136426",
+      "frame": "spell",
+      "efecto": "Magia Continua: todos los monstruos boca arriba de Nivel 4 o mayor pasan automáticamente a Posición de Defensa (y no pueden pasar a Ataque).",
+      "tip": "Candado brutal en Exodia: traba casi todo el mazo rival mientras tus muros de Nivel 3 (Giant Soldier of Stone, Marshmallon) no sufren nada.",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Magia Continua",
+      "ojo": "Afecta a ambos jugadores, pero en Exodia vos no querés atacar de todas formas."
+    },
+    "Lord of D.": {
+      "id": "17985575",
+      "frame": "effect",
+      "efecto": "Mientras esté boca arriba, NINGÚN jugador puede elegir monstruos tipo Dragón en el campo como objetivo de efectos de cartas.",
+      "tip": "Con él en campo, tus Blue-Eyes o Red-Eyes son inmunes a Sakuretsu Armor, Magic Cylinder, Compulsory, Snatch Steal, Change of Heart y Trap Hole!",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 1200,
+      "def": 1100,
+      "ojo": "¡Ojo! NO protege contra efectos que NO seleccionan objetivo (Dark Hole, Fissure, Torrential Tribute, Bottomless Trap Hole, Hammer Shot). Y protege también a los Dragones del RIVAL."
+    },
+    "Machine Conversion Factory": {
+      "id": "25769732",
+      "frame": "spell",
+      "efecto": "Solo se equipa a un monstruo Máquina: gana +300 ATK y +300 DEF.",
+      "tip": "Hace que Ancient Gear Golem llegue a 3300 (supera a Blue-Eyes y Black Skull Dragon!) o que Mechanicalchaser pegue 2150.",
+      "roles": [
+        "boost"
+      ],
+      "tipo": "Magia de Equipo"
+    },
+    "Mad Dog of Darkness": {
+      "id": "79182538",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1900 ATK / 1400 DEF, Nivel 4.",
+      "tip": "Excelente atacante inicial de Kaiba: le gana a casi todos los nivel 4 del resto de los mazos.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Bestia",
+      "atk": 1900,
+      "def": 1400
+    },
+    "Magic Cylinder": {
+      "id": "62279055",
+      "frame": "trap",
+      "efecto": "Cuando un monstruo rival declara un ataque: elegilo, negá ese ataque e infligile al rival daño directo igual al ATK de ese monstruo.",
+      "tip": "Puede ganar duelos de la nada cuando el rival ataca con un Blue-Eyes (3000) o Black Skull Dragon (3200)! Guardala para sus monstruos más grandes.",
+      "roles": [
+        "defensa",
+        "cierre"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Selecciona objetivo, así que NO funciona contra Dragones si hay un Lord of D. en campo, ni contra Ancient Gear cuando atacan."
+    },
+    "Magical Dimension": {
+      "id": "28553439",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: si controlás un Lanzador de Conjuros, sacrificá 1 monstruo tuyo, Invocá de Modo Especial 1 Lanzador de Conjuros desde tu mano y, después, podés destruir 1 monstruo en el campo.",
+      "tip": "La jugada más espectacular de Yugi: sacrificás un mago chico (o una Oveja de Scapegoat mientras tengas otro mago), bajás Dark Magician gratis de tu mano y encima explotás al jefe del rival (sin hacer objetivo!).",
+      "roles": [
+        "combo",
+        "remocion",
+        "cierre"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "La destrucción al final es opcional y NO selecciona objetivo (pasa por encima de Lord of D.!). Y al ser Juego Rápido, podés usarla en tu Battle Phase para pegar doble o en el turno rival!"
+    },
+    "Magical Hats": {
+      "id": "81210420",
+      "frame": "trap",
+      "efecto": "Durante la Battle Phase del rival: elegí 1 monstruo tuyo y 2 Magias/Trampas de tu mazo; ponelos los 3 boca abajo en Defensa (como monstruos 0/0) y mezclalos. Las 2 Magias/Trampas se destruyen al final de la Battle Phase.",
+      "tip": "Te salva un monstruo clave (o te frena 2 ataques). ¡Truco ninja en Exodia: elegí 2 Magias/Trampas que ya no necesitás del mazo para ACHICAR tu mazo en 2 cartas y robar las piezas de Exodia antes!",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Solo se activa en la Battle Phase del RIVAL. Las 2 cartas sacadas del mazo NO activan sus efectos normales y van al cementerio al terminar la Battle Phase."
+    },
+    "Magician of Faith": {
+      "id": "31560081",
+      "frame": "effect",
+      "efecto": "VOLTEO: Elegí 1 Carta Mágica en tu cementerio y devolvela a tu mano.",
+      "tip": "Colocala boca abajo para recuperar tus bombas: Monster Reborn, Change of Heart, Snatch Steal, Heavy Storm o Reinforcement of the Army!",
+      "roles": [
+        "buscador",
+        "cementerio",
+        "apertura"
+      ],
+      "tipo": "Monstruo de Volteo",
+      "lvl": 1,
+      "atr": "LUZ",
+      "raza": "Lanzador de Conjuros",
+      "atk": 300,
+      "def": 400
+    },
+    "Magician's Valkyria": {
+      "id": "80304126",
+      "frame": "effect",
+      "efecto": "Mientras esté boca arriba, el rival no puede elegir a otros Lanzadores de Conjuros boca arriba para atacar (tiene que atacar a Valkyria primero).",
+      "tip": "1600 ATK / 1800 DEF y atributo LUZ (ideal para Chaos Sorcerer / BLS después). Protege a Dark Magician Girl o Magician of Faith.",
+      "roles": [
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Lanzador de Conjuros",
+      "atk": 1600,
+      "def": 1800
+    },
+    "Marauding Captain": {
+      "id": "2460565",
+      "frame": "effect",
+      "efecto": "El rival no puede atacar a tus otros Guerreros boca arriba mientras él esté en campo. Cuando es Invocado de Modo Normal, podés Invocar de Modo Especial 1 monstruo de Nivel 4 o menos desde tu mano.",
+      "tip": "El motor de Guerreros: bajalo y traé gratis a Lei Lei, Dark Blade, Mataza o Mystic Swordsman LV4 (¡salteando su restricción!). Si juntás 2 Marauding Captain en mesa, el rival NO puede atacar a ningún Guerrero (lock clásico!).",
+      "roles": [
+        "apertura",
+        "combo",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1200,
+      "def": 400,
+      "ojo": "Su efecto de bajar de la mano funciona con CUALQUIER monstruo de nivel 4 o menos (incluso Mystic Swordsman LV4)."
+    },
+    "Marshmallon": {
+      "id": "31305911",
+      "frame": "effect",
+      "efecto": "No puede ser destruido en batalla. Si es atacado mientras estaba boca abajo, después del cálculo de daño el rival recibe 1000 puntos de daño.",
+      "tip": "El mejor muro de Exodia: ponelo boca abajo para castigar con 1000 de daño y trabar la mesa hasta que el rival gaste una Magia/Trampa en sacarlo.",
+      "roles": [
+        "defensa",
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "LUZ",
+      "raza": "Hada",
+      "atk": 300,
+      "def": 500,
+      "ojo": "Solo hace los 1000 de daño si estaba BOCA ABAJO cuando lo atacaron. Igual sigue siendo indestructible en batalla boca arriba."
+    },
+    "Masked Dragon": {
+      "id": "39191307",
+      "frame": "effect",
+      "efecto": "Cuando es destruido en batalla y enviado al cementerio: podés Invocar de Modo Especial 1 Dragón con 1500 o menos ATK desde tu mazo.",
+      "tip": "En Kaiba, si te lo destruyen en batalla te defiende el campo buscando otro Dragón chico (aunque ojo: Lord of D. es Lanzador de Conjuros, no Dragón!). En este mazo sirve como buen atacante de 1400/1100 y material de tributo.",
+      "roles": [
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "FUEGO",
+      "raza": "Dragón",
+      "atk": 1400,
+      "def": 1100,
+      "ojo": "¡Ojo con error común! Lord of D. es Lanzador de Conjuros y Y-Dragon Head es Máquina, así que Masked Dragon NO los puede buscar. Solo busca monstruos tipo Dragón de 1500 ATK o menos."
+    },
+    "Mataza the Zapper": {
+      "id": "22609617",
+      "frame": "effect",
+      "efecto": "Puede atacar DOS veces durante cada Battle Phase. El control de esta carta boca arriba no puede cambiar (inmune a Change of Heart y Snatch Steal!).",
+      "tip": "Con United We Stand o Rush Recklessly se vuelve una máquina de matar: pega dos veces con 2000–3500+ ATK y gana el duelo en un solo turno!",
+      "roles": [
+        "apertura",
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Guerrero",
+      "atk": 1300,
+      "def": 800
+    },
+    "Mechanicalchaser": {
+      "id": "7359741",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1850 ATK / 800 DEF, Nivel 4, Máquina.",
+      "tip": "Tu mejor atacante nivel 4 puro en Máquinas: limpia casi cualquier monstruo inicial rival sin gastar efecto.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Máquina",
+      "atk": 1850,
+      "def": 800
+    },
+    "Messenger of Peace": {
+      "id": "44656491",
+      "frame": "spell",
+      "efecto": "Magia Continua: ningún monstruo con 1500 o más ATK puede declarar un ataque. En cada una de tus Standby Phases pagá 100 LP o destruila.",
+      "tip": "Por apenas 100 LP por turno frenás casi todos los atacantes de los otros mazos! Si alguna vez querés dejar de pagarla, simplemente decidís no pagar 100 LP y se destruye sola.",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Magia Continua"
+    },
+    "Mobius the Frost Monarch": {
+      "id": "4929256",
+      "frame": "effect",
+      "efecto": "Cuando es Invocado por Sacrificio (1 tributo): podés elegir hasta 2 Magias o Trampas en el campo y destruirlas.",
+      "tip": "Sacrificá un Gadget que ya te buscó carta y rompé hasta 2 trampas del rival antes de pegar con 2400 ATK!",
+      "roles": [
+        "backrow",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "AGUA",
+      "raza": "Aqua",
+      "atk": 2400,
+      "def": 1000,
+      "ojo": "Su efecto solo se activa al ser Invocado por SACRIFICIO (no con Monster Reborn)."
+    },
+    "Monster Reborn": {
+      "id": "83764719",
+      "frame": "spell",
+      "efecto": "Elegí 1 monstruo en CUALQUIER cementerio (tuyo o del rival!) e Invocalo de Modo Especial a tu campo.",
+      "tip": "Podés revivir tu propio jefe caído (Blue-Eyes, Dark Magician, Red-Eyes) O robar el mejor monstruo que acabás de destruirle al rival!",
+      "roles": [
+        "cementerio",
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "No puede revivir monstruos que dicen 'No puede ser Invocado de Modo Especial' (Ancient Gear Golem/Beast) ni fusiones que no fueron invocadas correctamente primero (o las XYZ que nunca se reviven del cementerio)."
+    },
+    "Monster Reincarnation": {
+      "id": "74848038",
+      "frame": "spell",
+      "efecto": "Descartá 1 carta de tu mano para elegir 1 monstruo en tu cementerio y devolverlo a tu mano.",
+      "tip": "Clave en Máquinas para recuperar a Ancient Gear Golem (que no puede volver con Monster Reborn!), o en HEROs para recuperar un material de fusión.",
+      "roles": [
+        "cementerio",
+        "buscador"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Mystic Swordsman LV2": {
+      "id": "47507260",
+      "frame": "effect",
+      "efecto": "Si ataca a un monstruo en Defensa boca abajo, lo destruye al instante sin voltearlo (no activa efectos de Volteo!). En la End Phase del turno en que destruyó un monstruo por batalla, podés mandarlo al cementerio para traer a 'Mystic Swordsman LV4' desde mano o mazo.",
+      "tip": "Pesadilla de Exodia y Magician of Faith: destruye a Marshmallon, Wall of Illusion y Cyber Jar boca abajo sin disparar sus efectos!",
+      "roles": [
+        "remocion",
+        "combo",
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 2,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 900,
+      "def": 0,
+      "ojo": "¡Regla clave! Si destruye un bicho boca abajo con su efecto, NO cuenta como destruido 'por batalla', así que para evolucionar a LV4 tiene que matar en combate a un monstruo boca arriba (ej. con Rush Recklessly o Reinforcements)."
+    },
+    "Mystic Swordsman LV4": {
+      "id": "74591968",
+      "frame": "effect",
+      "efecto": "NO puede ser Invocado de Modo Normal boca arriba (sí podés Colocarlo boca abajo, o Invocarlo Especial con LV2, Marauding Captain o Monster Reborn). Si ataca un monstruo boca abajo, lo destruye al instante sin voltearlo.",
+      "tip": "Bajalo gratis con Marauding Captain desde la mano para tener un 1900 ATK que encima liquida todos los monstruos boca abajo!",
+      "roles": [
+        "remocion",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1900,
+      "def": 1600,
+      "ojo": "No se puede bajar normal en ataque: si no tenés Marauding Captain ni LV2, tenés que Colocarlo boca abajo en defensa (1600 DEF) y voltearlo en el turno siguiente."
+    },
+    "Mystical Elf": {
+      "id": "15025844",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 800 ATK / 2000 DEF, Nivel 4.",
+      "tip": "Muro clásico de 2000 DEF para frenar a los atacantes de nivel 4 y ganar tiempo.",
+      "roles": [
+        "defensa",
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Lanzador de Conjuros",
+      "atk": 800,
+      "def": 2000
+    },
+    "Mystical Space Typhoon": {
+      "id": "5318639",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: elegí y destruí 1 Magia o Trampa en el campo.",
+      "tip": "Dejala colocada para romper trampas rivales al final de su turno, o rompeles Magias Continuas/Equipo/Campo justo cuando las activan (al destruir una Continua/Equipo/Campo en cadena, su efecto no se aplica!).",
+      "roles": [
+        "backrow"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "¡Clásico mito de Yu-Gi-Oh!: MST destruye, NO NIEGA efectos de Magias/Trampas Normales. Si se la tirás a Dark Hole o Magic Cylinder, Dark Hole igual se resuelve!"
+    },
+    "Neo-Spacian Aqua Dolphin": {
+      "id": "17955766",
+      "frame": "effect",
+      "efecto": "Una vez por turno, podés descartar 1 carta para mirar la mano del rival y elegir 1 monstruo: si tenés en campo un monstruo con ATK igual o mayor al elegido, lo destruís de su mano y le hacés 500 de daño (si no, vos recibís 500).",
+      "tip": "Además de fusionarse sin Poly con Neos para hacer Aqua Neos, te deja ESPIAR toda la mano del rival y sacarle monstruos clave (¡contra Exodia le puede destruir una pieza en mano!).",
+      "roles": [
+        "combo",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "AGUA",
+      "raza": "Guerrero",
+      "atk": 600,
+      "def": 800
+    },
+    "Neo-Spacian Dark Panther": {
+      "id": "43237273",
+      "frame": "effect",
+      "efecto": "Una vez por turno, podés elegir 1 monstruo boca arriba del rival: hasta la End Phase, Dark Panther copia su nombre y su efecto original.",
+      "tip": "Copiá efectos útiles del rival (como BLS, Chaos Sorcerer, Cyber Gymnast, Exiled Force, Amazoness Archer o Spirit Reaper) para usarlos en su contra!",
+      "roles": [
+        "combo",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Bestia",
+      "atk": 1000,
+      "def": 500,
+      "ojo": "Solo copia nombre y efecto, NO copia el ATK/DEF del monstruo rival."
+    },
+    "Nobleman of Crossout": {
+      "id": "71044499",
+      "frame": "spell",
+      "efecto": "Elegí 1 monstruo boca abajo en el campo: destruilo y desterralo. Si era un Monstruo de VOLTEO (como Magician of Faith o Cyber Jar), ambos jugadores muestran su mazo y destierran todas las copias de esa carta.",
+      "tip": "Saca muros molestos (Marshmallon, Giant Soldier of Stone, Wall of Illusion, Magician of Faith) antes de atacar, sin voltearlos!",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Ojama Trio": {
+      "id": "29843091",
+      "frame": "trap",
+      "efecto": "Invocá 3 'Fichas Ojama' (0 ATK / 1000 DEF) en Posición de Defensa en el campo del RIVAL. No se pueden sacrificar para Invocación por Sacrificio, y cada vez que una es destruida, el rival recibe 300 puntos de daño.",
+      "tip": "En Máquinas es una trampa tremenda: le tapás 3 de sus 5 espacios de monstruos al rival y después ¡las atravesás con Ancient Gear Golem (2000 de daño perforante + 300 de efecto = 2300 por ficha)!",
+      "roles": [
+        "combo",
+        "defensa",
+        "cierre"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Necesitás que el rival tenga al menos 3 espacios libres en su zona de monstruos para poder activarla."
+    },
+    "Painful Choice": {
+      "id": "74191942",
+      "frame": "spell",
+      "efecto": "Elegí 5 cartas de tu mazo y mostráselas al rival. El rival elige 1 para que vaya a tu mano, y las otras 4 van al cementerio.",
+      "tip": "Carta súper poderosa en Exodia para afinar el mazo en 5 cartas de golpe! OJO: elegí cartas que NO sean piezas de Exodia (o solo si tenés cómo recuperarla), salvo que necesites una sola pieza y el resto sean bombas.",
+      "roles": [
+        "buscador",
+        "cementerio",
+        "combo"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "¡MUCHO CUIDADO en Exodia! Nunca pongas una pieza de Exodia entre las 5 si no querés que el rival la mande al cementerio (porque siempre va a elegir darte otra y tirarte la pieza!). Usala con cartas de relleno/muros/Sinister Serpent para achicar el mazo en 5 cartas."
+    },
+    "Polymerization": {
+      "id": "24094653",
+      "frame": "spell",
+      "efecto": "Invocá por Fusión 1 Monstruo de Fusión de tu Extra Deck mandando sus materiales desde tu mano y/o tu campo al cementerio.",
+      "tip": "Recordá que los materiales pueden estar en tu mano, en tu campo o mezclados. No hace falta bajar los monstruos antes de fusionar!",
+      "roles": [
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Hoy tenés 1 sola copia física compartida entre Magos, HEROs y Dragones de Joey (si se enfrentan dos de ellos, uno la reemplaza por Kuriboh)."
+    },
+    "Pot of Avarice": {
+      "id": "67169062",
+      "frame": "spell",
+      "efecto": "Elegí 5 monstruos en tu cementerio, devolvelos al mazo, mezclá y robá 2 cartas.",
+      "tip": "Te recarga combustible en mitad/final de partida y te devuelve monstruos clave (como Blue-Eyes, Gadgets o piezas XYZ antes de que se destierren).",
+      "roles": [
+        "buscador",
+        "cementerio"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Necesitás tener al menos 5 MONSTRUOS en tu cementerio para activarla (Magias y Trampas no cuentan)."
+    },
+    "Premature Burial": {
+      "id": "70828912",
+      "frame": "spell",
+      "efecto": "Magia de Equipo: pagá 800 LP, elegí 1 monstruo en tu cementerio, Invocalo de Modo Especial en Posición de Ataque y equipalo con esta carta. Si esta carta es destruida, destruí al monstruo equipado.",
+      "tip": "Un segundo Monster Reborn! Si después jugás Giant Trunade para devolvértela a la mano, el monstruo queda vivo en mesa y podés reusarla.",
+      "roles": [
+        "cementerio",
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Magia de Equipo",
+      "ojo": "Solo revivís de TU cementerio (no del rival), y solo en Posición de ATAQUE. No la uses sobre Gearfried the Iron Knight!"
+    },
+    "Queen Bird": {
+      "id": "73081602",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1200 ATK / 2000 DEF, Nivel 5 (pide 1 tributo), VIENTO / Bestia Alada.",
+      "tip": "Es VIENTO (sirve para descartar con Lady Ninja Yae) y se potencia con Harpies' Hunting Ground y Rising Air Current.",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 5,
+      "atr": "VIENTO",
+      "raza": "Bestia Alada",
+      "atk": 1200,
+      "def": 2000,
+      "ojo": "¡Ojo! Es Nivel 5 (pide 1 tributo), no Nivel 4. Muchas veces rinde más descartarla para Lady Ninja Yae o Card Destruction."
+    },
+    "Queen's Knight": {
+      "id": "25652259",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1500 ATK / 1600 DEF, Nivel 4, LUZ.",
+      "tip": "Primera pieza del trío de Caballeros de Yugi: bajala (o protegela) para que al bajar King's Knight te traiga a Jack's Knight gratis del mazo. Además es LUZ para Chaos/BLS.",
+      "roles": [
+        "apertura",
+        "combo",
+        "cementerio"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 1500,
+      "def": 1600
+    },
+    "R - Righteous Justice": {
+      "id": "37318031",
+      "frame": "spell",
+      "efecto": "Destruí exactamente tantas Cartas Mágicas/Trampas en el campo como la cantidad de cartas 'Elemental HERO' que controles.",
+      "tip": "Con 1 o 2 Elemental HEROs en mesa te limpia todas las trampas del rival antes de atacar con tus Fusiones o Neos!",
+      "roles": [
+        "backrow"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Tenés que destruir la cantidad EXACTA: si controlás 2 Elemental HEROs y el rival solo tiene 1 trampa, ¡tenés que romper una carta tuya también (así que tirala cuando el rival tenga al menos tantas cartas como tus HEROs)!"
+    },
+    "Raigeki Break": {
+      "id": "4178474",
+      "frame": "trap",
+      "efecto": "Descartá 1 carta de tu mano y elegí 1 carta cualquiera en el campo (monstruo, magia o trampa): destruila.",
+      "tip": "Súper versátil: frena un jefe rival o rompe una Magia/Trampa clave en su turno. En Exodia descartás Sinister Serpent (¡vuelve gratis!) o una carta que te sobre.",
+      "roles": [
+        "remocion",
+        "backrow",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Re-Fusion": {
+      "id": "74694807",
+      "frame": "spell",
+      "efecto": "Magia de Equipo: pagá 800 LP, elegí 1 Monstruo de Fusión en tu cementerio, Invocalo de Modo Especial y equipalo con esta carta. Si esta carta es destruida, desterrá a ese monstruo.",
+      "tip": "Pensada para revivir una Fusión que ya fue Invocada correctamente antes.",
+      "roles": [
+        "cementerio",
+        "combo"
+      ],
+      "tipo": "Magia de Equipo",
+      "ojo": "¡Ojo con regla oficial! Phoenix Enforcer y Mariner dicen 'solo puede ser Invocado por Fusión y no de otra forma', así que oficialmente Re-Fusion NO los puede revivir (sí puede revivir a Aqua Neos si ya fue invocado primero). Acuerden en mesa si permiten usar Re-Fusion con Phoenix Enforcer/Mariner como regla casual!"
+    },
+    "Reckless Greed": {
+      "id": "37576645",
+      "frame": "trap",
+      "efecto": "Trampa Normal: robá 2 cartas, pero saltate tus próximas 2 Draw Phases.",
+      "tip": "Usala cuando necesitás robar respuestas YA para cerrar el duelo o salvarte, porque después vas a estar 2 turnos sin robar.",
+      "roles": [
+        "buscador"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Red Gadget": {
+      "id": "86445415",
+      "frame": "effect",
+      "efecto": "Cuando es Invocado de Modo Normal o Especial: podés buscar 1 'Yellow Gadget' de tu mazo y agregarlo a tu mano.",
+      "tip": "Tu apertura ideal en Máquinas: cada turno bajás un Gadget, te busca al siguiente, nunca te quedás sin monstruos y juntás tributos para Golem o Mobius.",
+      "roles": [
+        "apertura",
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1300,
+      "def": 1500
+    },
+    "Red-Eyes Black Dragon": {
+      "id": "74677422",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2400 ATK / 2000 DEF, Nivel 7 (pide 2 tributos).",
+      "tip": "Bajalo gratis con Black Dragon's Chick o revivilo con Monster Reborn, o fusionalo con Summoned Skull + Polymerization para sacar a Black Skull Dragon (3200 ATK)!",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 7,
+      "atr": "OSCURIDAD",
+      "raza": "Dragón",
+      "atk": 2400,
+      "def": 2000
+    },
+    "Reinforcement of the Army": {
+      "id": "32807846",
+      "frame": "spell",
+      "efecto": "Buscá 1 monstruo tipo Guerrero de Nivel 4 o menos en tu mazo y agregalo a tu mano.",
+      "tip": "La mejor carta de consistencia de Guerreros: buscá Marauding Captain para armar mesa, Exiled Force o D.D. Warrior para borrar un jefe rival, Mystic Swordsman LV2 contra muros boca abajo, o Gearfried para combo con Release Restraint!",
+      "roles": [
+        "buscador",
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Reinforcements": {
+      "id": "17814387",
+      "frame": "trap",
+      "efecto": "Trampa Normal: elegí 1 monstruo boca arriba en el campo; gana +500 ATK hasta el final del turno.",
+      "tip": "Activala durante el Damage Step cuando el rival ataca esperando ganar el combate: +500 ATK sorpresa le destruye el atacante!",
+      "roles": [
+        "boost",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "No la uses sobre Spirit Reaper (como hace objetivo, Spirit Reaper se autodestruye!)."
+    },
+    "Release Restraint": {
+      "id": "75417459",
+      "frame": "spell",
+      "efecto": "Sacrificá 1 'Gearfried the Iron Knight' que controles para Invocar de Modo Especial 1 'Gearfried the Swordmaster' (2600 ATK) desde tu mano o tu mazo.",
+      "tip": "Buscá Gearfried the Iron Knight con ROTA, bajalo y activá Release Restraint ese mismo turno para tener un 2600 ATK directo desde el mazo!",
+      "roles": [
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Reload": {
+      "id": "22589918",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: devolvé toda tu mano al mazo, mezclá y robá la misma cantidad de cartas.",
+      "tip": "En Exodia sirve para refrescar una mano llena de cartas repetidas o sin defensas y buscar piezas más rápido.",
+      "roles": [
+        "buscador"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "Como gastás Reload en jugarla, terminás con 1 carta menos en mano que antes, así que guardala para cuando tu mano realmente esté trabada (o tengas varias piezas? Ojo: ¡te devuelve también las piezas de Exodia al mazo!)."
+    },
+    "Right Arm of the Forbidden One": {
+      "id": "70903634",
+      "frame": "normal",
+      "efecto": "Pieza de Exodia (Monstruo Normal, 200/300). Juntá las 5 piezas en mano para ganar el duelo.",
+      "tip": "Mantenela en tu mano a toda costa. Buscable con Witch of the Black Forest.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 200,
+      "def": 300
+    },
+    "Right Leg of the Forbidden One": {
+      "id": "8124921",
+      "frame": "normal",
+      "efecto": "Pieza de Exodia (Monstruo Normal, 200/300). Juntá las 5 piezas en mano para ganar el duelo.",
+      "tip": "Mantenela en tu mano a toda costa. Buscable con Witch of the Black Forest.",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 1,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 200,
+      "def": 300
+    },
+    "Ring of Defense": {
+      "id": "58641905",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: cuando se activa el efecto de una Trampa que hace daño (como Magic Cylinder, Ceasefire u Ojama Trio), convertí ese daño de efecto en 0.",
+      "tip": "Dejala colocada antes de atacar con Blue-Eyes o Ultimate Dragon para salvar tu vida de un Magic Cylinder mortal!",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "Es MAGIA de Juego Rápido (no Trampa). Con la errata oficial solo frena daño de TRAMPAS (como Magic Cylinder o Ceasefire)."
+    },
+    "Rising Air Current": {
+      "id": "45778932",
+      "frame": "spell",
+      "efecto": "Magia de Campo: todos los monstruos de atributo VIENTO ganan +500 ATK y pierden 400 DEF.",
+      "tip": "Convierte a Harpie Lady en 1800 ATK, a Sisters en 2450 ATK y a Lady Ninja Yae en 1600 ATK! Ojo que reemplaza a Harpies' Hunting Ground si la jugás encima.",
+      "roles": [
+        "boost"
+      ],
+      "tipo": "Magia de Campo"
+    },
+    "Rude Kaiser": {
+      "id": "26378150",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1800 ATK / 1600 DEF, Nivel 5 (pide 1 tributo).",
+      "tip": "Puede bajarse con 1 tributo si te falta presencia, o usarse como descarte para Tribute to the Doomed.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 5,
+      "atr": "TIERRA",
+      "raza": "Guerrero-Bestia",
+      "atk": 1800,
+      "def": 1600,
+      "ojo": "¡Ojo! Aunque tiene 1800 ATK, es Nivel 5 (pide 1 tributo!). Mucha gente se lo confunde con Nivel 4."
+    },
+    "Rush Recklessly": {
+      "id": "70046172",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: elegí 1 monstruo boca arriba en el campo; gana +700 ATK hasta el final del turno.",
+      "tip": "Usala en tu Battle Phase (o colocala para el turno rival!) y sorprendé ganando combates contra monstruos mucho más grandes. Brutal con Mataza (pega dos veces con +700!).",
+      "roles": [
+        "boost",
+        "defensa"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "No la uses sobre Spirit Reaper (lo destruye por hacerle objetivo)."
+    },
+    "Sakuretsu Armor": {
+      "id": "56120475",
+      "frame": "trap",
+      "efecto": "Cuando un monstruo rival declara un ataque: elegí ese monstruo atacante y destruilo.",
+      "tip": "Remoción limpia y directa contra el atacante más grande del rival.",
+      "roles": [
+        "defensa",
+        "remocion"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Selecciona objetivo (no afecta a Dragones con Lord of D. en campo) y no se puede activar cuando ataca un Ancient Gear."
+    },
+    "Sangan": {
+      "id": "26202165",
+      "frame": "effect",
+      "efecto": "Cuando es enviado del campo al cementerio (destruido en batalla, por efecto o sacrificado!): buscá 1 monstruo con 1500 o menos ATK de tu mazo y agregalo a tu mano.",
+      "tip": "Colocalo boca abajo o sacrificalo por un tributo para buscar piezas clave: en Kaiba buscás Y-Dragon Head, Z-Metal Tank, Lord of D. o Cyber Jar; en Yugi buscás Magician of Faith, Spirit Reaper, Kuriboh o Queen's Knight!",
+      "roles": [
+        "buscador",
+        "apertura",
+        "defensa"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Demonio",
+      "atk": 1000,
+      "def": 600,
+      "ojo": "Errata moderna vs era GX: en la errata actual no podés activar la carta buscada en ese mismo turno; en las reglas clásicas de la era GX sí se podía. Acuerden cuál prefieren!"
+    },
+    "Scapegoat": {
+      "id": "73915051",
+      "frame": "spell",
+      "efecto": "Magia de Juego Rápido: Invocá 4 'Fichas Oveja' (0 ATK / 0 DEF) en Posición de Defensa. NO pueden ser sacrificadas para Invocación por Sacrificio. No podés Invocar otros monstruos el turno que activás esta carta (sí podés Colocar).",
+      "tip": "Activala en la End Phase del rival (o cuando te declara ataque): te frena 4 ataques y en tu turno ya podés invocar normalmente! Además podés sacrificar una oveja con Magical Dimension (eso es por efecto, no por Sacrificio!).",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Magia de Juego Rápido",
+      "ojo": "Las fichas NO sirven para tributar por Dark Magician o Summoned Skull, y necesitás 4 espacios de monstruo vacíos para activarla."
+    },
+    "Shield & Sword": {
+      "id": "52097679",
+      "frame": "spell",
+      "efecto": "Intercambia el ATK original y la DEF original de TODOS los monstruos boca arriba en el campo hasta el final del turno.",
+      "tip": "Excelente para castigar monstruos con mucho ATK y poca DEF (como Summoned Skull 1200 DEF, Gene-Warped Warwolf 100 DEF, Lei Lei 0 DEF, Spear Dragon 0 DEF) o para que tu Mystical Elf ataque con 2000!",
+      "roles": [
+        "remocion",
+        "boost"
+      ],
+      "tipo": "Magia Normal"
+    },
+    "Sinister Serpent": {
+      "id": "8131171",
+      "frame": "effect",
+      "efecto": "En tu Standby Phase, si está en tu cementerio, podés devolverla a tu mano. (Errata moderna: en la siguiente End Phase del rival se destierra 1 Sinister Serpent de tu cementerio. Regla clásica era GX: vuelve infinitamente sin desterrarse).",
+      "tip": "El descarte perfecto gratis para Raigeki Break o para bloquear un ataque y volver a tu mano en Exodia!",
+      "roles": [
+        "defensa",
+        "cementerio",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 1,
+      "atr": "AGUA",
+      "raza": "Reptil",
+      "atk": 300,
+      "def": 250,
+      "ojo": "Tiene errata moderna muy distinta a la clásica de la era GX (donde volvía todos los turnos). Como están jugando formato clásico casual, acuerden si usan la clásica (infinita) o la moderna."
+    },
+    "Skull Dice": {
+      "id": "126218",
+      "frame": "trap",
+      "efecto": "Trampa Normal: tirá un dado de 6 caras. Todos los monstruos que controla el rival pierden (resultado × 100) de ATK y DEF hasta el final del turno.",
+      "tip": "Activala en el Damage Step cuando el rival ataca para hundirle el ATK hasta en -600 y destruirle el monstruo en combate! Combina con Dice Re-Roll si sale mal.",
+      "roles": [
+        "defensa",
+        "boost",
+        "combo"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Snatch Steal": {
+      "id": "45986603",
+      "frame": "spell",
+      "efecto": "Magia de Equipo: equipala a 1 monstruo del rival y tomá su control mientras siga equipada. En cada Standby Phase del rival, el rival gana 1000 LP.",
+      "tip": "Robá al jefe del rival, pegale con su propio monstruo y después sacrificalo por tu tributo para no regalarle los 1000 LP en su turno!",
+      "roles": [
+        "remocion",
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Magia de Equipo",
+      "ojo": "NO funciona sobre Gearfried the Iron Knight ni sobre Mataza the Zapper, y si se la equipás a Spirit Reaper, Spirit Reaper se autodestruye."
+    },
+    "Solemn Wishes": {
+      "id": "35346968",
+      "frame": "trap",
+      "efecto": "Trampa Continua: cada vez que robás una o más cartas (en tu Draw Phase o por efectos), ganás 500 Puntos de Vida.",
+      "tip": "En Exodia te cura cada turno (pagando sola el costo de Messenger of Peace y dándote mucha vida con Jar of Greed y Card of Sanctity).",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "¡Ojo! Es TRAMPA Continua (se coloca un turno antes), no Magia. Si robás varias cartas juntas de un solo efecto, ganás 500 LP por el robo (no 500 por cada carta)."
+    },
+    "Spear Dragon": {
+      "id": "31553716",
+      "frame": "effect",
+      "efecto": "1900 ATK / 0 DEF, Nivel 4. Hace daño perforante contra monstruos en Defensa. Después de atacar, cambia a Posición de Defensa al final del Damage Step.",
+      "tip": "Atraviesa muros blandos (como Magician of Faith o Marshmallon!) metiendo casi 2000 de daño. Ojo que queda con 0 DEF al terminar el ataque.",
+      "roles": [
+        "apertura",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "VIENTO",
+      "raza": "Dragón",
+      "atk": 1900,
+      "def": 0
+    },
+    "Spellbinding Circle": {
+      "id": "18807109",
+      "frame": "trap",
+      "efecto": "Trampa Continua: elegí 1 monstruo del rival; ese monstruo no puede atacar ni cambiar su posición de batalla. Si ese monstruo es destruido, esta carta se destruye.",
+      "tip": "Congela al monstruo más grande del rival (como Blue-Eyes o Golem) para comprar varios turnos de paz.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "El rival todavía puede SACRIFICAR ese monstruo congelado para bajar otro (en ese caso Spellbinding Circle queda ocupando lugar en tu campo)."
+    },
+    "Spirit Reaper": {
+      "id": "23205979",
+      "frame": "effect",
+      "efecto": "No puede ser destruido en batalla. Si ataca directo y hace daño de batalla, el rival descarta 1 carta al azar de su mano. PERO si cualquier efecto de carta lo selecciona como objetivo mientras está boca arriba, se autodestruye al resolverse.",
+      "tip": "Muro fantástico en Defensa, y si el rival deja el campo abierto, pegá 300 directo para robarle una carta de la mano! (¡Terrible contra Exodia!).",
+      "roles": [
+        "defensa",
+        "apertura",
+        "remocion"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "OSCURIDAD",
+      "raza": "Zombi",
+      "atk": 300,
+      "def": 200,
+      "ojo": "Se autodestruye si CUALQUIER carta le hace objetivo (incluso tus propias Reinforcements, Rush Recklessly o Call of the Haunted si la usás después — ¡ojo!)."
+    },
+    "Staunch Defender": {
+      "id": "92854392",
+      "frame": "trap",
+      "efecto": "Cuando el rival declara un ataque: elegí 1 monstruo boca arriba tuyo. Este turno, todos los monstruos boca arriba del rival están OBLIGADOS a atacar a ese monstruo.",
+      "tip": "¡Combo mortal en Exodia! Activala eligiendo a Wall of Illusion (les devuelve toda la mesa a la mano!) o a Marshmallon / Giant Soldier of Stone (2000 DEF) para que se estrellen solos!",
+      "roles": [
+        "defensa",
+        "combo"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "El monstruo que elegís tiene que estar BOCA ARRIBA en tu campo."
+    },
+    "Steamroid": {
+      "id": "44729197",
+      "frame": "effect",
+      "efecto": "Cuando esta carta ATACA a un monstruo rival, sube a 2300 ATK (+500) solo durante el combate. Cuando ES ATACADA, baja a 1300 ATK (-500) solo durante el combate.",
+      "tip": "Excelente atacante de nivel 4 (2300 ATK limpia casi todo!). Evitá dejarla en ataque si el rival tiene monstruos para pegarle de vuelta.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1800,
+      "def": 1800
+    },
+    "Stop Defense": {
+      "id": "63102017",
+      "frame": "spell",
+      "efecto": "Elegí 1 monstruo en Posición de Defensa del rival y pasalo a Posición de Ataque (si estaba boca abajo, se voltea boca arriba).",
+      "tip": "Girá a los muros de 2000 DEF (Giant Soldier of Stone, Mystical Elf) o monstruos recién girados (Spear Dragon, Lei Lei) para pasarlos por encima y meter mucho daño!",
+      "roles": [
+        "remocion",
+        "cierre"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Si voltea un monstruo de VOLTEO (como Magician of Faith o Cyber Jar), ¡su efecto de Volteo SÍ se activa!"
+    },
+    "Summoned Skull": {
+      "id": "70781055",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2500 ATK / 1200 DEF, Nivel 6 (¡solo pide 1 tributo!).",
+      "tip": "La mejor relación costo/poder de la era clásica: pega igual que Dark Magician pidiendo 1 solo sacrificio! Y en Red-Eyes se fusiona para crear a Black Skull Dragon (3200 ATK).",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 6,
+      "atr": "OSCURIDAD",
+      "raza": "Demonio",
+      "atk": 2500,
+      "def": 1200
+    },
+    "Swords of Revealing Light": {
+      "id": "72302403",
+      "frame": "spell",
+      "efecto": "Al activarla, voltea boca arriba todos los monstruos boca abajo del rival. Permanece en campo 3 turnos del rival y durante ese tiempo sus monstruos NO pueden atacar.",
+      "tip": "Te compra 3 turnos completos para juntar tributos, piezas XYZ o robar respuestas, y además te muestra qué tenía boca abajo.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Cuenta 3 turnos del RIVAL (se destruye al final del 3.º turno rival). Si voltea un monstruo de Volteo, su efecto se activa."
+    },
+    "The Light - Hex-Sealed Fusion": {
+      "id": "15717011",
+      "frame": "effect",
+      "efecto": "Puede sustituir a CUALQUIER 1 material nombrado en una Invocación por Fusión (el resto de los materiales deben ser los correctos). Además tiene un efecto de tributar en campo sin Poly, pero SOLO para Fusiones de atributo LUZ.",
+      "tip": "En HEROs reemplaza a Avian (que no tenés) para fusionar con Polymerization + Burstinatrix → Phoenix Enforcer, o con Bubbleman → Mariner!",
+      "roles": [
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "LUZ",
+      "raza": "Roca",
+      "atk": 1000,
+      "def": 1600,
+      "ojo": "¡Ojo! Su segundo efecto (sin Polymerization) solo invoca Fusiones de atributo LUZ; como Phoenix Enforcer es FUEGO y Mariner es AGUA, en este mazo SÍ necesitás Polymerization."
+    },
+    "The Unfriendly Amazon": {
+      "id": "65475294",
+      "frame": "effect",
+      "efecto": "2000 ATK / 1000 DEF, Nivel 4. En cada una de tus Standby Phases tenés que sacrificar otro monstruo tuyo, o esta carta se destruye.",
+      "tip": "Bajala para pegar 2000 de golpe y liquidar un monstruo grande o cerrar la partida (si no tenés otro monstruo para sacrificar el turno siguiente, no importa, ya cumplió su trabajo!).",
+      "roles": [
+        "apertura",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 2000,
+      "def": 1000,
+      "ojo": "Su nombre en inglés no contiene 'Amazoness', así que NO cuenta para los bonus de Amazoness Tiger o Paladin."
+    },
+    "Threatening Roar": {
+      "id": "36361633",
+      "frame": "trap",
+      "efecto": "Trampa Normal: tu rival NO puede declarar ningún ataque durante este turno.",
+      "tip": "Activala al inicio de la Battle Phase del rival (o en cadena si te la intentan destruir con MST/Heavy Storm!) para garantizar un turno entero sin recibir ataques.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "Si el rival ya declaró un ataque, ese ataque en curso igual termina, pero no puede declarar más. Por eso conviene activarla ANTES de que ataque (al entrar a Battle Phase)!"
+    },
+    "Thunder Dragon": {
+      "id": "31786629",
+      "frame": "effect",
+      "efecto": "Podés descartar esta carta de tu mano para buscar hasta 2 copias más de 'Thunder Dragon' de tu mazo y agregarlas a tu mano.",
+      "tip": "Descartá 1 y te quedás con 2 Thunder Dragon en mano: ¡listos para fusionar Twin-Headed Thunder Dragon (2800 ATK) con Polymerization, o para tener descartes gratis para Tribute to the Doomed!",
+      "roles": [
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 5,
+      "atr": "LUZ",
+      "raza": "Trueno",
+      "atk": 1600,
+      "def": 1500
+    },
+    "Time Wizard": {
+      "id": "71625222",
+      "frame": "effect",
+      "efecto": "Una vez por turno, tirá una moneda y elegí cara o cruz: si acertás, destruís TODOS los monstruos del rival; si errás, destruís todos TUS monstruos y recibís daño igual a la mitad del ATK total de tus monstruos destruidos.",
+      "tip": "Usalo cuando vas perdiendo y el rival tiene mesa llena mientras vos solo tenés a Time Wizard (si errás, solo perdés 250 LP; si acertás, ¡le borrás toda la mesa!).",
+      "roles": [
+        "remocion",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 2,
+      "atr": "LUZ",
+      "raza": "Lanzador de Conjuros",
+      "atk": 500,
+      "def": 400,
+      "ojo": "¡El clásico truco de Joey! Nunca lo tires cuando vos tenés más monstruos fuertes en mesa que el rival."
+    },
+    "Torrential Tribute": {
+      "id": "53582587",
+      "frame": "trap",
+      "efecto": "Cuando CUALQUIER monstruo es Invocado (Normal, Volteo o Especial, por cualquiera de los dos jugadores): destruí TODOS los monstruos en el campo.",
+      "tip": "Una Dark Hole en forma de trampa durante el turno rival! Esperá a que el rival gaste recursos bajando su jefe o 2 monstruos y barrele toda la mesa de una.",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "No selecciona objetivo (atraviesa Lord of D. y mata a Spirit Reaper y Marshmallon). Solo se activa en respuesta a una Invocación (no cuando un monstruo es Colocado boca abajo)."
+    },
+    "Trap Hole": {
+      "id": "4206964",
+      "frame": "trap",
+      "efecto": "Cuando el rival Invoca de Modo Normal o por Volteo 1 monstruo con 1000 o más ATK: elegilo y destruilo.",
+      "tip": "Frena desde el arranque a los atacantes nivel 4 y a los monstruos por Sacrificio (Blue-Eyes, Dark Magician, Jinzo NO porque Jinzo niega trampas apenas toca mesa!).",
+      "roles": [
+        "remocion",
+        "defensa"
+      ],
+      "tipo": "Trampa Normal",
+      "ojo": "NO funciona contra Invocaciones ESPECIALES (Monster Reborn, fusiones, BLS) y NO frena a Jinzo."
+    },
+    "Tribute to the Doomed": {
+      "id": "79759861",
+      "frame": "spell",
+      "efecto": "Magia Normal: descartá 1 carta de tu mano para elegir y destruir 1 monstruo en el campo (boca arriba o boca abajo).",
+      "tip": "Te saca cualquier monstruo molesto sin importar su ATK o posición. Descartá un Thunder Dragon sobrante o un monstruo grande que después revivís con Monster Reborn!",
+      "roles": [
+        "remocion"
+      ],
+      "tipo": "Magia Normal",
+      "ojo": "Es MAGIA Normal (la jugás en tu Main Phase), no Trampa."
+    },
+    "Twin-Headed Thunder Dragon": {
+      "id": "54752875",
+      "frame": "fusion",
+      "efecto": "Monstruo de Fusión sin efecto adicional (2800 ATK / 2100 DEF).",
+      "tip": "La fusión más fácil de armar de toda la carpeta: un solo Thunder Dragon en mano te busca los otros dos, y con Polymerization ya tenés un 2800 ATK en campo!",
+      "roles": [
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 7,
+      "atr": "LUZ",
+      "raza": "Trueno",
+      "atk": 2800,
+      "def": 2100,
+      "mat": "Thunder Dragon + Thunder Dragon"
+    },
+    "UFOroid": {
+      "id": "7602840",
+      "frame": "effect",
+      "efecto": "Nivel 6 (1200/1200). Cuando es destruido en batalla y va al cementerio, podés Invocar de Modo Especial 1 monstruo Máquina con 1500 o menos ATK desde tu mazo en Posición de Ataque.",
+      "tip": "Puede traer cualquier Gadget del mazo (y el Gadget igual dispara su efecto de búsqueda!), Cyber Phoenix o Gyroid.",
+      "roles": [
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 6,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 1200,
+      "def": 1200,
+      "ojo": "Es Nivel 6 (pide 1 tributo). Si no te sirve tributarlo, podés descartarlo para Monster Reincarnation o Card Destruction."
+    },
+    "Ultimate Offering": {
+      "id": "80604091",
+      "frame": "trap",
+      "efecto": "Trampa Continua: durante tu Main Phase o la Battle Phase del rival, podés pagar 500 LP para realizar una Invocación Normal o Colocación extra de inmediato (las veces que quieras mientras tengas LP y monstruos).",
+      "tip": "¡Brutal en Máquinas y Kaiba! En Máquinas bajás Red → Yellow → Green Gadget en un mismo turno y después tributás para Ancient Gear Golem. En Kaiba bajás X, Y y Z de golpe para fusionar XYZ-Dragon Cannon el mismo turno!",
+      "roles": [
+        "combo",
+        "cierre",
+        "defensa"
+      ],
+      "tipo": "Trampa Continua",
+      "ojo": "También podés activarla en la Battle Phase del rival para bajar un defensor sorpresa por 500 LP!"
+    },
+    "United We Stand": {
+      "id": "56747793",
+      "frame": "spell",
+      "efecto": "Magia de Equipo: el monstruo equipado gana +800 ATK y +800 DEF por cada monstruo boca arriba que controles (se cuenta a sí mismo!).",
+      "tip": "La carta más explosiva de Guerreros y Damas de Mai: con 3 monstruos en mesa da +2400 ATK! Ponésela a Mataza the Zapper para pegar dos veces y ganar en el acto.",
+      "roles": [
+        "boost",
+        "cierre",
+        "combo"
+      ],
+      "tipo": "Magia de Equipo",
+      "ojo": "No se la equipes a Gearfried the Iron Knight (la destruye) ni a Spirit Reaper (se autodestruye)."
+    },
+    "Waboku": {
+      "id": "12607053",
+      "frame": "trap",
+      "efecto": "Trampa Normal: este turno no recibís daño de batalla de los monstruos del rival Y tus monstruos no pueden ser destruidos en batalla.",
+      "tip": "Te deja vivo al monstruo que necesitabas para tributar o fusionar el turno siguiente! También podés activarla en cadena si el rival intenta destruirla con Mystical Space Typhoon o Heavy Storm.",
+      "roles": [
+        "defensa"
+      ],
+      "tipo": "Trampa Normal"
+    },
+    "Wall of Illusion": {
+      "id": "13945283",
+      "frame": "effect",
+      "efecto": "1000 ATK / 1850 DEF, Nivel 4. Si un monstruo ataca a esta carta, después del cálculo de daño ese monstruo atacante vuelve a la mano de su dueño.",
+      "tip": "Muro estrella de Exodia: si el rival te ataca con Blue-Eyes, Red-Eyes o una Fusión, aunque destruya a Wall of Illusion, su monstruo vuelve a la mano (¡o al Extra Deck si era Fusión!).",
+      "roles": [
+        "defensa",
+        "remocion",
+        "apertura"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Demonio",
+      "atk": 1000,
+      "def": 1850,
+      "ojo": "El efecto se activa incluso si Wall of Illusion es destruida en esa batalla (y también si estaba boca abajo cuando la atacaron)."
+    },
+    "Warrior Dai Grepher": {
+      "id": "75953262",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1700 ATK / 1600 DEF, Nivel 4.",
+      "tip": "Guerrero sólido de turno 1 (buen ataque y buena defensa), buscable con Reinforcement of the Army.",
+      "roles": [
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 1700,
+      "def": 1600
+    },
+    "Wingweaver": {
+      "id": "31447217",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 2750 ATK / 2400 DEF, Nivel 7 (pide 2 tributos).",
+      "tip": "El monstruo base más grande de Damas de Mai (supera a Dark Magician y Red-Eyes!). Ideal para descartar y revivir con Monster Reborn o bajar tributando Amazonas.",
+      "roles": [
+        "cierre"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 7,
+      "atr": "LUZ",
+      "raza": "Hada",
+      "atk": 2750,
+      "def": 2400
+    },
+    "Witch of the Black Forest": {
+      "id": "78010363",
+      "frame": "effect",
+      "efecto": "Cuando es enviada del campo al cementerio (por batalla, efecto o sacrificio!): buscá 1 monstruo con 1500 o menos DEF de tu mazo y agregalo a tu mano.",
+      "tip": "¡En Exodia busca CUALQUIERA de las 5 piezas (todas tienen 1000 o menos DEF)! En Kaiba busca Blue-Eyes NO (tiene 2500 DEF), pero SÍ busca Lord of D., Spear Dragon, Masked Dragon, Z-Metal Tank o Cyber Jar!",
+      "roles": [
+        "buscador",
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "OSCURIDAD",
+      "raza": "Lanzador de Conjuros",
+      "atk": 1100,
+      "def": 1200,
+      "ojo": "Errata moderna vs era GX: con la errata actual no podés activar la carta buscada ese turno, PERO si buscás la 5.ª pieza de Exodia, ganás igual al instante porque Exodia no es un efecto que se active!"
+    },
+    "Wroughtweiler": {
+      "id": "6480253",
+      "frame": "effect",
+      "efecto": "Cuando es destruido en batalla y enviado al cementerio: elegí 1 carta 'Elemental HERO' y 1 'Polymerization' en tu cementerio y devolvé AMBAS a tu mano.",
+      "tip": "Solo funciona cuando YA tenés una Polymerization y un Elemental HERO en cementerio, así que guardalo para después de tu primera fusión y armá la segunda!",
+      "roles": [
+        "cementerio",
+        "combo",
+        "buscador"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 3,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 800,
+      "def": 1200,
+      "ojo": "Tienen que existir AMBOS objetivos (1 Elemental HERO + 1 Polymerization) en tu cementerio para que se active."
+    },
+    "X-Head Cannon": {
+      "id": "62651957",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 1800 ATK / 1500 DEF, Nivel 4, Máquina / LUZ.",
+      "tip": "Gran atacante inicial y la base de las fusiones XY-Dragon Cannon y XYZ-Dragon Cannon (sin Polymerization!).",
+      "roles": [
+        "apertura",
+        "combo"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 1800,
+      "def": 1500
+    },
+    "XY-Dragon Cannon": {
+      "id": "2111707",
+      "frame": "fusion",
+      "efecto": "Se Invoca de Modo Especial desterrando a X-Head Cannon y Y-Dragon Head de tu CAMPO (sin Polymerization). No puede revivirse del cementerio. Podés descartar 1 carta para elegir y destruir 1 Magia o Trampa BOCA ARRIBA del rival.",
+      "tip": "2200 ATK sin Polymerization! Su efecto rompe Swords of Revealing Light, Messenger of Peace, Level Limit - Area B, Gravity Bind o United We Stand.",
+      "roles": [
+        "backrow",
+        "combo",
+        "cierre"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 6,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 2200,
+      "def": 1900,
+      "mat": "X-Head Cannon + Y-Dragon Head (en campo, sin Poly)",
+      "ojo": "Las piezas tienen que estar en tu CAMPO (no en mano). No se puede revivir con Monster Reborn. Solo destruye Magias/Trampas BOCA ARRIBA."
+    },
+    "XYZ-Dragon Cannon": {
+      "id": "91998119",
+      "frame": "fusion",
+      "efecto": "Se Invoca de Modo Especial desterrando a X, Y y Z de tu CAMPO (sin Polymerization). No puede revivirse del cementerio. Podés descartar 1 carta para elegir y destruir CUALQUIER carta del rival (monstruo, magia o trampa, boca arriba o abajo) las veces que quieras por turno!",
+      "tip": "El arma secreta de Kaiba (2800 ATK): mientras tengas cartas en mano, borrás todo el campo del rival en un solo turno!",
+      "roles": [
+        "cierre",
+        "remocion",
+        "backrow",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 8,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 2800,
+      "def": 2600,
+      "mat": "X-Head Cannon + Y-Dragon Head + Z-Metal Tank (en campo, sin Poly)",
+      "ojo": "Los 3 tienen que estar en el CAMPO (boca arriba o equipados como Unión igual cuentan). No tiene límite de 'una vez por turno'. NO se puede revivir del cementerio."
+    },
+    "Y-Dragon Head": {
+      "id": "65622692",
+      "frame": "effect",
+      "efecto": "Monstruo Unión: una vez por turno podés equiparlo desde tu campo a X-Head Cannon (+400 ATK/DEF y si X fuera a ser destruido, se destruye Y en su lugar), o desequiparlo y bajarlo como monstruo.",
+      "tip": "Equipalo a X-Head Cannon (queda en 2200 ATK con escudo!) para protegerlo hasta que juntes Z-Metal Tank, o desterralos directo para sacar XY-Dragon Cannon!",
+      "roles": [
+        "combo",
+        "boost",
+        "defensa"
+      ],
+      "tipo": "Monstruo Unión",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 1500,
+      "def": 1600,
+      "ojo": "Aunque esté equipado como Magia a X-Head Cannon, igual cuenta en campo para desterrarlo e invocar XY o XYZ-Dragon Cannon!"
+    },
+    "YZ-Tank Dragon": {
+      "id": "25119460",
+      "frame": "fusion",
+      "efecto": "Se Invoca de Modo Especial desterrando a Y-Dragon Head y Z-Metal Tank de tu CAMPO (sin Polymerization). No puede revivirse del cementerio. Podés descartar 1 carta para elegir y destruir 1 monstruo BOCA ABAJO del rival.",
+      "tip": "Excelente contra muros boca abajo (Marshmallon, Magician of Faith, Wall of Illusion): los destruye sin voltearlos!",
+      "roles": [
+        "remocion",
+        "combo"
+      ],
+      "tipo": "Monstruo de Fusión",
+      "lvl": 6,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 2100,
+      "def": 2200,
+      "mat": "Y-Dragon Head + Z-Metal Tank (en campo, sin Poly)",
+      "ojo": "Las piezas deben estar en tu CAMPO. No se puede revivir del cementerio. Solo destruye monstruos BOCA ABAJO."
+    },
+    "Yellow Gadget": {
+      "id": "13839120",
+      "frame": "effect",
+      "efecto": "Cuando es Invocado de Modo Normal o Especial: podés buscar 1 'Green Gadget' de tu mazo y agregarlo a tu mano.",
+      "tip": "Parte de la cadena infinita de Gadgets. Bajalo para sumar carta gratis y juntar tributos.",
+      "roles": [
+        "apertura",
+        "buscador",
+        "combo"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Máquina",
+      "atk": 1200,
+      "def": 1200
+    },
+    "Z-Metal Tank": {
+      "id": "64500000",
+      "frame": "effect",
+      "efecto": "Monstruo Unión: una vez por turno podés equiparlo desde tu campo a X-Head Cannon o Y-Dragon Head (+600 ATK/DEF y absorbe una destrucción en su lugar), o desequiparlo y bajarlo como monstruo.",
+      "tip": "Sobre X-Head Cannon lo deja en 2400 ATK con escudo! Además se combina para formar YZ-Tank Dragon o el poderoso XYZ-Dragon Cannon.",
+      "roles": [
+        "combo",
+        "boost",
+        "defensa"
+      ],
+      "tipo": "Monstruo Unión",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Máquina",
+      "atk": 1500,
+      "def": 1300,
+      "ojo": "Equipado en la zona de Magias igual sirve para desterrarlo y hacer XYZ o YZ-Tank Dragon."
+    }
+  }
+}

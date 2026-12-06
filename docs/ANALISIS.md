@@ -89,6 +89,11 @@ Cambios a los mazos existentes (sale → entra):
 - **Máquinas de Crowler**: apareció un Ancient Gear Golem extra que no estaba en el export (ver `data/ajustes.json`). Barrel Dragon → segundo Ancient Gear Golem, para no subir la cantidad de monstruos de dos tributos. Dekoichi no se encontró físicamente: Dekoichi → Mechanicalchaser.
 - Se armaron los ocho mazos.
 
+### 6/12/2026: guía de juego en español y tipos corregidos
+
+- Se corrigió el tipo (`t`) de cinco cartas en `data/mazos.json` tras verificar todas las cartas de los ocho mazos contra la API de YGOPRODeck: **X-Head Cannon** (`normal`), **King's Knight** (`effect`), **Jack's Knight** (`normal`), **Gearfried the Iron Knight** (`effect`) y **Solemn Wishes** (`trap`, es Trampa Continua).
+- Se agregó la **Guía de juego** (`data/cartas.json` + `data/guias.json`) con explicaciones en español, estadísticas oficiales, alertas de erratas/cartas fake, flujo visual del truco principal, asistente por situación/mano y comparador de enfrentamientos para usar en la mesa.
+
 ## Pendientes
 
 1. **Polymerization**: hay una sola y la usan Magos de Yugi, HEROs de Jaden y Dragones de Joey. Comprar 2 copias resuelve todo; hasta entonces, si se enfrentan dos de esos mazos, uno juega sin ella y la reemplaza por un Kuriboh. Cuando lleguen, sacar el campo `"b"` de esas cartas en `data/mazos.json`.

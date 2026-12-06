@@ -68,6 +68,33 @@ def main():
     for nombre, quienes in sorted(prestamos.items()):
         avisos.append(f"{nombre} se comparte: {', '.join(quienes)}. Tenés {tengo[nombre]}.")
 
+    # Valida enciclopedia en español (data/cartas.json) y guías de juego (data/guias.json) si existen
+    cartas_path = ROOT / "data/cartas.json"
+    guias_path = ROOT / "data/guias.json"
+    if cartas_path.exists():
+        cartas_es = load("data/cartas.json").get("cartas", {})
+        for clave, mazo in mazos["mazos"].items():
+            for c in mazo["cards"]:
+                if c["n"] not in cartas_es:
+                    errores.append(f"{mazo['name']}: {c['n']} falta en data/cartas.json")
+    if guias_path.exists():
+        guias = load("data/guias.json").get("guias", {})
+        for clave, mazo in mazos["mazos"].items():
+            deck_cards = {c["n"] for c in mazo["cards"]}
+            g = guias.get(clave)
+            if not g:
+                errores.append(f"{mazo['name']}: falta guía en data/guias.json")
+                continue
+            refs = (
+                list(g.get("mano_ideal", {}).get("cartas", []))
+                + [n for p in g.get("truco_principal", {}).get("pasos", []) for n in p.get("cartas", [])]
+                + [n for cb in g.get("combos", []) for n in cb.get("cartas", [])]
+                + list(g.get("tips_cartas", {}).keys())
+            )
+            for ref in refs:
+                if ref not in deck_cards:
+                    errores.append(f"Guía {mazo['name']}: '{ref}' no está en el mazo")
+
     print()
     for a in avisos:
         print("AVISO ", a)

@@ -11,7 +11,7 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 3× Dark Magician
 - 2× Summoned Skull
 - 1× Queen's Knight
-- 1× King's Knight
+- 1× Jack's Knight
 
 **Monstruos de efecto (12)**
 
@@ -22,7 +22,7 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Chaos Sorcerer
 - 2× Magician of Faith
 - 1× Kuriboh
-- 1× Jack's Knight
+- 1× King's Knight
 - 1× Sangan
 - 1× Spirit Reaper
 
@@ -60,18 +60,18 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 
 *Blue-Eyes · XYZ · Beatdown* · Nivel de poder: **Alto** · Main 40 · Extra 6
 
-**Monstruos normales (5)**
+**Monstruos normales (7)**
 
 - 3× Blue-Eyes White Dragon
+- 2× X-Head Cannon
 - 1× Gene-Warped Warwolf
 - 1× Mad Dog of Darkness
 
-**Monstruos de efecto (12)**
+**Monstruos de efecto (10)**
 
 - 1× Lord of D.
 - 1× Masked Dragon
 - 1× Spear Dragon
-- 2× X-Head Cannon
 - 2× Y-Dragon Head
 - 2× Z-Metal Tank
 - 1× Sangan
@@ -117,15 +117,15 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 
 *Warriors · Aggro · Equipos* · Nivel de poder: **Alto** · Main 40 · Extra 0
 
-**Monstruos normales (5)**
+**Monstruos normales (3)**
 
-- 2× Gearfried the Iron Knight
 - 2× Dark Blade
 - 1× Warrior Dai Grepher
 
-**Monstruos de efecto (14)**
+**Monstruos de efecto (16)**
 
 - 2× Marauding Captain
+- 2× Gearfried the Iron Knight
 - 1× Gearfried the Swordmaster
 - 1× Exiled Force
 - 1× D.D. Warrior
@@ -236,7 +236,7 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 2× Kuriboh
 - 1× Sinister Serpent
 
-**Magias (11)**
+**Magias (10)**
 
 - 2× Card of Sanctity
 - 1× Reload
@@ -247,10 +247,10 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Painful Choice
 - 1× Level Limit - Area B
 - 1× Dian Keto the Cure Master
+
+**Trampas (12)**
+
 - 1× Solemn Wishes
-
-**Trampas (11)**
-
 - 2× Jar of Greed
 - 1× Gravity Bind
 - 2× Magical Hats

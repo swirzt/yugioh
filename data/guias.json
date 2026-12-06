@@ -1,0 +1,811 @@
+{
+  "_doc": "Guías de juego para cada mazo: plan paso a paso, truco principal en flujo, combos interactivos (usados también para recomendar jugadas según tu mano), reglas clave en la mesa y consejos contra otros mazos.",
+  "guias": {
+    "A": {
+      "tagline": "Fuerza bruta con Blue-Eyes y fusiones XYZ sin Polymerization.",
+      "estilo": ["Beatdown", "Fusiones sin Poly", "Cementerio"],
+      "velocidad": "Media-alta",
+      "dificultad": "Fácil",
+      "resumen": "Tu objetivo es abrumar al rival con los monstruos más grandes de la mesa. No te apures a pagar 2 tributos por Blue-Eyes: primero presioná con atacantes de nivel 4 (Gene-Warped Warwolf, Mad Dog, Spear Dragon, X-Head Cannon), armá tus piezas XYZ en el campo y usá Monster Reborn, Premature Burial o Call of the Haunted para bajar al Dragón Blanco sin gastar mesa.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con al menos un pegador fuerte de nivel 4 o una pieza XYZ, una trampa de control (Trap Hole, Bottomless, Magic Cylinder) y una carta para acelerar (Sangan, Witch, Card Destruction o Ultimate Offering).",
+        "cartas": ["Gene-Warped Warwolf", "Mad Dog of Darkness", "X-Head Cannon", "Sangan", "Swords of Revealing Light", "Bottomless Trap Hole"]
+      },
+      "si_te_trabas": "Si robás varios Blue-Eyes juntos, NO los dejes muertos en mano: usá Card Destruction para descartarlos y después reviví uno con Monster Reborn, Premature Burial o Call of the Haunted — o guardalos en el cementerio para Dragon's Mirror!",
+      "fases": {
+        "inicio": "Bajá un nivel 4 sólido (Warwolf 2000, Mad Dog 1900, Spear Dragon 1900 o X-Head Cannon 1800) y colocá 1 o 2 trampas. Si tenés Sangan o Witch, colocalos boca abajo para buscar tus piezas XYZ o Lord of D.",
+        "medio": "Juntá piezas X, Y y Z en el campo (Ultimate Offering acelera esto muchísimo pagando 500 LP) o aprovechá Change of Heart para robar un monstruo rival y sacrificarlo por Blue-Eyes.",
+        "cierre": "Limpiá las trampas con Giant Trunade o Dust Tornado, cubrite con Ring of Defense ante Magic Cylinder y rematá con Blue-Eyes, XYZ-Dragon Cannon limpiando toda la mesa o Blue-Eyes Ultimate Dragon vía Dragon's Mirror!"
+      },
+      "truco_principal": {
+        "titulo": "El motor XYZ sin Polymerization (y el cierre Ultimate)",
+        "pasos": [
+          {
+            "titulo": "1. Poné piezas en mesa",
+            "detalle": "Bajá X-Head Cannon, Y-Dragon Head y/o Z-Metal Tank. Usá Sangan, Witch o Ultimate Offering (500 LP por invocación extra) para juntar 2 o 3 piezas. Si ya están en mesa, podés equipar Y o Z sobre X para protegerlo.",
+            "cartas": ["X-Head Cannon", "Y-Dragon Head", "Z-Metal Tank", "Ultimate Offering"]
+          },
+          {
+            "titulo": "2. Desterrá del campo (sin Poly)",
+            "detalle": "Sin usar Polymerization, desterrá 2 o las 3 piezas directo de tu campo para invocar XY, YZ o el rey XYZ-Dragon Cannon (2800 ATK).",
+            "cartas": ["XYZ-Dragon Cannon", "XY-Dragon Cannon", "YZ-Tank Dragon"]
+          },
+          {
+            "titulo": "3. Descartá para limpiar mesa",
+            "detalle": "Con XYZ-Dragon Cannon descartá cartas de la mano (¡incluso Blue-Eyes para cargar el cementerio!) y destruí CUALQUIER carta rival las veces que quieras por turno.",
+            "cartas": ["XYZ-Dragon Cannon", "Blue-Eyes White Dragon"]
+          },
+          {
+            "titulo": "4. Remate Dragón Blanco",
+            "detalle": "Reviví los Blue-Eyes descartados con Monster Reborn / Premature Burial / Call of the Haunted, o desterrá 3 Blue-Eyes con Dragon's Mirror para bajar Blue-Eyes Ultimate Dragon (4500 ATK)!",
+            "cartas": ["Dragon's Mirror", "Blue-Eyes Ultimate Dragon", "Monster Reborn"]
+          }
+        ],
+        "resultado": "Dominás el campo destruyendo las defensas del rival y rematás con monstruos de 2800 a 4500 ATK."
+      },
+      "combos": [
+        {
+          "titulo": "XYZ-Dragon Cannon completo",
+          "cartas": ["X-Head Cannon", "Y-Dragon Head", "Z-Metal Tank"],
+          "pasos": "Con las 3 piezas en tu campo (incluso si Y o Z están equipados a X), desterralas sin Polymerization para bajar XYZ-Dragon Cannon (2800 ATK) y descartar para destruir cualquier carta rival.",
+          "resultado": "2800 ATK + destrucción ilimitada mientras tengas cartas en mano."
+        },
+        {
+          "titulo": "Invocación relámpago de XYZ",
+          "cartas": ["Ultimate Offering", "X-Head Cannon", "Y-Dragon Head"],
+          "pasos": "Con Ultimate Offering activa, pagá 500 LP por cada invocación extra en tu Main Phase para bajar X, Y (y Z si la tenés) en el mismo turno y fusionar de inmediato.",
+          "resultado": "Fusión XY o XYZ en un solo turno sin dejar las piezas expuestas."
+        },
+        {
+          "titulo": "Blue-Eyes Ultimate Dragon (4500 ATK)",
+          "cartas": ["Dragon's Mirror", "Blue-Eyes White Dragon"],
+          "pasos": "Mandá Blue-Eyes al cementerio con Card Destruction o XYZ-Dragon Cannon; cuando tengas 3 Blue-Eyes entre campo y cementerio, activá Dragon's Mirror.",
+          "resultado": "Bajás el monstruo más grande de toda la carpeta (4500 ATK) con 1 sola carta."
+        },
+        {
+          "titulo": "Atajo de cementerio para Blue-Eyes",
+          "cartas": ["Card Destruction", "Blue-Eyes White Dragon", "Monster Reborn"],
+          "pasos": "Descartá tus Blue-Eyes trabados con Card Destruction y reviví uno gratis con Monster Reborn, Premature Burial o Call of the Haunted.",
+          "resultado": "Blue-Eyes (3000 ATK) en mesa sin pagar 2 tributos."
+        },
+        {
+          "titulo": "Reciclar Premature Burial",
+          "cartas": ["Premature Burial", "Giant Trunade"],
+          "pasos": "Reviví a Blue-Eyes con Premature Burial (800 LP) y después jugá Giant Trunade: limpiás todas las trampas rivales y Premature vuelve a tu mano SIN destruir a Blue-Eyes!",
+          "resultado": "Ataque libre de trampas + Premature Burial lista para usarse otra vez."
+        },
+        {
+          "titulo": "Escudo Dragón",
+          "cartas": ["Lord of D.", "Blue-Eyes White Dragon"],
+          "pasos": "Mantené a Lord of D. en campo junto a tu Blue-Eyes (o Ultimate Dragon): el rival no puede apuntarles con Sakuretsu Armor, Magic Cylinder, Compulsory ni Snatch Steal.",
+          "resultado": "Tus Dragones quedan blindados contra la mayoría de las trampas."
+        }
+      ],
+      "reglas_clave": [
+        "Las fusiones XY, YZ y XYZ se invocan desterrando las piezas del CAMPO (no de la mano), NO usan Polymerization y NO se pueden revivir con Monster Reborn.",
+        "Y-Dragon Head y Z-Metal Tank equipados como Unión a X-Head Cannon igual cuentan en campo para desterrarlos y fusionar.",
+        "Lord of D. protege Dragones contra cartas que eligen objetivo (Sakuretsu, Magic Cylinder, Compulsory, Snatch Steal), pero NO contra Dark Hole, Fissure o Bottomless.",
+        "Ring of Defense es MAGIA de Juego Rápido y frena el daño de Magic Cylinder o Ceasefire.",
+        "Ojo: Masked Dragon solo busca Dragones de 1500 ATK o menos (Lord of D. es Mago y Y-Dragon Head es Máquina, así que NO los puede buscar)."
+      ],
+      "tips_cartas": {
+        "Card Destruction": "Ideal cuando robaste 1 o 2 Blue-Eyes en mano: los mandás al cementerio para revivirlos o usar Dragon's Mirror.",
+        "Sangan": "Buscá Y-Dragon Head, Z-Metal Tank, Lord of D. o Cyber Jar según lo que te falte.",
+        "Witch of the Black Forest": "No puede buscar Blue-Eyes (tiene 2500 DEF), pero sí busca Spear Dragon, Lord of D., Z-Metal Tank, Sangan o Cyber Jar!",
+        "Giant Trunade": "Tirala el turno en que vas a pegar con Blue-Eyes o XYZ para barrer Magic Cylinder y Sakuretsu Armor."
+      },
+      "matchups": {
+        "A": "Espejo de Kaiba.",
+        "B": "Cuidado con Dark Paladin y Buster Blader: crecen por tus Dragones! Guardá Bottomless, Fissure, Compulsory o XYZ-Dragon Cannon para sacarlos rápido.",
+        "C": "Guerreros es muy rápido: usá Swords of Revealing Light, Magic Cylinder, Waboku y Cyber Jar para frenar su arranque y aplastarlo después con Blue-Eyes.",
+        "D": "Tus monstruos superan fácil en ATK a los HEROs. Guardá Compulsory o Bottomless para Phoenix Enforcer (que no muere en batalla).",
+        "E": "Ojo con Ancient Gear Golem (bloquea tus trampas al atacar): sacalo con Fissure, Dark Hole, Change of Heart o empatalo/superalo con Blue-Eyes y XYZ.",
+        "F": "Cuidado con Amazoness Swords Woman y Dimension Wall cuando pegues con 3000+ ATK! Limpiá trampas con Giant Trunade o XYZ antes de atacar.",
+        "G": "Contra Exodia, NO dejes que se encierre: XY-Dragon Cannon destruye Messenger of Peace / Level Limit / Gravity Bind, Spear Dragon perfora muros y Nobleman / YZ-Tank limpian monstruos boca abajo!",
+        "H": "Tenés más consistencia que Dragones de Joey, pero cuidate de Black Skull Dragon (3200 ATK supera a Blue-Eyes) y Time Wizard. Guardá Fissure o Bottomless."
+      }
+    },
+    "B": {
+      "tagline": "Control clásico, magia rápida y los jefes del Caos (BLS y Chaos Sorcerer).",
+      "estilo": ["Control", "Caos (LUZ + OSCURIDAD)", "Magos"],
+      "velocidad": "Media",
+      "dificultad": "Media",
+      "resumen": "Mazo de control súper completo. Primero aguantás con Spirit Reaper, Magician of Faith, Swords of Revealing Light, Scapegoat y trampas mientras vas cargando monstruos de LUZ y OSCURIDAD en tu cementerio. En mitad de partida castigás con Magical Dimension, recuperás tus mejores magias con Magician of Faith y cerrás con Black Luster Soldier, Chaos Sorcerer o Dark Paladin.",
+      "mano_ideal": {
+        "texto": "Querés 1 defensor o buscador temprano (Sangan, Magician of Faith, Spirit Reaper o Queen's Knight), 1 trampa defensiva (Magic Cylinder, Sakuretsu, Compulsory) y alguna herramienta de control (Swords, Snatch Steal, Change of Heart).",
+        "cartas": ["Sangan", "Magician of Faith", "Spirit Reaper", "Queen's Knight", "Swords of Revealing Light", "Magical Dimension"]
+      },
+      "si_te_trabas": "Si tenés Dark Magician o Buster Blader trabados en mano, usá Scapegoat o Swords of Revealing Light para comprar turnos, o esperá a robar Magical Dimension (que baja Dark Magician con solo 1 sacrificio y encima destruye un monstruo rival!).",
+      "fases": {
+        "inicio": "Jugá paciente: colocá Sangan, Magician of Faith o Spirit Reaper boca abajo, o abrí con Queen's Knight / Magician's Valkyria. No regales tus trampas ante monstruos chicos.",
+        "medio": "Apenas tengas al menos 1 LUZ (Magician of Faith, Valkyria, Queen/King/Jack's Knight) y 1 OSCURIDAD (Dark Magician, Summoned Skull, Sangan, Spirit Reaper, Kuriboh) en el cementerio, bajás gratis a Chaos Sorcerer o Black Luster Soldier!",
+        "cierre": "Limpiá las trampas con Heavy Storm o Mystical Space Typhoon y cerrá con BLS atacando doble, Dark Paladin (negando todas las magias rivales) o robando su jefe con Snatch Steal / Change of Heart."
+      },
+      "truco_principal": {
+        "titulo": "Control + Cementerio Caos (LUZ y OSCURIDAD)",
+        "pasos": [
+          {
+            "titulo": "1. Aguantá y llená el cementerio",
+            "detalle": "Usá Magician of Faith (LUZ), los Caballeros de Naipe (LUZ), Valkyria (LUZ) y Sangan / Spirit Reaper / Kuriboh / Summoned Skull (OSCURIDAD) para controlar los primeros turnos.",
+            "cartas": ["Magician of Faith", "Sangan", "Spirit Reaper", "Queen's Knight"]
+          },
+          {
+            "titulo": "2. Reciclá tus magias bomba",
+            "detalle": "Con Magician of Faith recuperá Monster Reborn, Change of Heart, Snatch Steal o Heavy Storm del cementerio para mantener siempre la ventaja.",
+            "cartas": ["Magician of Faith", "Monster Reborn", "Heavy Storm", "Snatch Steal"]
+          },
+          {
+            "titulo": "3. Golpe sorpresa con Magical Dimension",
+            "detalle": "Con un Lanzador de Conjuros en mesa, activá Magical Dimension (incluso en Battle Phase!) para sacrificar un bicho chico, bajar Dark Magician de la mano y destruir un jefe rival sin hacer objetivo.",
+            "cartas": ["Magical Dimension", "Dark Magician", "Scapegoat"]
+          },
+          {
+            "titulo": "4. Remate Caos o Dark Paladin",
+            "detalle": "Desterrá 1 LUZ + 1 OSCURIDAD de tu cementerio para bajar gratis a Black Luster Soldier (3000 ATK, destierra o pega doble!) o Chaos Sorcerer, o fusioná Dark Paladin!",
+            "cartas": ["Black Luster Soldier - Envoy of the Beginning", "Chaos Sorcerer", "Dark Paladin"]
+          }
+        ],
+        "resultado": "El rival se queda sin recursos mientras vos bajás jefes gratis desde la mano."
+      },
+      "combos": [
+        {
+          "titulo": "Trío de Caballeros de Naipe",
+          "cartas": ["Queen's Knight", "King's Knight"],
+          "pasos": "Con Queen's Knight en campo, invocá Normal a King's Knight para traer automáticamente a Jack's Knight (1900 ATK) desde el mazo!",
+          "resultado": "3 monstruos de LUZ en mesa listos para pegar (5000 de daño potencial) o tributar por Dark Magician."
+        },
+        {
+          "titulo": "Combo Magical Dimension + Scapegoat",
+          "cartas": ["Magical Dimension", "Dark Magician", "Scapegoat"],
+          "pasos": "Si tenés 1 Lanzador de Conjuros y Ovejas en mesa, sacrificá una Oveja con Magical Dimension (es por efecto, no por Sacrificio!), bajá Dark Magician de tu mano y destruí 1 monstruo rival.",
+          "resultado": "Dark Magician gratis + 1 monstruo rival destruido sin perder tu otro Mago."
+        },
+        {
+          "titulo": "Dark Paladin (el terror de los Dragones)",
+          "cartas": ["Dark Magician", "Buster Blader", "Polymerization"],
+          "pasos": "Fusioná Dark Magician + Buster Blader desde mano o campo. Cada vez que el rival active una Magia, descartá 1 carta para negarla y destruirla!",
+          "resultado": "2900+ ATK (crece +500 por cada Dragón en campo/cementerio) y bloquea todas las magias rivales."
+        },
+        {
+          "titulo": "Caos instantáneo",
+          "cartas": ["Black Luster Soldier - Envoy of the Beginning", "Magician of Faith", "Sangan"],
+          "pasos": "Cuando un LUZ (Magician of Faith, Valkyria o Caballeros) y un OSCURIDAD (Sangan, Kuriboh, Spirit Reaper, Skull) estén en tu cementerio, desterralos para bajar BLS o Chaos Sorcerer.",
+          "resultado": "Jefe de 3000 o 2300 ATK sin tributos que destierra monstruos rivales (incluso Marshmallon/Spirit Reaper)."
+        },
+        {
+          "titulo": "Bucle de Magician of Faith",
+          "cartas": ["Magician of Faith", "Heavy Storm", "Monster Reborn"],
+          "pasos": "Usá tu mejor Magia (Monster Reborn, Snatch Steal, Change of Heart o Heavy Storm) y recuperala enseguida volteando a Magician of Faith.",
+          "resultado": "Jugás tus cartas más fuertes dos veces en el mismo duelo."
+        }
+      ],
+      "reglas_clave": [
+        "BLS y Chaos Sorcerer destierran 1 LUZ y 1 OSCURIDAD del CEMENTERIO (no del campo). El turno que usan su efecto de desterrar, NO pueden atacar.",
+        "Spirit Reaper se AUTODESTRUYE si cualquier carta (incluso tuya, como Reinforcements!) lo elige como objetivo.",
+        "Las Ovejas de Scapegoat NO se pueden usar como tributo para Invocación por Sacrificio (pero SÍ se pueden sacrificar con Magical Dimension!).",
+        "Dark Paladin puede negar más de 1 Magia por turno mientras tengas cartas para descartar, pero NO se puede revivir con Monster Reborn.",
+        "Jack's Knight solo baja del mazo cuando King's Knight entra por Invocación NORMAL mientras Queen's Knight está en mesa."
+      ],
+      "tips_cartas": {
+        "Sangan": "Buscá Magician of Faith (para reciclar magias), Spirit Reaper (para aguantar y sacar cartas de la mano rival), Kuriboh o Queen's Knight.",
+        "Pot of Avarice": "Ojo: no devuelvas al mazo tu único monstruo LUZ u OSCURIDAD del cementerio si estás por bajar a BLS o Chaos Sorcerer!",
+        "Polymerization": "Si jugás contra HEROs o Dragones de Joey y le prestás la Polymerization al otro mazo, reemplazala por un Kuriboh extra.",
+        "Buster Blader": "Contra Kaiba o Dragones de Joey conviene bajarlo incluso sin fusionar: pasa los 3500–4500 ATK solo!"
+      },
+      "matchups": {
+        "A": "¡Tu mejor matchup! Buster Blader y Dark Paladin se inflan con los Dragones de Kaiba, y BLS / Chaos Sorcerer destierran sus Blue-Eyes y XYZ sin mandarlos al cementerio.",
+        "B": "Espejo de Magos.",
+        "C": "Cuidate de Jinzo (anula tus trampas!) y de la velocidad de Guerreros. Guardá Fissure, Snatch Steal, Change of Heart o Magical Dimension para sacar a Jinzo.",
+        "D": "Tenés mejor control y mejores cartas genéricas. Guardá Compulsory o Chaos Sorcerer / BLS para sacar a Phoenix Enforcer. (Ojo: comparten Polymerization).",
+        "E": "Sacá los Gadgets rápido y guardá Magical Dimension, BLS o Snatch Steal para Ancient Gear Golem (porque Golem bloquea tus trampas al atacar).",
+        "F": "Heavy Storm y Mystical Space Typhoon rompen los equipos y campos de Mai. Spirit Reaper y BLS dominan la mesa.",
+        "G": "¡Tenés las herramientas perfectas contra Exodia! Heavy Storm y MST rompen sus candados, Nobleman limpia muros boca abajo, y Spirit Reaper le descarta piezas directo de la mano!",
+        "H": "Buster Blader y Dark Paladin brillan contra Red-Eyes! Cuidate de Time Wizard y Skull Dice. (Ojo: comparten Polymerization)."
+      }
+    },
+    "C": {
+      "tagline": "Aggro veloz de Guerreros, buscadores y equipos explosivos.",
+      "estilo": ["Aggro", "Buscadores", "Equipos"],
+      "velocidad": "Rápida",
+      "dificultad": "Fácil",
+      "resumen": "Mazo rápido y directo: metés presión desde el turno 1 con guerreros de nivel 4 eficientes y nunca te quedás sin herramientas gracias a Reinforcement of the Army. Marauding Captain llena la mesa de golpe, Exiled Force y D.D. Warrior eliminan cualquier monstruo gigante sin sudar, y cerrás la partida con United We Stand sobre Mataza, Gearfried the Swordmaster, Jinzo o Gilford the Lightning.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con Reinforcement of the Army o Marauding Captain + otro Guerrero nivel 4, más 1 o 2 trampas para proteger tu mesa (Bottomless, Sakuretsu, Torrential, Waboku).",
+        "cartas": ["Reinforcement of the Army", "Marauding Captain", "Dark Blade", "Indomitable Fighter Lei Lei", "Bottomless Trap Hole", "United We Stand"]
+      },
+      "si_te_trabas": "Si te toca Jinzo o Gilford en mano inicial, usá Marauding Captain (baja 2 monstruos en 1 turno!) o Spirit Reaper / Waboku para aguantar hasta poder tributar. Si el rival te baja un jefe enorme, buscá Exiled Force o D.D. Warrior con ROTA!",
+      "fases": {
+        "inicio": "Atacá desde el primer turno: Marauding Captain + otro guerrero (Dark Blade, Lei Lei, Gearfried o Mystic Swordsman LV4) obliga al rival a defenderse desde el arranque.",
+        "medio": "Usá tus respuestas quirúrgicas: Exiled Force y D.D. Warrior sacan jefes gigantes, Mystic Swordsman LV2/LV4 liquidan muros boca abajo, y Jinzo (1 tributo) apaga todas las trampas del rival.",
+        "cierre": "Equipá United We Stand a Mataza the Zapper (ataca dos veces!) o a Gearfried the Swordmaster (rompe un monstruo rival al equiparse!), o sacrificá 3 bichos por Gilford the Lightning para barrer la mesa y pegar 2800 directo!"
+      },
+      "truco_principal": {
+        "titulo": "Lluvia de Guerreros + Remate Explosivo",
+        "pasos": [
+          {
+            "titulo": "1. Buscá la pieza exacta con ROTA",
+            "detalle": "Usá Reinforcement of the Army para traer lo que pida la mesa: Marauding Captain para expandir, Exiled Force / D.D. Warrior para borrar jefes, Gearfried para Release Restraint, o Mataza para cerrar.",
+            "cartas": ["Reinforcement of the Army", "Marauding Captain", "Exiled Force"]
+          },
+          {
+            "titulo": "2. Copá la mesa con Marauding Captain",
+            "detalle": "Bajá Marauding Captain e invocá gratis otro nivel 4 de tu mano (¡incluso Mystic Swordsman LV4 salteando su restricción!). Con 2 Marauding Captain en mesa, el rival no puede atacar a tus Guerreros!",
+            "cartas": ["Marauding Captain", "Mystic Swordsman LV4", "Mataza the Zapper"]
+          },
+          {
+            "titulo": "3. Apagá sus defensas con Jinzo o Swordmaster",
+            "detalle": "Sacrificá 1 monstruo por Jinzo (anula todas las trampas!) o usá Gearfried the Iron Knight + Release Restraint para bajar a Gearfried the Swordmaster (2600 ATK) directo del mazo.",
+            "cartas": ["Jinzo", "Gearfried the Iron Knight", "Release Restraint", "Gearfried the Swordmaster"]
+          },
+          {
+            "titulo": "4. Remate letal",
+            "detalle": "Equipá United We Stand (+800 por cada monstruo tuyo!) sobre Mataza para dos golpes gigantes, o sacrificá 3 monstruos por Gilford the Lightning para destruir toda la mesa rival!",
+            "cartas": ["United We Stand", "Mataza the Zapper", "Gilford the Lightning"]
+          }
+        ],
+        "resultado": "Aplastás al rival antes de que pueda armar su juego lento."
+      },
+      "combos": [
+        {
+          "titulo": "Mataza doble golpe letal",
+          "cartas": ["Mataza the Zapper", "United We Stand"],
+          "pasos": "Con 2 o 3 monstruos en mesa, equipá United We Stand a Mataza (o sumale Rush Recklessly): Mataza ataca DOS veces en el mismo turno con 2900–3700+ ATK!",
+          "resultado": "Podés bajar 6000 a 8000 LP en una sola Battle Phase."
+        },
+        {
+          "titulo": "Despertar de Gearfried the Swordmaster",
+          "cartas": ["Gearfried the Iron Knight", "Release Restraint", "United We Stand"],
+          "pasos": "Bajá Gearfried the Iron Knight (buscable con ROTA), activá Release Restraint para invocar a Swordmaster (2600 ATK) desde el mazo, y si le equipás United We Stand, ¡destruís un monstruo rival además del boost!",
+          "resultado": "2600–4200 ATK + destrucción gratis de un monstruo enemigo."
+        },
+        {
+          "titulo": "Saltear restricción de Mystic Swordsman LV4",
+          "cartas": ["Marauding Captain", "Mystic Swordsman LV4"],
+          "pasos": "Mystic Swordsman LV4 no puede Invocarse Normal boca arriba, pero Marauding Captain lo baja de Modo Especial en Ataque al instante!",
+          "resultado": "1900 ATK listo para atacar y destruir muros boca abajo sin voltearlos."
+        },
+        {
+          "titulo": "Lock de doble Marauding Captain",
+          "cartas": ["Marauding Captain"],
+          "pasos": "Si juntás tus 2 copias de Marauding Captain boca arriba en el campo, cada uno impide que ataquen al otro: el rival NO puede atacar a ningún Guerrero tuyo!",
+          "resultado": "Bloqueo total de ataques hasta que el rival gaste una Magia/Trampa."
+        },
+        {
+          "titulo": "Rayo limpiamesa de Gilford",
+          "cartas": ["Marauding Captain", "Gilford the Lightning"],
+          "pasos": "Usá Marauding Captain + Monster Reborn / Premature Burial / Snatch Steal para juntar 3 monstruos y sacrificarlos por Gilford the Lightning.",
+          "resultado": "Destruye TODOS los monstruos del rival y pega 2800 directo."
+        }
+      ],
+      "reglas_clave": [
+        "Gearfried the Iron Knight destruye cualquier Carta de Equipo que le pongan: NO le pongas United We Stand ni lo revivas con Premature Burial (pero sí te hace inmune a Snatch Steal rival!).",
+        "Jinzo anula TODAS las Trampas en el campo, incluidas las TUYAS (no bajes Jinzo si necesitás activar Torrential Tribute o Sakuretsu en ese momento).",
+        "Mystic Swordsman LV4 NO se puede Invocar Normal boca arriba: bajalo con Marauding Captain, LV2 o colocalo boca abajo.",
+        "Para que Mystic Swordsman LV2 evolucione a LV4 en la End Phase, tiene que destruir un monstruo BOCA ARRIBA por batalla (matar uno boca abajo con su efecto no cuenta como 'por batalla').",
+        "Spirit Reaper se autodestruye si le tirás Rush Recklessly o Reinforcements."
+      ],
+      "tips_cartas": {
+        "Reinforcement of the Army": "Es tu carta más versátil: en turno 1 buscá Marauding Captain o Dark Blade; si el rival tiene un jefe gigante buscá Exiled Force o D.D. Warrior; contra Exodia buscá Mystic Swordsman LV2!",
+        "Exiled Force": "No la gastes en un bicho chico: guardala para Blue-Eyes, Dark Magician, Ancient Gear Golem o Marshmallon.",
+        "Torrential Tribute": "Usala cuando el rival dio vuelta la mesa y vos tenés poca presencia, o justo después de que gaste 2 tributos en su jefe.",
+        "Indomitable Fighter Lei Lei": "Pega 2300 siendo nivel 4! Después queda con 0 DEF, así que sacrificalo por Jinzo en el turno siguiente o protegelo con Waboku."
+      },
+      "matchups": {
+        "A": "Presioná antes de que Kaiba junte Blue-Eyes o XYZ. Exiled Force, D.D. Warrior y Snatch Steal resuelven sus 3000 ATK sin problema, y Jinzo apaga sus Magic Cylinder.",
+        "B": "Jinzo es tu mejor amigo contra Magos (anula casi toda su defensa!). Cuidado con Heavy Storm sobre tu United We Stand y con Spirit Reaper.",
+        "C": "Espejo de Guerreros.",
+        "D": "Sos mucho más rápido que HEROs. Exiled Force y D.D. Warrior sacan fácil a Phoenix Enforcer (que solo es inmune a batalla).",
+        "E": "Sacale los Gadgets rápido y buscá Exiled Force / D.D. Warrior / Snatch Steal para Ancient Gear Golem. Jinzo anula Ultimate Offering y Draining Shield!",
+        "F": "Presioná temprano antes de que Mai arme United We Stand o Harpie Lady Sisters. Dust Tornado y De-Spell limpian sus campos y equipos.",
+        "G": "¡El peor rival de Exodia! Buscá Mystic Swordsman LV2 (rompe Marshmallon y Wall of Illusion boca abajo), bajá Jinzo (apaga Gravity Bind y Jar of Greed!) y atacá con Mataza (Nivel 3: pasa por debajo de Level Limit - Area B y Gravity Bind!).",
+        "H": "Tu velocidad y consistencia superan a Red-Eyes. Jinzo apaga Skull Dice y Dice Re-Roll, y D.D. Warrior / Exiled Force sacan a Black Skull Dragon."
+      }
+    },
+    "D": {
+      "tagline": "Fusión Elemental HERO + trucos de cementerio Destiny HERO.",
+      "estilo": ["Fusiones", "Elemental + Destiny", "Remontada"],
+      "velocidad": "Media",
+      "dificultad": "Media-alta",
+      "resumen": "Mazo híbrido que combina las fusiones de Jaden con el peso de los Destiny HERO. Usá E - Emergency Call para buscar el Elemental HERO que necesites, The Light - Hex-Sealed Fusion para reemplazar a Avian al fusionar con Polymerization, y aprovechá el cementerio con Destiny HERO - Dasher y Fear Monger para bajar monstruos grandes gratis sin pagar tributos.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con E - Emergency Call o Elemental HERO Sparkman para tener presencia, una defensa (Waboku, Draining Shield, Hero Barrier, Compulsory) y alguna pieza de fusión o Destiny HERO - Fear Monger.",
+        "cartas": ["E - Emergency Call", "Elemental HERO Sparkman", "The Light - Hex-Sealed Fusion", "Destiny HERO - Fear Monger", "Waboku", "Monster Reborn"]
+      },
+      "si_te_trabas": "Si tenés Neos, Dasher o Dogma pesados en mano, usá Card Destruction o Monster Reincarnation para descartar a Dasher al cementerio (¡ahí se activa su efecto gratis al robar!) y revivir a Neos con Monster Reborn, o bajá Neos con Bubble Shuffle!",
+      "fases": {
+        "inicio": "Buscá Sparkman con E - Emergency Call o dejá Fear Monger / Kuriboh / Waboku para aguantar. Guardá R - Righteous Justice para cuando tengas 1 o 2 Elemental HEROs en mesa y el rival tenga trampas.",
+        "medio": "Armá tu fusión clave: The Light - Hex-Sealed Fusion + Burstinatrix + Polymerization = Phoenix Enforcer (no muere en batalla!), o Neos + Aqua Dolphin = Aqua Neos sin Polymerization. Si cae un Elemental HERO, D - Time te busca Fear Monger o Dasher!",
+        "cierre": "Pegá directo por encima de muros con Mariner, controlá con Phoenix Enforcer, reviví grandes con Fear Monger / Dasher en cementerio, o rematá con Destiny HERO - Dogma cortándole la vida a la mitad!"
+      },
+      "truco_principal": {
+        "titulo": "Fusión con sustituto (Hex-Sealed) + Motor Destiny en cementerio",
+        "pasos": [
+          {
+            "titulo": "1. Buscá el material exacto",
+            "detalle": "Usá E - Emergency Call para traer Burstinatrix (para Phoenix Enforcer), Bubbleman (para Mariner o Bubble Shuffle) o Neos (para Aqua Neos).",
+            "cartas": ["E - Emergency Call", "Elemental HERO Burstinatrix", "Elemental HERO Bubbleman"]
+          },
+          {
+            "titulo": "2. Fusioná reemplazando a Avian",
+            "detalle": "The Light - Hex-Sealed Fusion hace de Avian al usar Polymerization: juntalo con Burstinatrix para Phoenix Enforcer (indestructible en batalla) o con Bubbleman para Mariner (ataque directo).",
+            "cartas": ["The Light - Hex-Sealed Fusion", "Polymerization", "Elemental HERO Phoenix Enforcer", "Elemental HERO Mariner"]
+          },
+          {
+            "titulo": "3. Reciclá la fusión o pasá a Destiny",
+            "detalle": "Si te destruyen Wroughtweiler en batalla recuperás el Elemental HERO + Polymerization. Si un Elemental HERO deja el campo, D - Time busca a Fear Monger o Dasher!",
+            "cartas": ["Wroughtweiler", "D - Time", "Destiny HERO - Fear Monger"]
+          },
+          {
+            "titulo": "4. Cierre con jefes sin tributos",
+            "detalle": "Mandá Dasher al cementerio para bajar gratis el próximo monstruo que robes (¡como Neos o Dreadmaster!), o reviví tus Destiny HERO con Fear Monger / Monster Reborn.",
+            "cartas": ["Destiny HERO - Dasher", "Destiny HERO - Dreadmaster", "Destiny HERO - Dogma"]
+          }
+        ],
+        "resultado": "Combinás fusiones difíciles de matar con invocaciones sorpresa de monstruos de 2100 a 3400 ATK."
+      },
+      "combos": [
+        {
+          "titulo": "Phoenix Enforcer sin Avian",
+          "cartas": ["Polymerization", "Elemental HERO Burstinatrix", "The Light - Hex-Sealed Fusion"],
+          "pasos": "Activá Polymerization usando Burstinatrix + The Light - Hex-Sealed Fusion (como sustituto de Avian) desde mano o campo.",
+          "resultado": "Elemental HERO Phoenix Enforcer (2100 ATK): NO puede ser destruido en batalla."
+        },
+        {
+          "titulo": "Mariner ataque directo",
+          "cartas": ["Polymerization", "Elemental HERO Bubbleman", "The Light - Hex-Sealed Fusion"],
+          "pasos": "Fusioná Bubbleman + The Light - Hex-Sealed Fusion con Polymerization, y dejá al menos 1 Magia/Trampa colocada boca abajo en tu campo.",
+          "resultado": "Mariner (1400 ATK) saltea todos los monstruos del rival y pega directo a los LP."
+        },
+        {
+          "titulo": "Contacto Neos (sin Polymerization!)",
+          "cartas": ["Elemental HERO Neos", "Neo-Spacian Aqua Dolphin"],
+          "pasos": "Con Neos y Aqua Dolphin en tu campo, devolvelos al mazo para invocar a Aqua Neos (2500 ATK) sin usar Polymerization y descartá 1 carta para romper 1 carta de la mano rival!",
+          "resultado": "2500 ATK + disrupción de mano sin necesitar Polymerization."
+        },
+        {
+          "titulo": "Neos gratis con Bubble Shuffle",
+          "cartas": ["Elemental HERO Bubbleman", "Bubble Shuffle", "Elemental HERO Neos"],
+          "pasos": "Con Bubbleman en Ataque y un monstruo rival en Ataque, activá Bubble Shuffle: pasás ambos a Defensa, sacrificás Bubbleman y bajás Neos (2500 ATK) directo desde la mano!",
+          "resultado": "Neos en mesa sin pagar 2 tributos + neutralizás al atacante rival."
+        },
+        {
+          "titulo": "Cadena Destiny (Fear Monger → Dasher / Dreadmaster)",
+          "cartas": ["Destiny HERO - Fear Monger", "Destiny HERO - Dasher"],
+          "pasos": "Descartá Dasher (con Card Destruction o Monster Reincarnation) y dejá que destruyan a Fear Monger en batalla: en tu próxima Standby Phase revivís a Dasher gratis (2100 ATK)!",
+          "resultado": "Presencia gratis en mesa y acceso al efecto de Dasher."
+        },
+        {
+          "titulo": "Segunda ronda con Wroughtweiler",
+          "cartas": ["Wroughtweiler", "Polymerization"],
+          "pasos": "Después de hacer tu primera fusión, dejá que Wroughtweiler muera en batalla: te devuelve la Polymerization y el Elemental HERO directo a tu mano!",
+          "resultado": "Podés volver a fusionar aunque el mazo tenga 1 sola Polymerization."
+        }
+      ],
+      "reglas_clave": [
+        "Polymerization es PRESTADA de Magos de Yugi: si jugás contra Magos o Dragones de Joey y no la tenés, reemplazala por 1 Kuriboh y apoyate en Aqua Neos, Bubble Shuffle y los Destiny HERO.",
+        "Elemental HERO Phoenix Enforcer SOLO es indestructible en batalla (no gana ATK por HEROs en cementerio; ese es Shining Phoenix Enforcer).",
+        "Destiny HERO - Dreadmaster tiene ATK igual a la suma del ATK de tus OTROS Destiny HERO en campo: si está solo, tiene 0 ATK! Nunca lo bajes solo.",
+        "The Light - Hex-Sealed Fusion sustituye a Avian con Polymerization, pero su efecto sin Polymerization solo sirve para fusiones de LUZ (no sirve para Phoenix Enforcer ni Mariner).",
+        "Bubbleman solo roba 2 cartas si no tenés NINGUNA otra carta en mano NI en el campo (ni siquiera trampas boca abajo).",
+        "Re-Fusion: oficialmente Phoenix Enforcer y Mariner solo pueden ser Invocados por Fusión (así que acuerden si en partidas casuales permiten revivirlos con Re-Fusion)."
+      ],
+      "tips_cartas": {
+        "R - Righteous Justice": "Recordá que destruye la cantidad EXACTA de Elemental HEROs que controlás: no la tires con 2 HEROs si el rival solo tiene 1 trampa, porque tendrías que romper una carta tuya!",
+        "Hammer Shot": "Cuidado: destruye el monstruo en Ataque con MAYOR ATK de TODA la mesa (si el más grande es tuyo, te lo destruye a vos!).",
+        "Neo-Spacian Dark Panther": "Copiá efectos fuertes del rival (BLS, Chaos Sorcerer, Cyber Gymnast, Exiled Force, Amazoness Swords Woman) para dar vuelta el duelo!",
+        "Destiny Signal": "En este mazo trae a Destiny HERO - Fear Monger directo desde el mazo cuando te destruyen un monstruo en batalla."
+      },
+      "matchups": {
+        "A": "Kaiba te supera en ATK puro: necesitás Phoenix Enforcer (no muere contra Blue-Eyes!), Change of Heart, Fissure, Hammer Shot y Compulsory para bajar sus dragones.",
+        "B": "Cuidado con Dark Paladin y BLS. R - Righteous Justice limpia sus trampas y Aqua Neos le saca piezas de la mano. (Comparten Polymerization).",
+        "C": "Guerreros es rápido: usá Waboku, Draining Shield, Hero Barrier y Kuriboh para sobrevivir al inicio y sacar valor con Fear Monger y Phoenix Enforcer.",
+        "D": "Espejo de HEROs.",
+        "E": "Duelo súper parejo! Guardá Hammer Shot, Fissure o Compulsory para Ancient Gear Golem, y R - Righteous Justice para Ancient Gear Castle y Ultimate Offering.",
+        "F": "Tenés mejor remoción y fusiones. Phoenix Enforcer frena a todas las Amazonas en batalla y R - Righteous Justice limpia los campos y equipos de Mai.",
+        "G": "¡Tenés armas secretas contra Exodia! Mariner ataca DIRECTO pasando por encima de todos sus muros, Aqua Dolphin y Aqua Neos pueden romperle piezas directo de la MANO, y R - Righteous Justice limpia sus candados!",
+        "H": "Phoenix Enforcer aguanta a Red-Eyes y Black Skull Dragon en batalla. Ojo con Time Wizard. (Comparten Polymerization)."
+      }
+    },
+    "E": {
+      "tagline": "Ventaja infinita de cartas con Gadgets + tanques Ancient Gear que ignoran trampas.",
+      "estilo": ["Ventaja de cartas", "Tributos", "Anti-trampas"],
+      "velocidad": "Media",
+      "dificultad": "Fácil",
+      "resumen": "Un reloj suizo de Máquinas: cada Gadget que bajás te busca al siguiente en el mazo (Red → Yellow → Green → Red), así que siempre tenés monstruos en la mano y tributos en mesa. Con eso bajás a Ancient Gear Golem (3000 ATK, daño perforante e ignora todas las Magias y Trampas al atacar!) o Mobius para barrer la fila trasera rival.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con al menos 1 Gadget (Red o Yellow) o Mechanicalchaser / Gyroid, Ancient Gear Castle si sale, y Ultimate Offering o Draining Shield para acelerar y aguantar.",
+        "cartas": ["Red Gadget", "Yellow Gadget", "Ancient Gear Castle", "Ultimate Offering", "Cyber Phoenix", "Draining Shield"]
+      },
+      "si_te_trabas": "Si te tocan los dos Ancient Gear Golem en mano inicial, priorizá bajar Ancient Gear Castle (¡las invocaciones del rival también le ponen contadores!) o aguantá con Gyroid, Cyber Shadow Gardna y Draining Shield hasta juntar 2 tributos (o usá Change of Heart para robarle uno al rival!).",
+      "fases": {
+        "inicio": "Arrancá la rueda de Gadgets (bajás 1, te suma otro a la mano) y plantá Ancient Gear Castle apenas la robes para juntar contadores gratis. Drillroid limpia defensas boca abajo y Cyber Phoenix protege tus Máquinas.",
+        "medio": "Usá Ultimate Offering (500 LP) para bajar 2 o 3 Gadgets de golpe o tributá un Gadget gastado por Mobius (destruye 2 Magias/Trampas!) o Ancient Gear Beast (anula efectos de bichos que mata).",
+        "cierre": "Bajá Ancient Gear Golem (por tributos o sacrificando Ancient Gear Castle con 2+ contadores) y atacá sin miedo a Magic Cylinder, Sakuretsu ni Waboku! Si te lo matan, recuperalo a la mano con Monster Reincarnation."
+      },
+      "truco_principal": {
+        "titulo": "Rueda infinita de Gadgets → Ancient Gear Golem imparable",
+        "pasos": [
+          {
+            "titulo": "1. Encendé la rueda de Gadgets",
+            "detalle": "Bajá Red Gadget (busca Yellow) → en el próximo turno Yellow (busca Green) → luego Green (busca Red). Cada turno ganás +1 carta sin gastar nada.",
+            "cartas": ["Red Gadget", "Yellow Gadget", "Green Gadget"]
+          },
+          {
+            "titulo": "2. Acelerá con Castle o Ultimate Offering",
+            "detalle": "Ancient Gear Castle junta 1 contador por cada Invocación Normal/Colocación de ambos jugadores. Con Ultimate Offering pagás 500 LP para bajar varios Gadgets en el mismo turno!",
+            "cartas": ["Ancient Gear Castle", "Ultimate Offering"]
+          },
+          {
+            "titulo": "3. Bajá el tanque (Golem o Mobius)",
+            "detalle": "Sacrificá 2 Gadgets (o el propio Ancient Gear Castle con 2 contadores!) para invocar a Ancient Gear Golem (3000 ATK), o 1 Gadget por Mobius para limpiar 2 trampas.",
+            "cartas": ["Ancient Gear Golem", "Mobius the Frost Monarch", "Ancient Gear Beast"]
+          },
+          {
+            "titulo": "4. Ataque perforante sin trampas",
+            "detalle": "Golem atraviesa defensas y bloquea TODAS las Magias y Trampas al atacar. ¡Y si le tiraste Ojama Trio al rival, atravesás una ficha 0/1000 por 2300 de daño total!",
+            "cartas": ["Ancient Gear Golem", "Ojama Trio", "Machine Conversion Factory"]
+          }
+        ],
+        "resultado": "El rival se queda sin respuestas porque sus trampas no funcionan contra tus ataques."
+      },
+      "combos": [
+        {
+          "titulo": "Tormenta de Gadgets con Ultimate Offering",
+          "cartas": ["Ultimate Offering", "Red Gadget", "Yellow Gadget", "Green Gadget"],
+          "pasos": "En tu Main Phase, bajá Red Gadget (busca Yellow), pagá 500 LP para bajar Yellow (busca Green), pagá 500 LP para bajar Green (busca Red)... ¡y si querés pagá 500 LP más para tributar 2 por Ancient Gear Golem ese mismo turno!",
+          "resultado": "Pasás de mesa vacía a Ancient Gear Golem + mesa llena en un solo turno."
+        },
+        {
+          "titulo": "Tributo gratis con Ancient Gear Castle",
+          "cartas": ["Ancient Gear Castle", "Ancient Gear Golem"],
+          "pasos": "Cada vez que vos o tu rival bajan o colocan un monstruo, Castle suma 1 contador. Con 2 contadores, sacrificás la Magia en vez de tus monstruos para invocar Golem!",
+          "resultado": "Bajás un 3000 ATK sin sacrificar un solo monstruo de tu campo."
+        },
+        {
+          "titulo": "Combo Ojama Trio + Ancient Gear Golem",
+          "cartas": ["Ojama Trio", "Ancient Gear Golem"],
+          "pasos": "Activá Ojama Trio para llenarle 3 espacios con fichas de 1000 DEF y después atacalas con Ancient Gear Golem: hacés 2000 de daño perforante + 300 de daño por la ficha = 2300 por golpe!",
+          "resultado": "Le trabás el campo al rival y convertís las fichas en daño masivo garantizado."
+        },
+        {
+          "titulo": "Rescate de Golem",
+          "cartas": ["Monster Reincarnation", "Ancient Gear Golem"],
+          "pasos": "Como Ancient Gear Golem NO puede ser revivido con Monster Reborn, usá Monster Reincarnation (descartando un Gadget sobrante) para devolverlo a tu mano y volver a bajarlo!",
+          "resultado": "Tu jefe principal vuelve a la pelea aunque no funcione con Monster Reborn."
+        },
+        {
+          "titulo": "Escudo de Cyber Phoenix",
+          "cartas": ["Cyber Phoenix", "Ancient Gear Golem"],
+          "pasos": "Mantené a Cyber Phoenix en Ataque junto a Golem o tus Gadgets: niega Compulsory, Sakuretsu, Snatch Steal y Change of Heart del rival, y si matan a Phoenix robás 1 carta!",
+          "resultado": "Tus Máquinas quedan protegidas contra cartas que seleccionan 1 objetivo."
+        }
+      ],
+      "reglas_clave": [
+        "Ancient Gear Golem y Ancient Gear Beast NO pueden ser Invocados de Modo Especial (no sirve Monster Reborn sobre ellos; usá Monster Reincarnation para recuperarlos a la mano!).",
+        "Cuando cualquier Ancient Gear ataca, el rival NO puede activar Magias ni Trampas hasta el final del Damage Step (ignora Magic Cylinder, Sakuretsu, Waboku, Dimension Wall, Rush Recklessly). PERO Kuriboh SÍ funciona porque es efecto de monstruo!",
+        "Cyber Phoenix en Ataque niega Magias/Trampas que elijan 1 Máquina — ¡eso incluye TUS PROPIAS Machine Conversion Factory o Reinforcements!",
+        "Ancient Gear Castle junta contadores con las Invocaciones Normales/Colocaciones de AMBOS jugadores.",
+        "Cyber Shadow Gardna solo puede activarse en la Main Phase del RIVAL (no en la Battle Phase)."
+      ],
+      "tips_cartas": {
+        "Monster Reborn": "No puede revivir Ancient Gear Golem ni Beast, pero SÍ sirve para revivir un Gadget (¡y dispara su búsqueda!), Mobius, Cyber Phoenix o el mejor monstruo del cementerio rival!",
+        "Drillroid": "Tu mejor arma contra muros boca abajo: destruye Marshmallon, Wall of Illusion y Magician of Faith sin voltearlos.",
+        "Ojama Trio": "Usala cuando el rival ya tiene 2 monstruos chicos: le ocupás los 5 espacios y NO puede bajar ningún monstruo más hasta que los quite!",
+        "Steamroid": "Ataca con 2300 ATK, pero defendiendo baja a 1300 ATK: ideal para romper un atacante rival y después tributarlo por Mobius o Golem."
+      },
+      "matchups": {
+        "A": "Golem empata con Blue-Eyes (3000) y le gana con Castle o Machine Conversion Factory (3300!). Guardá Fissure, Change of Heart y Compulsory para XYZ y Ultimate Dragon.",
+        "B": "Ancient Gear Golem ignora Magic Cylinder, Sakuretsu y Waboku de Magos! Mobius y Giant Trunade limpian Swords of Revealing Light.",
+        "C": "Cuidate del arranque rápido de Guerreros y de Jinzo (que apaga Ultimate Offering y Draining Shield). Guardá Fissure, Change of Heart y Steamroid para frenarlo.",
+        "D": "Duelo parejo. Ancient Gear Beast anula a Fear Monger y Wroughtweiler en batalla, y Drillroid / Fissure / Compulsory resuelven Phoenix Enforcer.",
+        "E": "Espejo de Máquinas.",
+        "F": "Tus Ancient Gear ignoran Dimension Wall y Threatening Roar al atacar, y tus Gadgets te dan mucha más ventaja de cartas a largo plazo.",
+        "G": "¡Tenés grandes respuestas contra Exodia! Drillroid mata a Marshmallon y Wall of Illusion sin voltearlos, Mobius y Giant Trunade limpian Gravity Bind / Level Limit / Messenger, y Ancient Gear Golem atraviesa sus muros con daño perforante!",
+        "H": "Golem (3000) pasa por encima de Red-Eyes (2400) y Summoned Skull (2500), e ignora Skull Dice al atacar! Guardá Fissure o Compulsory para Black Skull Dragon (3200)."
+      }
+    },
+    "F": {
+      "tagline": "Sinergia de Amazonas + remoción de Harpías y golpes sorpresa con equipos.",
+      "estilo": ["Equipos", "Temático", "Combate tramposo"],
+      "velocidad": "Media",
+      "dificultad": "Media",
+      "resumen": "Mazo temático de Mai que mezcla dos motores: las Amazonas (que ganan fuerza juntas y castigan combates con Swords Woman y Tiger) y las Harpías (que destruyen Magias/Trampas con Harpies' Hunting Ground y suben rápido con Elegant Egotist). Como tenés pocas copias de cada carta clave, tu camino a la victoria es llenar la mesa y multiplicar el daño con United We Stand, Rush Recklessly y Dimension Wall.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con una Amazona sólida (Paladin, Tiger o Swords Woman) o Harpie Lady + Harpies' Hunting Ground / Elegant Egotist, más United We Stand o una trampa defensiva (Draining Shield, Dimension Wall, Threatening Roar).",
+        "cartas": ["Amazoness Paladin", "Amazoness Tiger", "Amazoness Swords Woman", "Harpie Lady", "Harpies' Hunting Ground", "United We Stand"]
+      },
+      "si_te_trabas": "Si robás Harpie Lady Sisters sin Harpie Lady ni Elegant Egotist (no se puede bajar normal!), usala como descarte útil para Lady Ninja Yae (es VIENTO!), Card Destruction, Monster Reincarnation o Cyber Gymnast!",
+      "fases": {
+        "inicio": "Establecé mesa con Amazoness Paladin (1800 sola), Amazoness Tiger (protege al resto), Amazoness Swords Woman (asusta a monstruos gigantes) o Mystical Elf (2000 DEF) para no perder vida rápido.",
+        "medio": "Limpiá las trampas del rival con Harpies' Hunting Ground + Harpie Lady / Elegant Egotist, o descartando un monstruo VIENTO con Lady Ninja Yae. Sacá jefes enemigos con Fissure, Change of Heart o Cyber Gymnast.",
+        "cierre": "Equipá United We Stand (+800 por cada monstruo boca arriba tuyo!) sobre tu mejor atacante — o estrellá Amazoness Swords Woman / activá Dimension Wall para que el rival pierda con el daño de su propio monstruo gigante!"
+      },
+      "truco_principal": {
+        "titulo": "Barrida de Harpías + Multiplicador United We Stand",
+        "pasos": [
+          {
+            "titulo": "1. Armá mesa de Amazonas o Harpías",
+            "detalle": "Bajá Harpie Lady (o juntá Amazonas en mesa con Tiger protegiendo a Paladin y Swords Woman).",
+            "cartas": ["Harpie Lady", "Amazoness Tiger", "Amazoness Paladin"]
+          },
+          {
+            "titulo": "2. Destruí la fila trasera rival",
+            "detalle": "Con Harpies' Hunting Ground en campo, bajar Harpie Lady rompe 1 Magia/Trampa y activar Elegant Egotist para Harpie Lady Sisters rompe una SEGUNDA Magia/Trampa! Alternativamente, usá Lady Ninja Yae.",
+            "cartas": ["Harpies' Hunting Ground", "Elegant Egotist", "Harpie Lady Sisters", "Lady Ninja Yae"]
+          },
+          {
+            "titulo": "3. Potenciá con United We Stand",
+            "detalle": "Con 2 o 3 monstruos boca arriba en tu mesa, equipá United We Stand (+1600 a +2400 ATK) o sumale Rush Recklessly / Rising Air Current.",
+            "cartas": ["United We Stand", "Rush Recklessly", "Rising Air Current"]
+          },
+          {
+            "titulo": "4. Remate o reflejo de daño",
+            "detalle": "Atacá libre de trampas para cerrar, o terminá los últimos LP con Amazoness Archer (1200 de daño directo), Amazoness Swords Woman o Dimension Wall!",
+            "cartas": ["Amazoness Swords Woman", "Dimension Wall", "Amazoness Archer"]
+          }
+        ],
+        "resultado": "Convertís monstruos chicos en atacantes de 3000+ ATK y castigás los jefes rivales con su propia fuerza."
+      },
+      "combos": [
+        {
+          "titulo": "Combo doble destrucción de Harpías",
+          "cartas": ["Harpies' Hunting Ground", "Harpie Lady", "Elegant Egotist"],
+          "pasos": "Activá Harpies' Hunting Ground, bajá Harpie Lady (destruís 1 Magia/Trampa rival) y tirá Elegant Egotist para traer Harpie Lady Sisters del mazo (destruís una 2.ª Magia/Trampa!).",
+          "resultado": "2 monstruos en mesa (1500 + 2150 ATK) y la defensa trasera rival en ruinas."
+        },
+        {
+          "titulo": "Barrida de trampas con Lady Ninja Yae",
+          "cartas": ["Lady Ninja Yae", "Harpie Lady Sisters"],
+          "pasos": "Descartá una Harpie Lady Sisters trabada (o Queen Bird / Pet Baby Dragon — cualquier monstruo VIENTO) con Lady Ninja Yae para devolver TODAS las Magias/Trampas del rival a su mano!",
+          "resultado": "Convertís una carta muerta en mano en un Giant Trunade solo para el rival."
+        },
+        {
+          "titulo": "Escuadrón Amazona",
+          "cartas": ["Amazoness Tiger", "Amazoness Paladin", "Amazoness Swords Woman"],
+          "pasos": "Amazoness Tiger gana +400 por cada Amazona (incluyéndose) y obliga al rival a atacarla a ella, mientras Paladin crece +100 por cada una y queda protegida.",
+          "resultado": "Tiger llega a 2300+ ATK y protege al resto de tus Amazonas."
+        },
+        {
+          "titulo": "Suicidio táctico con Swords Woman",
+          "cartas": ["Amazoness Swords Woman", "Dimension Wall"],
+          "pasos": "Si el rival tiene un monstruo gigante (Blue-Eyes 3000, Golem 3000, Black Skull 3200), estrellá Amazoness Swords Woman contra él (o esperá que ataque y activá Dimension Wall) para devolverle el golpe directo a su vida!",
+          "resultado": "1500 a 3200 de daño al rival usando su propio monstruo jefe."
+        },
+        {
+          "titulo": "Remate con Change of Heart + Amazoness Archer",
+          "cartas": ["Change of Heart", "Amazoness Archer"],
+          "pasos": "Robá un monstruo rival con Change of Heart, atacá con todo y en Main Phase 2 sacrificalo junto a Archer para hacerle 1200 de daño directo!",
+          "resultado": "Le sacás su monstruo para siempre y metés 1200 de daño extra."
+        }
+      ],
+      "reglas_clave": [
+        "Harpies' Hunting Ground es OBLIGATORIO: si bajás Harpie Lady o Sisters y el rival NO tiene Magias ni Trampas, tenés que destruir una tuya (¡incluso el propio Hunting Ground!).",
+        "Harpie Lady Sisters NO se puede invocar normal ni con tributos: solo baja la primera vez con Elegant Egotist.",
+        "The Unfriendly Amazon NO tiene 'Amazoness' en su nombre en inglés, así que NO da bonus a Tiger ni Paladin (y te pide sacrificar otro monstruo en tu Standby Phase o se destruye sola).",
+        "Lady Ninja Yae solo puede descartar monstruos de atributo VIENTO (Harpías, Queen Bird, Pet Baby Dragon u otra Yae — las Amazonas son TIERRA y no sirven).",
+        "Queen Bird es Nivel 5 (pide 1 tributo), no Nivel 4.",
+        "Reckless Greed te roba 2 cartas, pero te hace saltear tus próximas 2 Draw Phases: usala cuando necesitás respuestas YA o para cerrar el duelo."
+      ],
+      "tips_cartas": {
+        "United We Stand": "Tenés 2 copias: es tu carta más fuerte. No la tires sobre un solo monstruo desprotegido si el rival tiene trampas — esperá a tener 2–3 monstruos o limpiá antes con Hunting Ground / Lady Ninja Yae.",
+        "Harpie's Pet Baby Dragon": "Con Harpie Lady + Sisters en mesa se vuelve 2400 ATK y protege a tus Harpías de ataques!",
+        "The Unfriendly Amazon": "No te preocupes por su costo: bajala para matar un atacante de 1800–1900 o pegar 2000 directo, y si el turno siguiente se destruye sola ya hizo su trabajo.",
+        "Cyber Gymnast": "1800 DEF para aguantar y te deja descartar una Harpie Lady Sisters o Queen Bird trabada para destruir un jefe rival en ataque!"
+      },
+      "matchups": {
+        "A": "Matchup difícil por poder bruto: tu mejor arma contra Blue-Eyes y Ultimate Dragon son Amazoness Swords Woman, Dimension Wall, Fissure, Change of Heart y Cyber Gymnast.",
+        "B": "Harpies' Hunting Ground y Lady Ninja Yae castigan las muchas trampas de Magos. Cuidate de Heavy Storm sobre tus United We Stand.",
+        "C": "Guerreros es más rápido: usá Mystical Elf, Draining Shield, Threatening Roar y Dimension Wall para frenar su primer empujón y darlo vuelta con United We Stand.",
+        "D": "Matchup jugable! Guardá Fissure, Change of Heart o Cyber Gymnast para Phoenix Enforcer (que no muere en batalla).",
+        "E": "Cuidado con Ancient Gear Golem (bloquea Dimension Wall y Draining Shield al atacar!): sacalo en tu turno con Fissure, Change of Heart o Cyber Gymnast.",
+        "F": "Espejo de Damas de Mai.",
+        "G": "Harpies' Hunting Ground y Lady Ninja Yae rompen los candados de Exodia, Stop Defense da vuelta sus muros y United We Stand aplasta!",
+        "H": "Cuidate de Black Skull Dragon (3200): usá Amazoness Swords Woman, Dimension Wall y Change of Heart para castigar sus monstruos grandes."
+      }
+    },
+    "G": {
+      "tagline": "Victoria alternativa: encerrá la mesa con muros y candados mientras juntás las 5 piezas.",
+      "estilo": ["Victoria alternativa", "Muros y candados", "Robo"],
+      "velocidad": "Lenta",
+      "dificultad": "Media-alta",
+      "resumen": "Acá NO te importa bajar los Puntos de Vida del rival: tu único objetivo es juntar las 5 piezas de Exodia en tu MANO al mismo tiempo. Para lograrlo, trabás los ataques rivales con Messenger of Peace, Level Limit - Area B y Gravity Bind, bloqueás con muros (Marshmallon, Wall of Illusion, Giant Soldier of Stone) y acelerás el robo y el afinamiento del mazo con Witch, Jar of Greed, Card of Sanctity, Painful Choice y Magical Hats.",
+      "mano_ideal": {
+        "texto": "Querés arrancar con al menos 1 candado (Messenger of Peace, Level Limit - Area B o Gravity Bind) o un muro fuerte (Marshmallon, Giant Soldier of Stone, Wall of Illusion), más una carta de robo/búsqueda (Witch, Jar of Greed, Solemn Wishes).",
+        "cartas": ["Messenger of Peace", "Level Limit - Area B", "Gravity Bind", "Marshmallon", "Wall of Illusion", "Witch of the Black Forest"]
+      },
+      "si_te_trabas": "Si no robás candados al principio, alterná muros boca abajo (Wall of Illusion, Giant Soldier of Stone, Mystical Elf) con Kuriboh en mano y Threatening Roar / Magical Hats para ganar turnos sin perder demasiada vida. Usá Reload solo si tu mano no tiene piezas ni defensas.",
+      "fases": {
+        "inicio": "Plantá tu primera línea de defensa: colocá Giant Soldier of Stone (2000 DEF), Wall of Illusion o Marshmallon boca abajo y activá Messenger of Peace / Level Limit - Area B / Gravity Bind cuanto antes.",
+        "medio": "Usá Witch of the Black Forest para buscar piezas que te falten, afiná el mazo sacando cartas muertas con Painful Choice y Magical Hats, y curá tu vida con Solemn Wishes y Dian Keto.",
+        "cierre": "Mantené Infinite Cards activa si tenés más de 6 cartas, protegé tus últimos turnos con Kuriboh / Threatening Roar / Staunch Defender + Wall of Illusion, y apenas juntes las 5 piezas en mano revelalas para ganar al instante!"
+      },
+      "truco_principal": {
+        "titulo": "Candado total + Afinamiento del mazo hasta las 5 piezas",
+        "pasos": [
+          {
+            "titulo": "1. Trabá los ataques rivales",
+            "detalle": "Activá Messenger of Peace (bloquea 1500+ ATK), Level Limit - Area B (gira Nivel 4+ a defensa) o Gravity Bind (bloquea Nivel 4+).",
+            "cartas": ["Messenger of Peace", "Level Limit - Area B", "Gravity Bind"]
+          },
+          {
+            "titulo": "2. Muros que castigan",
+            "detalle": "Dejá Marshmallon (indestructible + 1000 daño boca abajo), Wall of Illusion (devuelve atacantes a la mano) y Giant Soldier of Stone (2000 DEF) para frenar cualquier cosa que pase el candado.",
+            "cartas": ["Marshmallon", "Wall of Illusion", "Giant Soldier of Stone", "Staunch Defender"]
+          },
+          {
+            "titulo": "3. Buscá y achicá el mazo",
+            "detalle": "Mandá Witch of the Black Forest al cementerio para buscar cualquier pieza de Exodia! Afiná tu mazo con Painful Choice (sin mostrar piezas!), Magical Hats (saca 2 Magias/Trampas del mazo), Jar of Greed y Card of Sanctity.",
+            "cartas": ["Witch of the Black Forest", "Card of Sanctity", "Painful Choice", "Jar of Greed"]
+          },
+          {
+            "titulo": "4. Exodia completo en mano",
+            "detalle": "Con Infinite Cards evitás descartar al pasar de 6 cartas. Apenas tengas las 5 piezas juntas en tu mano, ¡ganás el duelo de forma imparable!",
+            "cartas": ["Exodia the Forbidden One", "Infinite Cards"]
+          }
+        ],
+        "resultado": "Ganás automáticamente sin importar cuánta vida o cuántos dragones tenga el rival."
+      },
+      "combos": [
+        {
+          "titulo": "Búsqueda directa de pieza + repetición",
+          "cartas": ["Witch of the Black Forest", "Monster Reborn"],
+          "pasos": "Cuando Witch of the Black Forest va del campo al cementerio, buscá 1 pieza de Exodia (todas tienen ≤1000 DEF). Después reviví a Witch con Monster Reborn para volver a buscar otra pieza cuando caiga!",
+          "resultado": "Conseguís 2 de las 5 piezas directo desde el mazo."
+        },
+        {
+          "titulo": "Rebote masivo con Staunch Defender + Wall of Illusion",
+          "cartas": ["Staunch Defender", "Wall of Illusion"],
+          "pasos": "Con Wall of Illusion boca arriba, activá Staunch Defender cuando el rival declare ataque: TODOS sus monstruos boca arriba están obligados a atacarla y vuelven TODOS a su mano!",
+          "resultado": "Limpiás la mesa entera del rival en su propia Battle Phase."
+        },
+        {
+          "titulo": "Afinamiento ninja con Magical Hats",
+          "cartas": ["Magical Hats", "Giant Soldier of Stone"],
+          "pasos": "Cuando el rival ataque, usá Magical Hats eligiendo 2 Magias/Trampas que ya no necesitás de tu mazo: frenás 2 ataques Y además sacás 2 cartas no-Exodia del mazo para robar tus piezas antes!",
+          "resultado": "Protección + 2 cartas menos entre vos y Exodia."
+        },
+        {
+          "titulo": "Descarte infinito con Sinister Serpent + Raigeki Break",
+          "cartas": ["Sinister Serpent", "Raigeki Break"],
+          "pasos": "Descartá Sinister Serpent para destruir una carta clave del rival (como Jinzo o un monstruo perforante) con Raigeki Break y recuperala en tu próxima Standby Phase!",
+          "resultado": "Destrucción a costo cero para frenar las amenazas más peligrosas del rival."
+        },
+        {
+          "titulo": "Motor de robo (versión anime de Card of Sanctity)",
+          "cartas": ["Infinite Cards", "Card of Sanctity", "Solemn Wishes"],
+          "pasos": "Si juegan con la regla de la casa/anime de Card of Sanctity ('ambos roban hasta 6'), bajá primero tus defensas/Infinite Cards y Solemn Wishes, luego activá Card of Sanctity para llenarte la mano y curarte!",
+          "resultado": "Avanzás 4–6 cartas en el mazo en un solo turno."
+        }
+      ],
+      "reglas_clave": [
+        "¡ACUERDEN ANTES DEL DUELO! Card of Sanctity tiene texto oficial muy distinto al anime: oficial destierra todo tu campo y mano para robar solo 2; anime (regla de la casa) ambos roban hasta 6. Definan cuál usan antes de repartir!",
+        "¡NUNCA pongas una pieza de Exodia en Painful Choice! El rival siempre te la va a mandar al cementerio (usá Painful Choice con 5 cartas de relleno/muros para achicar el mazo en 5 cartas).",
+        "Sinister Serpent: definan si usan regla clásica de la era GX (vuelve todos los turnos) o errata moderna (se destierra tras volver una vez).",
+        "Solemn Wishes es TRAMPA Continua (se coloca un turno antes), no Magia.",
+        "Si Witch of the Black Forest te busca la 5.ª pieza de Exodia, GANÁS AL INSTANTE incluso bajo la errata moderna (porque la victoria de Exodia no es un efecto que se activa).",
+        "Ojo con Reload: si ya tenés 2 o 3 piezas de Exodia en la mano, NO la uses porque te las devuelve al mazo!"
+      ],
+      "tips_cartas": {
+        "Monster Reborn": "Tu mejor objetivo es tu propia Witch of the Black Forest para buscar una segunda pieza de Exodia! (También podés rescatar una pieza si el rival te la descartó, pero tené en cuenta que en campo no cuenta: necesitás que esté en MANO).",
+        "Interdimensional Matter Transporter": "Protegé a Marshmallon o Witch de una remoción, o esquivá un Nobleman of Crossout.",
+        "Kuriboh": "Quedatelo en la mano: frena el daño perforante de Ancient Gear Golem y Spear Dragon!",
+        "Trap Hole": "Guardala para amenazas que arruinan tu candado: Mobius, Drillroid, Mystic Swordsman LV2 o Breaker/monstruos que destruyen magias."
+      },
+      "matchups": {
+        "A": "Cuidate de Spear Dragon (perfora!), Nobleman of Crossout, XY-Dragon Cannon (rompe tus candados) y YZ-Tank Dragon (rompe muros boca abajo). Guardá Trap Hole, Raigeki Break y Fissure para ellos.",
+        "B": "Cuidado con Heavy Storm, Mystical Space Typhoon y sobre todo SPIRIT REAPER (si te pega directo te descarta una pieza de la mano!). Bloqueá siempre a Spirit Reaper.",
+        "C": "¡Tu matchup más difícil! Guerreros tiene Jinzo (apaga Gravity Bind), Mataza (Nivel 3, ignora Level Limit/Gravity Bind), Mystic Swordsman LV2 (mata muros boca abajo) y Dust Tornado. Guardá Raigeki Break, Fissure y Spellbinding Circle para frenarlos!",
+        "D": "Ojo con Mariner (ataca directo sobre tus muros), R - Righteous Justice (rompe candados) y Aqua Dolphin / Aqua Neos (te pueden romper piezas de la mano!).",
+        "E": "Cuidado con Drillroid (mata muros boca abajo), Mobius (rompe 2 candados) y Ancient Gear Golem (perfora!). Guardá Fissure, Trap Hole y Raigeki Break para ellos.",
+        "F": "Matchup favorable para Exodia: solo cuidate de Harpies' Hunting Ground y Lady Ninja Yae sobre tus candados.",
+        "G": "Espejo de Exodia.",
+        "H": "Buen matchup: Red-Eyes casi no tiene formas de romper tus candados (solo De-Spell y Time Wizard). Cuidate de Ceasefire y de monstruos grandes si no tenés candado todavía."
+      }
+    },
+    "H": {
+      "tagline": "Dragones de Joey: Red-Eyes, fusiones explosivas y el toque de azar con dados y moneda.",
+      "estilo": ["Beatdown", "Fusiones", "Azar y trucos"],
+      "velocidad": "Media",
+      "dificultad": "Fácil",
+      "resumen": "Un mazo explosivo y divertido al estilo Joey Wheeler. Metés presión temprana con atacantes clásicos (La Jinn, Battle Ox, Koumori Dragon), bajás Red-Eyes gratis con Black Dragon's Chick, armás fusiones gigantes con Polymerization (Black Skull Dragon 3200, Twin-Headed Thunder Dragon 2800, Gaia the Dragon Champion 2600) y das vuelta combates perdidos con Graceful Dice, Skull Dice, Dice Re-Roll y Time Wizard!",
+      "mano_ideal": {
+        "texto": "Querés arrancar con un nivel 4 pegador (La Jinn o Battle Ox) o Black Dragon's Chick + Red-Eyes, Thunder Dragon (para llenar la mano gratis), y 1 trampa de combate (Skull Dice o Ceasefire).",
+        "cartas": ["La Jinn the Mystical Genie of the Lamp", "Battle Ox", "Black Dragon's Chick", "Red-Eyes Black Dragon", "Thunder Dragon", "Skull Dice"]
+      },
+      "si_te_trabas": "Si robás muchos monstruos de tributo (Red-Eyes, Summoned Skull, Curse of Dragon, Gaia), usá Thunder Dragon para conseguir descartes gratis para Tribute to the Doomed, o descartá un jefe para revivirlo enseguida con Monster Reborn! Y si el rival se llenó de monstruos, tirá Time Wizard cuando vos solo tengas a Time Wizard en mesa.",
+      "fases": {
+        "inicio": "Atacá con La Jinn (1800) y Battle Ox (1700), o sorprendé en turno 1 con Black Dragon's Chick → Red-Eyes Black Dragon (2400 ATK) sin tributos! Descartá Thunder Dragon apenas lo robes para afinar el mazo y dejar 2 copias en mano.",
+        "medio": "Usá Change of Heart para robar un bicho rival y tributarlo por Summoned Skull (2500 con 1 tributo!) o Curse of Dragon. Dominá los combates con Skull Dice, Graceful Dice y Dice Re-Roll.",
+        "cierre": "Fusioná Black Skull Dragon (3200 ATK!) o Twin-Headed Thunder Dragon (2800 ATK) con Polymerization, potenciá tus Dragones con Dragon Treasure y rematá los últimos LP por sorpresa con Ceasefire!"
+      },
+      "truco_principal": {
+        "titulo": "Atajo de Red-Eyes y Fusiones Explosivas (3200 / 2800 ATK)",
+        "pasos": [
+          {
+            "titulo": "1. Generá ventaja con Thunder Dragon o Chick",
+            "detalle": "Descartá 1 Thunder Dragon para buscar los otros 2 del mazo (te quedan 2 en mano listos para fusionar o descartar!). O bajá Black Dragon's Chick y mandalo al cementerio para bajar Red-Eyes gratis desde la mano.",
+            "cartas": ["Thunder Dragon", "Black Dragon's Chick", "Red-Eyes Black Dragon"]
+          },
+          {
+            "titulo": "2. Fusioná tu monstruo jefe",
+            "detalle": "Con Polymerization tenés 3 caminos: Red-Eyes + Summoned Skull = Black Skull Dragon (3200 ATK), 2 Thunder Dragon = Twin-Headed Thunder Dragon (2800 ATK), o Gaia + Curse of Dragon = Gaia the Dragon Champion (2600 ATK)!",
+            "cartas": ["Polymerization", "Black Skull Dragon", "Twin-Headed Thunder Dragon", "Gaia the Dragon Champion"]
+          },
+          {
+            "titulo": "3. Protegé y ganá cada combate",
+            "detalle": "Lord of D. protege a todos tus Dragones de efectos con objetivo. Si el rival intenta empatarte o superarte en ATK, sorprendelo con Skull Dice / Graceful Dice (y repetí tiradas malas con Dice Re-Roll!).",
+            "cartas": ["Lord of D.", "Skull Dice", "Graceful Dice", "Dice Re-Roll"]
+          },
+          {
+            "titulo": "4. Remate estilo Joey",
+            "detalle": "Si el rival armó un muro de monstruos, tirá Time Wizard (o Shield & Sword / Stop Defense) y rematá el duelo con 3200 ATK o Ceasefire!",
+            "cartas": ["Time Wizard", "Ceasefire", "Shield & Sword"]
+          }
+        ],
+        "resultado": "Ponés los monstruos más explosivos de Joey en mesa y ganás combates improbables con trucos de azar."
+      },
+      "combos": [
+        {
+          "titulo": "Red-Eyes turno 1 sin tributos",
+          "cartas": ["Black Dragon's Chick", "Red-Eyes Black Dragon"],
+          "pasos": "Invocá a Black Dragon's Chick boca arriba, mandalo al cementerio por su efecto e invocá de Modo Especial a Red-Eyes Black Dragon (2400 ATK) desde tu mano!",
+          "resultado": "2400 ATK en mesa desde el primer turno sin pagar 2 sacrificios."
+        },
+        {
+          "titulo": "Black Skull Dragon (3200 ATK!)",
+          "cartas": ["Red-Eyes Black Dragon", "Summoned Skull", "Polymerization"],
+          "pasos": "Fusioná Red-Eyes + Summoned Skull desde tu mano o campo con Polymerization.",
+          "resultado": "3200 ATK (supera a Blue-Eyes y Ancient Gear Golem!) y es Dragón (se protege con Lord of D. y crece con Dragon Treasure a 3500!)."
+        },
+        {
+          "titulo": "Fusión automática de Thunder Dragon",
+          "cartas": ["Thunder Dragon", "Polymerization"],
+          "pasos": "Con 1 solo Thunder Dragon en mano, descartalo para buscar los otros 2 de tu mazo y fusionalos enseguida con Polymerization!",
+          "resultado": "Twin-Headed Thunder Dragon (2800 ATK) a partir de una sola carta en mano."
+        },
+        {
+          "titulo": "Dado con seguro (Dice Re-Roll)",
+          "cartas": ["Skull Dice", "Dice Re-Roll"],
+          "pasos": "Si en un combate clave tirás Skull Dice (o Graceful Dice) y te sale un 1 o 2, usá Dice Re-Roll para repetir la tirada y buscar un 5 o 6!",
+          "resultado": "Convertís una mala suerte en -500/-600 al rival (o +500/+600 a tus monstruos)."
+        },
+        {
+          "titulo": "Gaia the Dragon Champion",
+          "cartas": ["Gaia The Fierce Knight", "Curse of Dragon", "Polymerization"],
+          "pasos": "Fusioná Gaia + Curse of Dragon con Polymerization (sirve incluso si estaban trabados en tu mano!).",
+          "resultado": "2600 ATK tipo Dragón sin gastar tributos."
+        },
+        {
+          "titulo": "Descarte gratis para destruir jefes",
+          "cartas": ["Thunder Dragon", "Tribute to the Doomed"],
+          "pasos": "Descartá 1 Thunder Dragon para buscar 2 del mazo, y descartá uno de esos para activar Tribute to the Doomed y destruir el jefe del rival!",
+          "resultado": "Destruís cualquier monstruo rival sin perder ventaja de cartas."
+        }
+      ],
+      "reglas_clave": [
+        "Polymerization es PRESTADA de Magos de Yugi: si jugás contra Magos o HEROs y te toca jugar sin ella, reemplazala por Kuriboh y apoyate en Black Dragon's Chick, Summoned Skull, Ultimate Offering y los trucos de dados.",
+        "¡OJO con Rude Kaiser! Aunque tiene 1800 ATK, es Nivel 5 (pide 1 tributo), no Nivel 4.",
+        "Tribute to the Doomed es MAGIA Normal (la jugás en tu Main Phase), no Trampa.",
+        "Black Dragon's Chick tiene que estar BOCA ARRIBA en el campo para mandarlo al cementerio y bajar Red-Eyes (no se descarta desde la mano).",
+        "Time Wizard: usalo solo cuando vos tenés mesa vacía (o solo Time Wizard) y el rival tiene varios monstruos — así casi no arriesgás daño si errás la moneda!",
+        "Lord of D. protege Dragones contra cartas que seleccionan objetivo, pero NO contra Dark Hole, Fissure o Bottomless."
+      ],
+      "tips_cartas": {
+        "Summoned Skull": "Con 1 solo tributo pega 2500 (más que Red-Eyes!). Bajalo apenas tengas oportunidad o guardalo si tenés Polymerization + Red-Eyes.",
+        "Shield & Sword": "Brutal contra monstruos con mucha fuerza y poca defensa (Gene-Warped Warwolf 100 DEF, Spear Dragon 0 DEF, Lei Lei 0 DEF, Summoned Skull 1200 DEF)!",
+        "Ceasefire": "Además de anular efectos de Volteo (Magician of Faith, Cyber Jar), mete 500 por CADA monstruo de efecto en mesa — ¡muy buen remate sorpresa!",
+        "Ultimate Offering": "Te permite bajar 1 nivel 4 y tributarlo ese mismo turno por Summoned Skull o Curse of Dragon pagando 500 LP!"
+      },
+      "matchups": {
+        "A": "Duelo épico de dragones! Black Skull Dragon (3200) supera a Blue-Eyes (3000), y Shield & Sword destroza a Warwolf/Spear Dragon. Cuidate de Lord of D. rival (también protege a TUS dragones!).",
+        "B": "¡Ojo con Buster Blader y Dark Paladin! Se potencian con tus Dragones: guardá Fissure, Tribute to the Doomed, Change of Heart o Time Wizard para borrarlos. (Comparten Polymerization).",
+        "C": "Guerreros es más rápido y Jinzo anula tus Skull Dice y Dice Re-Roll. Guardá Fissure, Tribute to the Doomed y Graceful Dice (es Magia, Jinzo no la frena!) para sacarlo.",
+        "D": "Tus monstruos tienen más ATK que HEROs. Guardá Tribute to the Doomed, Fissure o Change of Heart para Phoenix Enforcer. (Comparten Polymerization).",
+        "E": "Ojo: cuando Ancient Gear Golem ataca NO podés activar Skull Dice ni Graceful Dice! Sacalo en tu turno con Black Skull Dragon, Fissure, Tribute to the Doomed o Change of Heart.",
+        "F": "Tenés monstruos más grandes que Mai. Cuidado con Amazoness Swords Woman y Dimension Wall cuando ataques con 2500–3200 ATK.",
+        "G": "Contra Exodia tenés que presionar rápido: usá Nobleman of Crossout, Stop Defense, Ceasefire (anula muros boca abajo y mete daño directo!) y De-Spell sobre Messenger / Level Limit.",
+        "H": "Espejo de Dragones de Joey."
+      }
+    }
+  }
+}
