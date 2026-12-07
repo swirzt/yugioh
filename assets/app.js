@@ -151,7 +151,7 @@ function start(DATA){
   function links(c,deckKey){
     const hasEs=Boolean(DATA.cartas[c.n]);
     const fullId=hasEs?getArtId(c.n):c.id;
-    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}<a href="${img(fullId)}" ${hasEs?`data-art-full="${esc(c.n)}"`:''} target="_blank" rel="noopener">Carta</a><a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a><a href="${TCG+c.prints[0].u}" target="_blank" rel="noopener">TCGplayer</a></span>`;
+    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}<a href="${img(fullId)}" ${hasEs?`data-art-full="${esc(c.n)}"`:''} target="_blank" rel="noopener">Carta</a><a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a>${c.prints[0]&&c.prints[0].u?`<a href="${TCG+c.prints[0].u}" target="_blank" rel="noopener">TCGplayer</a>`:''}</span>`;
   }
 
   function stock(c,k){
@@ -962,7 +962,7 @@ function start(DATA){
        ${groups}
        <textarea id="fallback" readonly hidden style="width:100%;height:160px;font-family:var(--mono)"></textarea>
      </div><aside class="side">
-       ${d.ch&&d.ch.length?`<div class="chg"><h3>Cambios de noviembre</h3><ul>${d.ch.map(([o,i])=>`<li><span class="out">${esc(o)}</span> → <b>${esc(i)}</b></li>`).join('')}</ul></div>`:''}
+       ${d.ch&&d.ch.length?`<div class="chg"><h3>Cambios del mazo (salen → entran)</h3><ul>${d.ch.map(([o,i])=>`<li><span class="out">${esc(o)}</span> → <b>${esc(i)}</b></li>`).join('')}</ul></div>`:''}
        ${['G','H'].includes(k)?`<div class="chg"><h3>Mazo nuevo</h3><p>Se armó gracias a las cartas de la actualización de noviembre.</p></div>`:''}
        <div><h3>Jugadas clave</h3></div><ul class="combos">${d.combos.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
        <h3>Sugerencias (no las tenés)</h3>
@@ -1002,6 +1002,7 @@ function start(DATA){
      <section><h3>Qué cambió con la actualización</h3>
       <p>Llegaron muchas copias de cartas genéricas que antes eran escasas: Monster Reborn pasó de 3 a 8, Change of Heart de 1 a 6 y Fissure de 4 a 9. Con eso cada mazo tiene su propio Monster Reborn y los mazos más flojos (HEROs, Máquinas y Damas) recibieron Change of Heart y Fissure. Cada mazo muestra sus cambios en la columna derecha.</p>
       <p>Además se completó Exodia (ahora tenés las 5 piezas) y aparecieron 7 Red-Eyes Black Dragon con Black Skull Dragon y Thunder Dragon. Eso dio dos mazos nuevos: <b>Exodia el Prohibido</b> y <b>Dragones de Joey</b>.</p>
+      <p>En diciembre (7/12/2026) entraron 5 cartas de un lote de amigo: <b>Blade Knight</b> a Guerreros (sale Cyber Gymnast), <b>Elemental HERO Clayman</b> y un 2.º <b>Bubbleman</b> a HEROs (salen Kuriboh y el 2.º Dreadmaster), un 2.º <b>Gyroid</b> a Máquinas (sale Ancient Gear) y una 5.ª <b>Card Destruction</b> a Magos (sale Reinforcements).</p>
      </section>
      <section><h3>Qué mazos pueden jugarse a la vez</h3>
       <p>Los ocho mazos usan copias distintas, salvo Polymerization: tenés una sola y la quieren Magos de Yugi, HEROs de Jaden y Dragones de Joey. Entre esos tres solo puede jugarse uno con la fusión a la vez.</p>
@@ -1015,7 +1016,7 @@ function start(DATA){
       <div><b>Gate Guardian</b><span class="tag mid">Faltan piezas</span><p>Tenés 9 Gate Guardian pero solo Sanga of the Thunder. Faltan Kazejin y Suijin.</p></div>
       <div><b>Gladiator Beast</b><span class="tag no">Solo magias</span><p>Llegaron Battle Halberd, Battle Manica y Gladiator's Return, pero ningún monstruo Gladiator Beast.</p></div>
       <div><b>Dark World</b><span class="tag mid">Sin cambios</span><p>Sigue a 4 o 5 cartas de ser un mazo (2 Trade-In y Dark World Dealings).</p></div>
-      <div><b>HEROs</b><span class="tag mid">Mejoró</span><p>Llegaron una Sparkman y dos The Light - Hex-Sealed Fusion más, que ya están en el mazo. Siguen faltando Avian y Wildheart para usar tus 3 Wild Wingman.</p></div>
+      <div><b>HEROs</b><span class="tag mid">Mejoró</span><p>Sumó Elemental HERO Clayman, un 2.º Bubbleman, Sparkman y dos The Light - Hex-Sealed Fusion. Siguen faltando Avian y Wildheart para usar tus 3 Wild Wingman.</p></div>
      </div>
      <section><h3>Cómo quedan de fuerza</h3>
       <p>Dragones de Kaiba, Magos de Yugi y Guerreros de Joey siguen arriba. Dragones de Joey queda muy cerca: tiene Change of Heart, Monster Reborn y monstruos grandes, pero depende del azar. HEROs, Máquinas y Exodia están en un nivel medio y se enfrentan bien entre sí. Damas de Mai sigue siendo el más débil pero achicó la distancia. Exodia es distinto a todos: contra mazos lentos gana solo, contra mazos agresivos (Guerreros, Dragones de Joey) sufre.</p>

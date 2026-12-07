@@ -181,7 +181,7 @@
       ],
       "reglas_clave": [
         "BLS y Chaos Sorcerer destierran 1 LUZ y 1 OSCURIDAD del CEMENTERIO (no del campo). El turno que usan su efecto de desterrar, NO pueden atacar.",
-        "Spirit Reaper se AUTODESTRUYE si cualquier carta (incluso tuya, como Reinforcements!) lo elige como objetivo.",
+        "Spirit Reaper se AUTODESTRUYE si cualquier carta (incluso tuya, como Call of the Haunted!) lo elige como objetivo.",
         "Las Ovejas de Scapegoat NO se pueden usar como tributo para Invocación por Sacrificio (pero SÍ se pueden sacrificar con Magical Dimension!).",
         "Dark Paladin puede negar más de 1 Magia por turno mientras tengas cartas para descartar, pero NO se puede revivir con Monster Reborn.",
         "Jack's Knight solo baja del mazo cuando King's Knight entra por Invocación NORMAL mientras Queen's Knight está en mesa."
@@ -190,7 +190,8 @@
         "Sangan": "Buscá Magician of Faith (para reciclar magias), Spirit Reaper (para aguantar y sacar cartas de la mano rival), Kuriboh o Queen's Knight.",
         "Pot of Avarice": "Ojo: no devuelvas al mazo tu único monstruo LUZ u OSCURIDAD del cementerio si estás por bajar a BLS o Chaos Sorcerer!",
         "Polymerization": "Si jugás contra HEROs o Dragones de Joey y le prestás la Polymerization al otro mazo, reemplazala por un Kuriboh extra.",
-        "Buster Blader": "Contra Kaiba o Dragones de Joey conviene bajarlo incluso sin fusionar: pasa los 3500–4500 ATK solo!"
+        "Buster Blader": "Contra Kaiba o Dragones de Joey conviene bajarlo incluso sin fusionar: pasa los 3500–4500 ATK solo!",
+        "Card Destruction": "Excelente para destrabar una mano llena de magos grandes y cargar monstruos LUZ y OSCURIDAD en el cementerio para BLS, Chaos Sorcerer y Pot of Avarice."
       },
       "matchups": {
         "A": "¡Tu mejor matchup! Buster Blader y Dark Paladin se inflan con los Dragones de Kaiba, y BLS / Chaos Sorcerer destierran sus Blue-Eyes y XYZ sin mandarlos al cementerio.",
@@ -288,7 +289,8 @@
         "Reinforcement of the Army": "Es tu carta más versátil: en turno 1 buscá Marauding Captain o Dark Blade; si el rival tiene un jefe gigante buscá Exiled Force o D.D. Warrior; contra Exodia buscá Mystic Swordsman LV2!",
         "Exiled Force": "No la gastes en un bicho chico: guardala para Blue-Eyes, Dark Magician, Ancient Gear Golem o Marshmallon.",
         "Torrential Tribute": "Usala cuando el rival dio vuelta la mesa y vos tenés poca presencia, o justo después de que gaste 2 tributos en su jefe.",
-        "Indomitable Fighter Lei Lei": "Pega 2300 siendo nivel 4! Después queda con 0 DEF, así que sacrificalo por Jinzo en el turno siguiente o protegelo con Waboku."
+        "Indomitable Fighter Lei Lei": "Pega 2300 siendo nivel 4! Después queda con 0 DEF, así que sacrificalo por Jinzo en el turno siguiente o protegelo con Waboku.",
+        "Blade Knight": "Buscable con ROTA: con 1 carta o menos en mano pega 2000 ATK, y si está solo en campo anula Flips peligrosos como Magician of Faith y Cyber Jar."
       },
       "matchups": {
         "A": "Presioná antes de que Kaiba junte Blue-Eyes o XYZ. Exiled Force, D.D. Warrior y Snatch Steal resuelven sus 3000 ATK sin problema, y Jinzo apaga sus Magic Cylinder.",
@@ -313,7 +315,7 @@
       },
       "si_te_trabas": "Si tenés Neos, Dasher o Dogma pesados en mano, usá Card Destruction o Monster Reincarnation para descartar a Dasher al cementerio (¡ahí se activa su efecto gratis al robar!) y revivir a Neos con Monster Reborn, o bajá Neos con Bubble Shuffle!",
       "fases": {
-        "inicio": "Buscá Sparkman con E - Emergency Call o dejá Fear Monger / Kuriboh / Waboku para aguantar. Guardá R - Righteous Justice para cuando tengas 1 o 2 Elemental HEROs en mesa y el rival tenga trampas.",
+        "inicio": "Buscá Sparkman o Clayman (2000 DEF) con E - Emergency Call, o dejá Fear Monger / Waboku para aguantar. Guardá R - Righteous Justice para cuando tengas 1 o 2 Elemental HEROs en mesa y el rival tenga trampas.",
         "medio": "Armá tu fusión clave: The Light - Hex-Sealed Fusion + Burstinatrix + Polymerization = Phoenix Enforcer (no muere en batalla!), o Neos + Aqua Dolphin = Aqua Neos sin Polymerization. Si cae un Elemental HERO, D - Time te busca Fear Monger o Dasher!",
         "cierre": "Pegá directo por encima de muros con Mariner, controlá con Phoenix Enforcer, reviví grandes con Fear Monger / Dasher en cementerio, o rematá con Destiny HERO - Dogma cortándole la vida a la mitad!"
       },
@@ -393,12 +395,13 @@
         "R - Righteous Justice": "Recordá que destruye la cantidad EXACTA de Elemental HEROs que controlás: no la tires con 2 HEROs si el rival solo tiene 1 trampa, porque tendrías que romper una carta tuya!",
         "Hammer Shot": "Cuidado: destruye el monstruo en Ataque con MAYOR ATK de TODA la mesa (si el más grande es tuyo, te lo destruye a vos!).",
         "Neo-Spacian Dark Panther": "Copiá efectos fuertes del rival (BLS, Chaos Sorcerer, Cyber Gymnast, Exiled Force, Amazoness Swords Woman) para dar vuelta el duelo!",
-        "Destiny Signal": "En este mazo trae a Destiny HERO - Fear Monger directo desde el mazo cuando te destruyen un monstruo en batalla."
+        "Destiny Signal": "En este mazo trae a Destiny HERO - Fear Monger directo desde el mazo cuando te destruyen un monstruo en batalla.",
+        "Elemental HERO Clayman": "Muro sólido de 2000 DEF buscable con E - Emergency Call que además suma nombre HERO para R - Righteous Justice, Hero Barrier y Elemental Recharge."
       },
       "matchups": {
         "A": "Kaiba te supera en ATK puro: necesitás Phoenix Enforcer (no muere contra Blue-Eyes!), Change of Heart, Fissure, Hammer Shot y Compulsory para bajar sus dragones.",
         "B": "Cuidado con Dark Paladin y BLS. R - Righteous Justice limpia sus trampas y Aqua Neos le saca piezas de la mano. (Comparten Polymerization).",
-        "C": "Guerreros es rápido: usá Waboku, Draining Shield, Hero Barrier y Kuriboh para sobrevivir al inicio y sacar valor con Fear Monger y Phoenix Enforcer.",
+        "C": "Guerreros es rápido: usá Clayman (2000 DEF), Waboku, Draining Shield y Hero Barrier para sobrevivir al inicio y sacar valor con Fear Monger y Phoenix Enforcer.",
         "D": "Espejo de HEROs.",
         "E": "Duelo súper parejo! Guardá Hammer Shot, Fissure o Compulsory para Ancient Gear Golem, y R - Righteous Justice para Ancient Gear Castle y Ultimate Offering.",
         "F": "Tenés mejor remoción y fusiones. Phoenix Enforcer frena a todas las Amazonas en batalla y R - Righteous Justice limpia los campos y equipos de Mai.",
@@ -491,7 +494,8 @@
         "Monster Reborn": "No puede revivir Ancient Gear Golem ni Beast, pero SÍ sirve para revivir un Gadget (¡y dispara su búsqueda!), Mobius, Cyber Phoenix o el mejor monstruo del cementerio rival!",
         "Drillroid": "Tu mejor arma contra muros boca abajo: destruye Marshmallon, Wall of Illusion y Magician of Faith sin voltearlos.",
         "Ojama Trio": "Usala cuando el rival ya tiene 2 monstruos chicos: le ocupás los 5 espacios y NO puede bajar ningún monstruo más hasta que los quite!",
-        "Steamroid": "Ataca con 2300 ATK, pero defendiendo baja a 1300 ATK: ideal para romper un atacante rival y después tributarlo por Mobius o Golem."
+        "Steamroid": "Ataca con 2300 ATK, pero defendiendo baja a 1300 ATK: ideal para romper un atacante rival y después tributarlo por Mobius o Golem.",
+        "Gyroid": "Con 2 copias tenés un muro súper confiable: aguanta el primer golpe cada turno para asegurarte material de tributo para Ancient Gear Golem, Beast o Mobius."
       },
       "matchups": {
         "A": "Golem empata con Blue-Eyes (3000) y le gana con Castle o Machine Conversion Factory (3300!). Guardá Fissure, Change of Heart y Compulsory para XYZ y Ultimate Dragon.",

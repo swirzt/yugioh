@@ -96,6 +96,20 @@ Cambios a los mazos existentes (sale → entra):
 - Se descargaron los 240 dibujos centrales recortados (`assets/art/` vía `scripts/descargar_artes.py`) para mostrar el arte local sin CORS y habilitar el cambio de arte alterno persistente (en `localStorage`) para las 22 cartas con variantes.
 - Se agregó la sección **Cómo jugar** (`#reglas`) con fases del turno, tipos de invocación, velocidades de Magias/Trampas, dirigir vs. no dirigir, proteger ataques, cadenas, reglas de la casa y la regla clásica de la era GX (el primero sí roba carta en Turno 1 pero no ataca).
 
+### 7/12/2026: incorporaciones del lote de un amigo
+
+Se incorporaron 5 cartas físicas (registradas en `data/ajustes.json`): **Blade Knight**, **Elemental HERO Clayman**, una 2.ª copia de **Elemental HERO Bubbleman**, una 2.ª copia de **Gyroid** y una 5.ª copia de **Card Destruction**.
+
+Cambios aplicados (sale / queda afuera → entra):
+
+| Mazo | Quedó afuera | Entró | Motivo |
+|---|---|---|---|
+| Magos de Yugi | `1× Reinforcements` | `1× Card Destruction` | Destraba manos y carga LUZ/OSCURIDAD para BLS, Chaos Sorcerer y Pot of Avarice. |
+| Guerreros de Joey | `1× Cyber Gymnast` | `1× Blade Knight` | Guerrero Nivel 4 buscable con ROTA, 2000 ATK con mano chica y niega Flips estando solo. |
+| HEROs de Jaden | `1× Kuriboh` | `1× Elemental HERO Clayman` | Muro de 2000 DEF buscable con E - Emergency Call; cuenta como HERO para R - Righteous Justice, Hero Barrier y Elemental Recharge. |
+| HEROs de Jaden | `1× Destiny HERO - Dreadmaster` *(2.ª copia)* | `1× Elemental HERO Bubbleman` *(2.ª copia)* | Evita manos trabadas con doble Dreadmaster (sin Clock Tower Prison) y mejora Bubble Shuffle y Mariner. Se conservó Neo-Spacian Dark Panther por su utilidad situacional sin tributo. |
+| Máquinas de Crowler | `1× Ancient Gear` | `1× Gyroid` *(2.ª copia)* | Con 1 sola copia, el efecto de Ancient Gear nunca se activaba; el 2.º Gyroid asegura muro y tributo. |
+
 ## Pendientes
 
 1. **Polymerization**: hay una sola y la usan Magos de Yugi, HEROs de Jaden y Dragones de Joey. Comprar 2 copias resuelve todo; hasta entonces, si se enfrentan dos de esos mazos, uno juega sin ella y la reemplaza por un Kuriboh. Cuando lleguen, sacar el campo `"b"` de esas cartas en `data/mazos.json`.
@@ -128,7 +142,7 @@ Cambios a los mazos existentes (sale → entra):
 
 - Los nombres de las cartas son los nombres en inglés tal como vienen en el export. Tienen que coincidir exactamente con `data/mazos.json`.
 - El tipo de cada carta (`t`) en `data/mazos.json` se cargó a mano. Antes de agregar una carta, verificar el tipo en YGOPRODeck o Yugipedia.
-- `data/ajustes.json` corrige el export cuando la colección física no coincide (por ahora, el Ancient Gear Golem extra) y guarda notas (Vorse Raider mal impreso, Dekoichi perdido).
+- `data/ajustes.json` corrige el export cuando la colección física no coincide (el Ancient Gear Golem extra y las 5 cartas sumadas del lote de amigo del 7/12/2026) y guarda notas (Vorse Raider mal impreso, Dekoichi perdido y las cartas que quedaron afuera tras los reemplazos).
 - La pestaña "Análisis y préstamos" de la página tiene su texto escrito dentro de `assets/app.js` (función `renderAna`).
 
 ## Ideas para seguir mejorando

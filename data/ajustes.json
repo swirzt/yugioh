@@ -4,10 +4,35 @@
     "Ancient Gear Golem": {
       "delta": 1,
       "nota": "Copia extra que no estaba en el export de noviembre; se usa como segundo Golem en Máquinas de Crowler."
+    },
+    "Blade Knight": {
+      "delta": 1,
+      "nota": "Copia sumada en diciembre (lote de amigo); entra en Guerreros de Joey en lugar de Cyber Gymnast."
+    },
+    "Card Destruction": {
+      "delta": 1,
+      "nota": "Quinta copia sumada en diciembre (lote de amigo); entra en Magos de Yugi en lugar de Reinforcements."
+    },
+    "Elemental HERO Bubbleman": {
+      "delta": 1,
+      "nota": "Segunda copia sumada en diciembre (lote de amigo); entra en HEROs de Jaden en lugar del segundo Destiny HERO - Dreadmaster."
+    },
+    "Elemental HERO Clayman": {
+      "delta": 1,
+      "nota": "Copia sumada en diciembre (lote de amigo); entra en HEROs de Jaden en lugar de Kuriboh."
+    },
+    "Gyroid": {
+      "delta": 1,
+      "nota": "Segunda copia sumada en diciembre (lote de amigo); entra en Máquinas de Crowler en lugar de Ancient Gear."
     }
   },
   "notas": {
     "Vorse Raider": "Una copia tiene el ATK mal impreso (dice 2300 en vez de 1900). Se sacó de Dragones de Kaiba.",
-    "Dekoichi the Battlechanted Locomotive": "Figura en el export pero no se encontró físicamente. Se reemplazó por Mechanicalchaser."
+    "Dekoichi the Battlechanted Locomotive": "Figura en el export pero no se encontró físicamente. Se reemplazó por Mechanicalchaser.",
+    "Reinforcements": "Quedó afuera de Magos de Yugi (7/12/2026); reemplazada por Card Destruction.",
+    "Cyber Gymnast": "Quedó afuera de Guerreros de Joey (7/12/2026); reemplazada por Blade Knight.",
+    "Kuriboh": "Quedó afuera de HEROs de Jaden (7/12/2026); reemplazado por Elemental HERO Clayman.",
+    "Destiny HERO - Dreadmaster": "Bajó de 2 a 1 copia en HEROs de Jaden (7/12/2026); la segunda copia quedó afuera en favor del segundo Elemental HERO Bubbleman.",
+    "Ancient Gear": "Quedó afuera de Máquinas de Crowler (7/12/2026); reemplazado por el segundo Gyroid."
   }
 }

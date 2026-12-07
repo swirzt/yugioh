@@ -26,7 +26,7 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Sangan
 - 1× Spirit Reaper
 
-**Magias (12)**
+**Magias (13)**
 
 - 1× Monster Reborn
 - 1× Heavy Storm
@@ -39,9 +39,10 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Magical Dimension
 - 1× Pot of Avarice
 - 1× Scapegoat
+- 1× Card Destruction
 - 1× Change of Heart
 
-**Trampas (9)**
+**Trampas (8)**
 
 - 2× Magic Cylinder
 - 1× Sakuretsu Armor
@@ -50,7 +51,6 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Magical Hats
 - 1× Spellbinding Circle
 - 1× Waboku
-- 1× Reinforcements
 
 **Extra Deck (Fusión) (2)**
 
@@ -137,7 +137,7 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Gilford the Lightning
 - 1× Spirit Reaper
 - 1× Magician of Faith
-- 1× Cyber Gymnast
+- 1× Blade Knight
 
 **Magias (12)**
 
@@ -182,11 +182,10 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 - 1× Ancient Gear Beast
 - 1× Ancient Gear Soldier
 - 1× Ancient Gear Engineer
-- 1× Ancient Gear
 - 1× Cyber Phoenix
 - 1× UFOroid
 - 1× Drillroid
-- 1× Gyroid
+- 2× Gyroid
 - 1× Steamroid
 - 1× Mobius the Frost Monarch
 
@@ -265,24 +264,24 @@ Generado con `scripts/exportar_listas.py` a partir de `data/mazos.json`. No lo e
 
 *Elemental HERO · Destiny HERO · Fusión* · Nivel de poder: **Medio** · Main 40 · Extra 3
 
-**Monstruos normales (5)**
+**Monstruos normales (6)**
 
 - 2× Elemental HERO Sparkman
 - 2× Elemental HERO Burstinatrix
+- 1× Elemental HERO Clayman
 - 1× Elemental HERO Neos
 
-**Monstruos de efecto (12)**
+**Monstruos de efecto (11)**
 
-- 1× Elemental HERO Bubbleman
+- 2× Elemental HERO Bubbleman
 - 1× Neo-Spacian Aqua Dolphin
 - 1× Neo-Spacian Dark Panther
 - 1× Wroughtweiler
 - 2× The Light - Hex-Sealed Fusion
-- 2× Destiny HERO - Dreadmaster
+- 1× Destiny HERO - Dreadmaster
 - 1× Destiny HERO - Dogma
 - 1× Destiny HERO - Dasher
 - 1× Destiny HERO - Fear Monger
-- 1× Kuriboh
 
 **Magias (15)**
 

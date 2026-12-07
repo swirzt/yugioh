@@ -308,6 +308,26 @@
         "11901678"
       ]
     },
+    "Blade Knight": {
+      "id": "39507162",
+      "frame": "effect",
+      "efecto": "Mientras tengas 1 carta o menos en tu mano, gana 400 ATK (sube a 2000 ATK). Si no controlás otros monstruos, niega los efectos de los monstruos de Volteo (Flip) que destruya en batalla.",
+      "tip": "Buscable con Reinforcement of the Army! Excelente atacante de nivel 4 en Guerreros: pega 2000 con mano chica y anula Magician of Faith o Cyber Jar si pelea solo.",
+      "roles": [
+        "apertura",
+        "control"
+      ],
+      "tipo": "Monstruo de Efecto",
+      "lvl": 4,
+      "atr": "LUZ",
+      "raza": "Guerrero",
+      "atk": 1600,
+      "def": 1000,
+      "ojo": "Solo niega monstruos de Volteo (Flip) si es el ÚNICO monstruo que controlás en tu campo.",
+      "artes": [
+        "39507162"
+      ]
+    },
     "Blue-Eyes Ultimate Dragon": {
       "id": "23995346",
       "frame": "fusion",
@@ -347,11 +367,11 @@
       "def": 2500,
       "artes": [
         "89631139",
-        "89631144",
         "89631140",
         "89631141",
         "89631142",
         "89631143",
+        "89631144",
         "89631145",
         "89631146"
       ]
@@ -711,14 +731,14 @@
       "def": 2100,
       "artes": [
         "46986414",
-        "46986419",
-        "46986421",
-        "46986420",
-        "46986415",
-        "46986416",
-        "46986417",
         "46986418",
-        "36996508"
+        "46986417",
+        "46986416",
+        "46986415",
+        "36996508",
+        "46986420",
+        "46986421",
+        "46986419"
       ]
     },
     "Dark Magician Girl": {
@@ -765,8 +785,8 @@
       "ojo": "No puede ser Invocado de Modo Especial del cementerio (no sirve Monster Reborn). Su negación NO es una vez por turno.",
       "artes": [
         "98502113",
-        "98502115",
-        "98502114"
+        "98502114",
+        "98502115"
       ]
     },
     "De-Spell": {
@@ -1087,6 +1107,25 @@
       "artes": [
         "58932615",
         "58932616"
+      ]
+    },
+    "Elemental HERO Clayman": {
+      "id": "84327329",
+      "frame": "normal",
+      "efecto": "Monstruo Normal (sin efecto). 800 ATK / 2000 DEF, Nivel 4.",
+      "tip": "Muro clásico de Jaden buscable con E - Emergency Call: frena atacantes de nivel 4 y suma presencia Elemental HERO para R - Righteous Justice, Hero Barrier y Elemental Recharge.",
+      "roles": [
+        "defensa",
+        "apertura"
+      ],
+      "tipo": "Monstruo Normal",
+      "lvl": 4,
+      "atr": "TIERRA",
+      "raza": "Guerrero",
+      "atk": 800,
+      "def": 2000,
+      "artes": [
+        "84327329"
       ]
     },
     "Elemental HERO Mariner": {
@@ -2494,9 +2533,9 @@
       "def": 2000,
       "artes": [
         "74677422",
-        "74677423",
         "74677424",
         "74677425",
+        "74677423",
         "74677426",
         "74677427"
       ]
@@ -2907,9 +2946,9 @@
       "def": 1200,
       "artes": [
         "70781052",
-        "70781055",
         "70781054",
-        "70781053"
+        "70781053",
+        "70781055"
       ]
     },
     "Swords of Revealing Light": {

@@ -508,10 +508,11 @@
           "t": "trap"
         },
         {
-          "n": "Reinforcements",
+          "n": "Card Destruction",
           "q": 1,
           "part": "main",
-          "t": "trap"
+          "t": "spell",
+          "nw": 1
         },
         {
           "n": "Change of Heart",
@@ -531,6 +532,10 @@
         [
           "Mind Crush",
           "Change of Heart"
+        ],
+        [
+          "Reinforcements",
+          "Card Destruction"
         ]
       ]
     },
@@ -657,10 +662,11 @@
           "t": "effect"
         },
         {
-          "n": "Cyber Gymnast",
+          "n": "Blade Knight",
           "q": 1,
           "part": "main",
-          "t": "effect"
+          "t": "effect",
+          "nw": 1
         },
         {
           "n": "Reinforcement of the Army",
@@ -792,6 +798,10 @@
         [
           "Ojama Trio",
           "Gearfried the Iron Knight"
+        ],
+        [
+          "Cyber Gymnast",
+          "Blade Knight"
         ]
       ]
     },
@@ -841,10 +851,18 @@
           "t": "normal"
         },
         {
-          "n": "Elemental HERO Bubbleman",
+          "n": "Elemental HERO Clayman",
           "q": 1,
           "part": "main",
-          "t": "effect"
+          "t": "normal",
+          "nw": 1
+        },
+        {
+          "n": "Elemental HERO Bubbleman",
+          "q": 2,
+          "part": "main",
+          "t": "effect",
+          "nw": 1
         },
         {
           "n": "Elemental HERO Neos",
@@ -879,7 +897,7 @@
         },
         {
           "n": "Destiny HERO - Dreadmaster",
-          "q": 2,
+          "q": 1,
           "part": "main",
           "t": "effect"
         },
@@ -897,12 +915,6 @@
         },
         {
           "n": "Destiny HERO - Fear Monger",
-          "q": 1,
-          "part": "main",
-          "t": "effect"
-        },
-        {
-          "n": "Kuriboh",
           "q": 1,
           "part": "main",
           "t": "effect"
@@ -1064,6 +1076,14 @@
         [
           "Kunai with Chain",
           "Fissure"
+        ],
+        [
+          "Kuriboh",
+          "Elemental HERO Clayman"
+        ],
+        [
+          "Destiny HERO - Dreadmaster (2.ª copia)",
+          "Elemental HERO Bubbleman (2.ª copia)"
         ]
       ]
     },
@@ -1143,12 +1163,6 @@
           "t": "effect"
         },
         {
-          "n": "Ancient Gear",
-          "q": 1,
-          "part": "main",
-          "t": "effect"
-        },
-        {
           "n": "Cyber Phoenix",
           "q": 1,
           "part": "main",
@@ -1168,9 +1182,10 @@
         },
         {
           "n": "Gyroid",
-          "q": 1,
+          "q": 2,
           "part": "main",
-          "t": "effect"
+          "t": "effect",
+          "nw": 1
         },
         {
           "n": "Steamroid",
@@ -1318,6 +1333,10 @@
         [
           "Dekoichi the Battlechanted Locomotive",
           "Mechanicalchaser"
+        ],
+        [
+          "Ancient Gear",
+          "Gyroid (2.ª copia)"
         ]
       ]
     },
