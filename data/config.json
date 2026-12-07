@@ -1,6 +1,6 @@
 {
   "_doc": "Qué export de la colección usa la página. \"actual\" es el inventario vigente; \"anterior\" sirve para marcar cartas nuevas (+N nuevas). Para cargar un export nuevo, agregalo en data/coleccion/ y cambiá estas rutas.",
-  "actual": "data/coleccion/2026-11-06.json",
-  "anterior": "data/coleccion/2026-10-11.json",
+  "actual": "data/coleccion/2026-12-07.json",
+  "anterior": "data/coleccion/2026-11-06.json",
   "ajustes": "data/ajustes.json"
 }

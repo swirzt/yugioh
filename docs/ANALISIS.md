@@ -96,9 +96,9 @@ Cambios a los mazos existentes (sale → entra):
 - Se descargaron los 240 dibujos centrales recortados (`assets/art/` vía `scripts/descargar_artes.py`) para mostrar el arte local sin CORS y habilitar el cambio de arte alterno persistente (en `localStorage`) para las 22 cartas con variantes.
 - Se agregó la sección **Cómo jugar** (`#reglas`) con fases del turno, tipos de invocación, velocidades de Magias/Trampas, dirigir vs. no dirigir, proteger ataques, cadenas, reglas de la casa y la regla clásica de la era GX (el primero sí roba carta en Turno 1 pero no ataca).
 
-### 7/12/2026: incorporaciones del lote de un amigo
+### 7/12/2026: actualización de la colección e incorporaciones del lote de un amigo
 
-Se incorporaron 5 cartas físicas (registradas en `data/ajustes.json`): **Blade Knight**, **Elemental HERO Clayman**, una 2.ª copia de **Elemental HERO Bubbleman**, una 2.ª copia de **Gyroid** y una 5.ª copia de **Card Destruction**.
+Se cargó el export nuevo de YGO Pro (`data/coleccion/2026-12-07.json`, +40 copias en 39 cartas; 2335 copias en total, 1039 cartas distintas), que incluye el lote de cartas de un amigo y absorbe las 5 incorporaciones a los mazos (por lo que en `data/ajustes.json` vuelve a quedar solo el delta de `Ancient Gear Golem`).
 
 Cambios aplicados (sale / queda afuera → entra):
 
@@ -142,7 +142,7 @@ Cambios aplicados (sale / queda afuera → entra):
 
 - Los nombres de las cartas son los nombres en inglés tal como vienen en el export. Tienen que coincidir exactamente con `data/mazos.json`.
 - El tipo de cada carta (`t`) en `data/mazos.json` se cargó a mano. Antes de agregar una carta, verificar el tipo en YGOPRODeck o Yugipedia.
-- `data/ajustes.json` corrige el export cuando la colección física no coincide (el Ancient Gear Golem extra y las 5 cartas sumadas del lote de amigo del 7/12/2026) y guarda notas (Vorse Raider mal impreso, Dekoichi perdido y las cartas que quedaron afuera tras los reemplazos).
+- `data/ajustes.json` corrige el export cuando la colección física no coincide (por ahora, el Ancient Gear Golem extra) y guarda notas (Vorse Raider mal impreso, Dekoichi perdido y las cartas que quedaron afuera tras los reemplazos).
 - La pestaña "Análisis y préstamos" de la página tiene su texto escrito dentro de `assets/app.js` (función `renderAna`).
 
 ## Ideas para seguir mejorando

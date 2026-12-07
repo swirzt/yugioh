@@ -1020,8 +1020,8 @@ function start(DATA){
     const clash=(a,b)=>a!==b&&POLY_DECKS.includes(a)&&POLY_DECKS.includes(b);
     const tbl=`<table><tr><th></th>${ks.map(k=>`<th style="color:${KCOL[k]}">${esc(SHORT[k])}</th>`).join('')}</tr>${ks.map(a=>`<tr><th style="color:${KCOL[a]}">${esc(SHORT[a])}</th>${ks.map(b=>a===b?'<td>—</td>':clash(a,b)?'<td class="x" title="Comparten Polymerization">✕</td>':'<td class="o">✓</td>').join('')}</tr>`).join('')}</table>`;
     const nNew=DATA.col.filter(c=>c.dl>0).length, cNew=DATA.col.reduce((s,c)=>s+Math.max(0,c.dl),0);
-    v.innerHTML=`<div class="band" style="--k:var(--muted)"><div><div class="eyebrow">Actualización de noviembre</div><h2 style="color:var(--ink)">Análisis y préstamos</h2></div>
-     <div class="counts"><div><b>+${cNew}</b><span>Copias nuevas</span></div><div><b>${nNew}</b><span>Cartas con más copias</span></div><div><b>2</b><span>Mazos nuevos</span></div></div></div>
+    v.innerHTML=`<div class="band" style="--k:var(--muted)"><div><div class="eyebrow">Actualización de diciembre (7/12/2026)</div><h2 style="color:var(--ink)">Análisis y préstamos</h2></div>
+     <div class="counts"><div><b>+${cNew}</b><span>Copias nuevas</span></div><div><b>${nNew}</b><span>Cartas con más copias</span></div><div><b>${ks.length}</b><span>Mazos armados</span></div></div></div>
     <div class="ana">
      <section><h3>Qué cambió con la actualización</h3>
       <p>Llegaron muchas copias de cartas genéricas que antes eran escasas: Monster Reborn pasó de 3 a 8, Change of Heart de 1 a 6 y Fissure de 4 a 9. Con eso cada mazo tiene su propio Monster Reborn y los mazos más flojos (HEROs, Máquinas y Damas) recibieron Change of Heart y Fissure. Cada mazo muestra sus cambios en la columna derecha.</p>

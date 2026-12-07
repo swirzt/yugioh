@@ -3,27 +3,7 @@
   "cartas": {
     "Ancient Gear Golem": {
       "delta": 1,
-      "nota": "Copia extra que no estaba en el export de noviembre; se usa como segundo Golem en Máquinas de Crowler."
-    },
-    "Blade Knight": {
-      "delta": 1,
-      "nota": "Copia sumada en diciembre (lote de amigo); entra en Guerreros de Joey en lugar de Cyber Gymnast."
-    },
-    "Card Destruction": {
-      "delta": 1,
-      "nota": "Quinta copia sumada en diciembre (lote de amigo); entra en Magos de Yugi en lugar de Reinforcements."
-    },
-    "Elemental HERO Bubbleman": {
-      "delta": 1,
-      "nota": "Segunda copia sumada en diciembre (lote de amigo); entra en HEROs de Jaden en lugar del segundo Destiny HERO - Dreadmaster."
-    },
-    "Elemental HERO Clayman": {
-      "delta": 1,
-      "nota": "Copia sumada en diciembre (lote de amigo); entra en HEROs de Jaden en lugar de Kuriboh."
-    },
-    "Gyroid": {
-      "delta": 1,
-      "nota": "Segunda copia sumada en diciembre (lote de amigo); entra en Máquinas de Crowler en lugar de Ancient Gear."
+      "nota": "Copia extra que no estaba en el export; se usa como segundo Golem en Máquinas de Crowler."
     }
   },
   "notas": {
