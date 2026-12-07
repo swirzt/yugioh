@@ -48,9 +48,30 @@ function start(DATA){
   const TYPES=[['normal','Monstruos normales'],['effect','Monstruos de efecto'],['ritual','Rituales'],['spell','Magias'],['trap','Trampas'],['fusion','Extra Deck (Fusión)']];
   const KCOL={A:'var(--a)',B:'var(--b)',C:'var(--c)',D:'var(--d)',E:'var(--e)',F:'var(--f)',G:'var(--g)',H:'var(--h)'};
   const POLY_DECKS=['B','D','H'];
+  const CANONICAL_YDK={'Dian Keto the Cure Master':'84257639','La Jinn the Mystical Genie of the Lamp':'97590747','Spellbinding Circle':'18807108'};
   const SHORT=Object.fromEntries(Object.entries(DATA.decks).map(([k,d])=>[k,d.corto]));
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  function buildYdk(k){
+    const d=DATA.decks[k],main=[],extra=[];
+    for(const c of d.cards){
+      const raw=CANONICAL_YDK[c.n]||(DATA.cartas[c.n]&&DATA.cartas[c.n].id)||c.id;
+      const cid=String(parseInt(raw,10));
+      const dst=c.part==='main'?main:extra;
+      for(let i=0;i<c.q;i++)dst.push(cid);
+    }
+    return ['#created by Carpeta de Duelos - '+d.name,'#main',...main,'#extra',...extra,'!side',''].join('\n');
+  }
+  function downloadYdk(k){
+    const d=DATA.decks[k];
+    const blob=new Blob([buildYdk(k)],{type:'text/plain;charset=utf-8'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url;a.download=slug(d.name)+'.ydk';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
   const api=n=>'https://db.ygoprodeck.com/api/v7/cardinfo.php?name='+encodeURIComponent(n);
   const img=id=>'https://images.ygoprodeck.com/images/cards/'+id+'.jpg';
   const localArt=id=>'assets/art/'+id+'.jpg';
@@ -361,6 +382,7 @@ function start(DATA){
           </div>
         </div>
         <div class="band-actions">
+          <button type="button" class="btn" id="g-ydk" title="Descargar mazo para EDOPro / Dueling Nexus">Descargar .ydk</button>
           <button type="button" class="btn" id="g-to-rules">Cómo jugar</button>
           <button type="button" class="btn" id="g-to-list">Ver lista / carpeta →</button>
         </div>
@@ -374,6 +396,7 @@ function start(DATA){
       <div class="gbody" id="g-content"></div>`;
 
     document.getElementById('g-all').onclick=()=>{guideDeck=null;syncHash();render()};
+    document.getElementById('g-ydk').onclick=()=>downloadYdk(k);
     document.getElementById('g-to-rules').onclick=()=>{tab='reglas';syncHash();render()};
     document.getElementById('g-to-list').onclick=()=>{tab=k;syncHash();render()};
     v.querySelectorAll('[data-gdeck]').forEach(b=>b.onclick=()=>{
@@ -958,7 +981,7 @@ function start(DATA){
      <div class="counts"><div><b>${mon+sp+tr}</b><span>Main</span></div><div><b>${mon}</b><span>Monstruos</span></div><div><b>${sp}</b><span>Magias</span></div><div><b>${tr}</b><span>Trampas</span></div><div><b>${sum(extra,()=>1)}</b><span>Extra</span></div></div></div>
      <div class="cols"><div class="main">
        <p class="plan">${esc(d.plan)}</p>
-       <div class="toolbar"><span class="progress">${done} de ${total} cartas separadas</span><span class="bar"><i style="width:${total?done/total*100:0}%"></i></span><span class="grow"></span><span class="copied" id="copied" hidden>Lista copiada</span><button class="btn" id="copy">Copiar lista</button><button class="btn" id="reset">Desmarcar todo</button></div>
+       <div class="toolbar"><span class="progress">${done} de ${total} cartas separadas</span><span class="bar"><i style="width:${total?done/total*100:0}%"></i></span><span class="grow"></span><span class="copied" id="copied" hidden>Lista copiada</span><button class="btn" id="ydk">Descargar .ydk</button><button class="btn" id="copy">Copiar lista</button><button class="btn" id="reset">Desmarcar todo</button></div>
        ${groups}
        <textarea id="fallback" readonly hidden style="width:100%;height:160px;font-family:var(--mono)"></textarea>
      </div><aside class="side">
@@ -971,6 +994,7 @@ function start(DATA){
     document.getElementById('open-guide').onclick=()=>{tab='guia';guideDeck=k;syncHash();render()};
     v.querySelectorAll('input[type=checkbox]').forEach(i=>i.onchange=()=>{state[k]=state[k]||{};if(i.checked)state[k][i.dataset.n]=1;else delete state[k][i.dataset.n];save();renderDeck(k)});
     document.getElementById('reset').onclick=()=>{state[k]={};save();renderDeck(k)};
+    document.getElementById('ydk').onclick=()=>downloadYdk(k);
     document.getElementById('copy').onclick=()=>{const txt=deckText(k);const ok=()=>{document.getElementById('copied').hidden=false};
       try{navigator.clipboard.writeText(txt).then(ok,()=>fb(txt))}catch(e){fb(txt)}};
     function fb(txt){const f=document.getElementById('fallback');f.hidden=false;f.value=txt;f.select()}
