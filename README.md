@@ -15,7 +15,7 @@ Ocho mazos de Yu-Gi-Oh! armados con una colección clásica (hasta la era GX) pa
 
 - Listas completas: [`docs/MAZOS.md`](docs/MAZOS.md)
 - Análisis, decisiones y pendientes: [`docs/ANALISIS.md`](docs/ANALISIS.md)
-- Sección aparte **Viaje por las Eras (Proxies)**: [`eras.html`](eras.html) — 7 etapas históricas (de Goat Format 2005 a Master Rule 5 2022), 21 mazos equilibrados, guías de juego en español, reglas progresivas por Master Rule, 10 scans históricos pre-errata en [`assets/pre_errata/`](assets/pre_errata/) e impresor de proxies. Validable con `python3 scripts/validar_eras.py` y generador de PDF para imprenta (320 × 470 mm · 5×5) en [`scripts/generar_pdf_proxies.py`](scripts/generar_pdf_proxies.py).
+- Sección aparte **Viaje por las Eras (Proxies)**: [`eras.html`](eras.html) — 7 etapas históricas (de Goat Format 2005 a Master Rule 5 2022), 21 mazos equilibrados, guías de juego en español, reglas progresivas por Master Rule e impresor de proxies. Validable con `python3 scripts/validar_eras.py` y generador de PDF para imprenta (320 × 470 mm · 5×5 · 350 DPI con parche vectorial pre-errata en las 8 cartas clave) en [`scripts/generar_pdf_proxies.py`](scripts/generar_pdf_proxies.py).
 
 ## Estructura
 

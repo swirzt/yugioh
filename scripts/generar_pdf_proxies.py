@@ -2,9 +2,14 @@
 """Genera PDFs listos para imprenta de los mazos de Viaje por las Eras.
 
 Características:
-  - Python 3 puro (sin dependencias externas): embebe los JPEG originales de
-    YGOPRODeck sin recomprimir (/DCTDecode) y los 10 scans locales pre-errata
-    de assets/pre_errata/ (/FlateDecode RGB), deduplicando imágenes repetidas.
+  - Python 3 puro (sin dependencias externas): embebe los 431 JPEG originales
+    de YGOPRODeck a 350 DPI sin recomprimir (/DCTDecode), deduplicando imágenes
+    repetidas entre mazos.
+  - En las 8 cartas donde la errata moderna afecta el juego en Goat/GX/Edison
+    (Sinister Serpent, Ring of Destruction, Sangan, Future Fusion, Disk Commander,
+    Brain Control, Brionac y Goyo Guardian), reemplaza solo el interior del
+    recuadro de efecto con texto vectorial nítido y el texto oficial pre-errata
+    en inglés, manteniendo el arte, borde, título y stats HD de YGOPRODeck.
   - Por defecto arma hojas A3+ de 320 x 470 mm con grilla 5x5 = 25 cartas
     pegadas a tamaño oficial Yu-Gi-Oh! (59 x 86 mm -> bloque 295 x 430 mm,
     márgenes de 12,5 mm laterales y 20 mm arriba/abajo).
@@ -25,7 +30,6 @@ import json
 import math
 import pathlib
 import struct
-import sys
 import time
 import urllib.request
 import zlib
@@ -38,6 +42,104 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (CarpetaDeDuelos/1.0)"}
 MM_TO_PT = 72.0 / 25.4
 CARD_W_MM = 59.0
 CARD_H_MM = 86.0
+
+# Parches vectoriales pre-errata exactos sobre las 8 cartas HD de YGOPRODeck
+# cuya errata posterior cambia el funcionamiento en Goat (2005), GX (2007) o Edison (2010).
+PRE_ERRATA_PATCHES = {
+    "Sinister Serpent": {
+        "kind": "effect",
+        "bg": (0.942, 0.875, 0.832),
+        "fsize": 6.0,
+        "lead": 7.0,
+        "lines": [
+            "During your Standby Phase, if this card is in your",
+            "Graveyard: You can return it to your hand.",
+        ],
+    },
+    "Ring of Destruction": {
+        "kind": "trap",
+        "bg": (0.933, 0.855, 0.898),
+        "fsize": 6.0,
+        "lead": 7.0,
+        "lines": [
+            "Target 1 face-up monster on the field; destroy that",
+            "target, and if you do, inflict damage to both players",
+            "equal to that target's ATK.",
+        ],
+    },
+    "Sangan": {
+        "kind": "effect",
+        "bg": (0.942, 0.875, 0.832),
+        "fsize": 6.0,
+        "lead": 7.0,
+        "lines": [
+            "When this card is sent from the field to the",
+            "Graveyard: Add 1 monster with 1500 or less ATK",
+            "from your Deck to your hand.",
+        ],
+    },
+    "Future Fusion": {
+        "kind": "spell",
+        "bg": (0.862, 0.922, 0.906),
+        "fsize": 4.65,
+        "lead": 5.05,
+        "lines": [
+            "Reveal 1 Fusion Monster in your Extra Deck and send, from",
+            "your Main Deck to the Graveyard, the Fusion Material Monsters",
+            "that are listed on that Fusion Monster Card. During your 2nd",
+            "Standby Phase after this card's activation, Special Summon 1",
+            "of that Fusion Monster from your Extra Deck and target it with",
+            "this card. (This Special Summon is treated as a Fusion Summon.)",
+            "When this card leaves the field, destroy that target. When that",
+            "target is destroyed, destroy this card.",
+        ],
+    },
+    "Destiny HERO - Disk Commander": {
+        "kind": "effect",
+        "bg": (0.942, 0.875, 0.832),
+        "fsize": 6.0,
+        "lead": 7.0,
+        "lines": [
+            "When this card is Special Summoned from the",
+            "Graveyard: Draw 2 cards.",
+        ],
+    },
+    "Brain Control": {
+        "kind": "spell",
+        "bg": (0.862, 0.922, 0.906),
+        "fsize": 6.0,
+        "lead": 7.0,
+        "lines": [
+            "Pay 800 Life Points, then target 1 face-up monster",
+            "your opponent controls; take control of that target",
+            "until the End Phase.",
+        ],
+    },
+    "Brionac, Dragon of the Ice Barrier": {
+        "kind": "synchro",
+        "bg": (0.935, 0.935, 0.943),
+        "fsize": 5.6,
+        "lead": 6.4,
+        "lines": [
+            "1 Tuner + 1 or more non-Tuner monsters",
+            "You can discard any number of cards to the Graveyard",
+            "to target the same number of cards on the field; return",
+            "those targets to the hand.",
+        ],
+    },
+    "Goyo Guardian": {
+        "kind": "synchro",
+        "bg": (0.935, 0.935, 0.943),
+        "fsize": 5.15,
+        "lead": 5.65,
+        "lines": [
+            "1 Tuner + 1 or more non-Tuner monsters",
+            "When this card destroys an opponent's monster by battle",
+            "and sends it to the Graveyard: You can Special Summon",
+            "that monster to your side of the field in Defense Position.",
+        ],
+    },
+}
 
 
 def parse_jpeg_info(data: bytes):
@@ -70,108 +172,8 @@ def parse_jpeg_info(data: bytes):
     raise ValueError("No se encontró marcador SOF en el JPEG")
 
 
-def _paeth(a: int, b: int, c: int) -> int:
-    p = a + b - c
-    pa = abs(p - a)
-    pb = abs(p - b)
-    pc = abs(p - c)
-    if pa <= pb and pa <= pc:
-        return a
-    if pb <= pc:
-        return b
-    return c
-
-
-def decode_png_to_rgb_flate(data: bytes):
-    """Decodifica un PNG 8-bit RGB/RGBA no entrelazado a (w, h, zlib_rgb_bytes)."""
-    if data[:8] != b"\x89PNG\r\n\x1a\n":
-        raise ValueError("No es un PNG válido")
-    i = 8
-    w = h = bd = ct = inter = 0
-    idat = bytearray()
-    while i + 8 <= len(data):
-        length = struct.unpack(">I", data[i : i + 4])[0]
-        ctype = data[i + 4 : i + 8]
-        chunk = data[i + 8 : i + 8 + length]
-        i += 12 + length
-        if ctype == b"IHDR":
-            w, h, bd, ct, _comp, _flt, inter = struct.unpack(">IIBBBBB", chunk)
-        elif ctype == b"IDAT":
-            idat.extend(chunk)
-        elif ctype == b"IEND":
-            break
-    if bd != 8 or inter != 0 or ct not in (2, 6):
-        raise ValueError(f"PNG no soportado: depth={bd}, colortype={ct}, interlace={inter}")
-
-    bpp = 3 if ct == 2 else 4
-    stride = w * bpp
-    raw = zlib.decompress(bytes(idat))
-    prev = bytearray(stride)
-    rgb = bytearray(w * h * 3)
-    src_pos = 0
-    dst_pos = 0
-
-    for _y in range(h):
-        ftype = raw[src_pos]
-        src_pos += 1
-        row = bytearray(raw[src_pos : src_pos + stride])
-        src_pos += stride
-
-        if ftype == 0:
-            pass
-        elif ftype == 1:  # Sub
-            for x in range(bpp, stride):
-                row[x] = (row[x] + row[x - bpp]) & 0xFF
-        elif ftype == 2:  # Up
-            for x in range(stride):
-                row[x] = (row[x] + prev[x]) & 0xFF
-        elif ftype == 3:  # Average
-            for x in range(stride):
-                left = row[x - bpp] if x >= bpp else 0
-                row[x] = (row[x] + ((left + prev[x]) >> 1)) & 0xFF
-        elif ftype == 4:  # Paeth
-            for x in range(stride):
-                a = row[x - bpp] if x >= bpp else 0
-                b = prev[x]
-                c = prev[x - bpp] if x >= bpp else 0
-                row[x] = (row[x] + _paeth(a, b, c)) & 0xFF
-        else:
-            raise ValueError(f"Filtro PNG desconocido: {ftype}")
-
-        if ct == 2:
-            rgb[dst_pos : dst_pos + stride] = row
-            dst_pos += stride
-        else:
-            # Composita RGBA sobre fondo blanco
-            for x in range(0, stride, 4):
-                a = row[x + 3]
-                if a == 255:
-                    rgb[dst_pos] = row[x]
-                    rgb[dst_pos + 1] = row[x + 1]
-                    rgb[dst_pos + 2] = row[x + 2]
-                elif a == 0:
-                    rgb[dst_pos] = 255
-                    rgb[dst_pos + 1] = 255
-                    rgb[dst_pos + 2] = 255
-                else:
-                    inv = 255 - a
-                    rgb[dst_pos] = (row[x] * a + 255 * inv) // 255
-                    rgb[dst_pos + 1] = (row[x + 1] * a + 255 * inv) // 255
-                    rgb[dst_pos + 2] = (row[x + 2] * a + 255 * inv) // 255
-                dst_pos += 3
-        prev = row
-
-    return w, h, zlib.compress(bytes(rgb), level=6)
-
-
 def ensure_card_image(card_name: str, info: dict) -> pathlib.Path:
-    """Devuelve la ruta local de la imagen (pre-errata local o JPEG cacheado de YGOPRODeck)."""
-    if info.get("img_local"):
-        p = ROOT / info["img_local"]
-        if not p.exists():
-            raise FileNotFoundError(f"Falta imagen pre-errata local: {p}")
-        return p
-
+    """Devuelve la ruta local del JPEG HD de YGOPRODeck (lo descarga si no está en caché)."""
     cid = str(info["id"])
     dest = CACHE_DIR / f"{cid}.jpg"
     if dest.exists() and dest.stat().st_size > 4000:
@@ -195,16 +197,48 @@ def ensure_card_image(card_name: str, info: dict) -> pathlib.Path:
 
 
 def pdf_escape_ascii(text: str) -> str:
-    """Normaliza texto para Type1 Helvetica estándar (WinAnsiEncoding)."""
+    """Normaliza texto para fuentes Type1 estándar (WinAnsiEncoding)."""
     raw = text.encode("cp1252", errors="replace").decode("latin1")
     return raw.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+
+
+def patch_overlay_cmds(card_name: str, x: float, y: float, cw: float, ch: float):
+    """Genera los comandos PDF vectoriales del recuadro pre-errata si la carta lo requiere."""
+    cfg = PRE_ERRATA_PATCHES.get(card_name)
+    if not cfg:
+        return []
+
+    br, bg, bb = cfg["bg"]
+    bx = x + cw * 0.068
+    bw = cw * 0.864
+    if cfg["kind"] in ("effect", "synchro"):
+        by = y + ch * 0.095
+        bh = ch * 0.123
+    else:
+        by = y + ch * 0.064
+        bh = ch * 0.181
+
+    fsize = cfg["fsize"]
+    lead = cfg["lead"]
+    tx = bx + 1.5
+    ty = by + bh - fsize - 1.2
+
+    out = [
+        f"q {br:.3f} {bg:.3f} {bb:.3f} rg {bx:.4f} {by:.4f} {bw:.4f} {bh:.4f} re f Q",
+        "q 0 g",
+    ]
+    for idx, line in enumerate(cfg["lines"]):
+        ly = ty - idx * lead
+        out.append(f"BT /F2 {fsize:.2f} Tf {tx:.4f} {ly:.4f} Td ({pdf_escape_ascii(line)}) Tj ET")
+    out.append("Q")
+    return out
 
 
 class SimplePdfBuilder:
     """Escritor mínimo de PDF 1.4 con XObjects de imagen deduplicados y vectores exactos."""
 
     def __init__(self):
-        self.objects = []  # lista de bytes, índice 0 => obj 1
+        self.objects = []
 
     def add_obj(self, content: bytes) -> int:
         self.objects.append(content)
@@ -242,7 +276,6 @@ class SimplePdfBuilder:
 
 def generate_pdf(
     placements,
-    cartas_map: dict,
     img_paths: dict,
     out_path: pathlib.Path,
     page_w_mm: float,
@@ -252,10 +285,7 @@ def generate_pdf(
     gap_mm: float,
     title_label: str,
 ):
-    """Genera un PDF exacto en milímetros con todas las cartas de placements.
-
-    placements: lista de dicts {card, deck_id, deck_name, era_id, part}
-    """
+    """Genera un PDF exacto en milímetros con todas las cartas de placements."""
     per_page = cols * rows
     total_pages = math.ceil(len(placements) / per_page)
     page_w_pt = page_w_mm * MM_TO_PT
@@ -276,34 +306,24 @@ def generate_pdf(
         )
 
     pdf = SimplePdfBuilder()
-    font_id = pdf.add_obj(b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>")
+    font_sans = pdf.add_obj(b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>")
+    font_serif = pdf.add_obj(b"<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>")
 
-    # Embebe cada imagen única UNA sola vez (deduplicación real de XObjects)
     unique_cards = sorted({p["card"] for p in placements})
     xobj_ids = {}
     xobj_names = {}
     for idx, cname in enumerate(unique_cards, start=1):
-        img_path = img_paths[cname]
-        raw = img_path.read_bytes()
-        if img_path.suffix.lower() == ".png":
-            w, h, zrgb = decode_png_to_rgb_flate(raw)
-            oid = pdf.add_stream_obj(
-                f"/Type /XObject /Subtype /Image /Width {w} /Height {h} "
-                f"/ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /FlateDecode",
-                zrgb,
-            )
-        else:
-            w, h, comps = parse_jpeg_info(raw)
-            cs = "/DeviceRGB" if comps == 3 else ("/DeviceGray" if comps == 1 else "/DeviceCMYK")
-            oid = pdf.add_stream_obj(
-                f"/Type /XObject /Subtype /Image /Width {w} /Height {h} "
-                f"/ColorSpace {cs} /BitsPerComponent 8 /Filter /DCTDecode",
-                raw,
-            )
+        raw = img_paths[cname].read_bytes()
+        w, h, comps = parse_jpeg_info(raw)
+        cs = "/DeviceRGB" if comps == 3 else ("/DeviceGray" if comps == 1 else "/DeviceCMYK")
+        oid = pdf.add_stream_obj(
+            f"/Type /XObject /Subtype /Image /Width {w} /Height {h} "
+            f"/ColorSpace {cs} /BitsPerComponent 8 /Filter /DCTDecode",
+            raw,
+        )
         xobj_ids[cname] = oid
         xobj_names[cname] = f"Im{idx}"
 
-    # Reservamos ID para Pages (lo llenamos al final)
     pages_placeholder_idx = len(pdf.objects)
     pages_obj_id = pdf.add_obj(b"")
     page_obj_ids = []
@@ -316,54 +336,47 @@ def generate_pdf(
         cmds = []
         used_on_page = set()
 
-        # 1. Dibuja cada carta en su celda exacta (de arriba a abajo, izquierda a derecha)
         for slot, item in enumerate(slice_items):
             r = slot // cols
             c = slot % cols
             x = margin_x_pt + c * (card_w_pt + gap_pt)
-            # En PDF y=0 está abajo; fila 0 va arriba del bloque
             y = margin_y_pt + (rows - 1 - r) * (card_h_pt + gap_pt)
             cname = item["card"]
             used_on_page.add(cname)
             im_name = xobj_names[cname]
             cmds.append(f"q {card_w_pt:.4f} 0 0 {card_h_pt:.4f} {x:.4f} {y:.4f} cm /{im_name} Do Q")
+            cmds.extend(patch_overlay_cmds(cname, x, y, card_w_pt, card_h_pt))
 
-        # 2. Marcas de corte vectoriales en los márgenes exteriores (guías para guillotina)
+        # Marcas de corte vectoriales en los márgenes exteriores
         cmds.append("q 0.35 w 0.35 G")
-        # Líneas verticales (bordes izquierdo y derecho de cada columna)
         x_cuts = set()
         for c in range(cols):
             x0 = margin_x_pt + c * (card_w_pt + gap_pt)
             x_cuts.add(round(x0, 4))
             x_cuts.add(round(x0 + card_w_pt, 4))
         for xc in sorted(x_cuts):
-            # Marca inferior
             y_bot_start = margin_y_pt - tick_gap_pt
             y_bot_end = max(2.0, y_bot_start - tick_len_pt)
             cmds.append(f"{xc:.4f} {y_bot_start:.4f} m {xc:.4f} {y_bot_end:.4f} l S")
-            # Marca superior
             y_top_start = margin_y_pt + block_h_pt + tick_gap_pt
             y_top_end = min(page_h_pt - 2.0, y_top_start + tick_len_pt)
             cmds.append(f"{xc:.4f} {y_top_start:.4f} m {xc:.4f} {y_top_end:.4f} l S")
 
-        # Líneas horizontales (bordes inferior y superior de cada fila)
         y_cuts = set()
         for r in range(rows):
             y0 = margin_y_pt + r * (card_h_pt + gap_pt)
             y_cuts.add(round(y0, 4))
             y_cuts.add(round(y0 + card_h_pt, 4))
         for yc in sorted(y_cuts):
-            # Marca izquierda
             x_l_start = margin_x_pt - tick_gap_pt
             x_l_end = max(2.0, x_l_start - tick_len_pt)
             cmds.append(f"{x_l_start:.4f} {yc:.4f} m {x_l_end:.4f} {yc:.4f} l S")
-            # Marca derecha
             x_r_start = margin_x_pt + block_w_pt + tick_gap_pt
             x_r_end = min(page_w_pt - 2.0, x_r_start + tick_len_pt)
             cmds.append(f"{x_r_start:.4f} {yc:.4f} m {x_r_end:.4f} {yc:.4f} l S")
         cmds.append("Q")
 
-        # 3. Pie de página sutil en el margen inferior (resumen de mazos en esta hoja)
+        # Pie de página con número de hoja y mazos incluidos
         deck_summary = []
         for item in slice_items:
             tag = f"{item['deck_id']} {item['deck_name']}"
@@ -388,7 +401,7 @@ def generate_pdf(
         page_dict = (
             f"<< /Type /Page /Parent {pages_obj_id} 0 R "
             f"/MediaBox [0 0 {page_w_pt:.4f} {page_h_pt:.4f}] "
-            f"/Resources << /Font << /F1 {font_id} 0 R >> /XObject << {xobj_dict} >> >> "
+            f"/Resources << /Font << /F1 {font_sans} 0 R /F2 {font_serif} 0 R >> /XObject << {xobj_dict} >> >> "
             f"/Contents {content_id} 0 R >>"
         ).encode("latin1")
         page_obj_ids.append(pdf.add_obj(page_dict))
@@ -476,12 +489,11 @@ def main():
             out = OUT_DIR / f"proxies-{tag}-{int(args.ancho)}x{int(args.alto)}.pdf"
         else:
             out = OUT_DIR / f"proxies-todas-las-eras-{int(args.ancho)}x{int(args.alto)}.pdf"
-        label = "Viaje por las Eras"
-        jobs = [(pl, out, label)]
+        jobs = [(pl, out, "Viaje por las Eras")]
 
     needed_cards = sorted({p["card"] for pl, _, _ in jobs for p in pl})
-    local_cnt = sum(1 for n in needed_cards if cartas_map[n].get("img_local"))
-    print(f"Asegurando {len(needed_cards)} imágenes únicas ({local_cnt} pre-errata locales + {len(needed_cards)-local_cnt} YGOPRODeck HD)...")
+    patched_cnt = sum(1 for n in needed_cards if n in PRE_ERRATA_PATCHES)
+    print(f"Asegurando {len(needed_cards)} imágenes HD de YGOPRODeck ({patched_cnt} con texto pre-errata vectorial)...")
 
     img_paths = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -497,7 +509,6 @@ def main():
     for pl, out, label in jobs:
         generate_pdf(
             pl,
-            cartas_map,
             img_paths,
             out,
             args.ancho,

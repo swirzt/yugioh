@@ -279,14 +279,7 @@
         "buscador"
       ],
       "mat": "1 Cantante + 1+ monstruos No-Cantante",
-      "ojo": "Texto histórico de 2010 (pre-errata 2023): los límites son suaves (por copia en mesa) y al destruir Magias de Campo podés buscar cualquier Magia de Campo (incluso con el mismo nombre).",
-      "pre_errata": {
-        "anio": 2023,
-        "como_juega": "1 vez por turno por copia y busca cualquier Magia de Campo (sin restricción de nombre).",
-        "impresion_moderna": "1 vez por turno por nombre y solo busca una Magia de Campo con nombre distinto.",
-        "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/25862681.png"
+      "ojo": "Texto histórico de 2010 (pre-errata 2023): los límites son suaves (por copia en mesa) y al destruir Magias de Campo podés buscar cualquier Magia de Campo (incluso con el mismo nombre)."
     },
     "Ancient Warriors Oath - Double Dragon Lords": {
       "id": "65711558",
@@ -1185,8 +1178,7 @@
         "como_juega": "Toma el control de CUALQUIER monstruo boca arriba (incluidos Synchros y Especiales).",
         "impresion_moderna": "Solo elige monstruos que puedan ser Invocados de Modo Normal o Colocados.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/87910978.png"
+      }
     },
     "Branded Fusion": {
       "id": "44362883",
@@ -1316,8 +1308,7 @@
         "como_juega": "Devuelve cualquier carta en el campo (tuya o rival) y sin límite de veces por turno.",
         "impresion_moderna": "Solo cartas que controle el rival y 1 vez por turno.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/50321796.png"
+      }
     },
     "Bujintei Tsukuyomi": {
       "id": "73289035",
@@ -2249,8 +2240,7 @@
         "como_juega": "Se puede revivir ese mismo turno y roba 2 cartas cada vez que vuelve del Cementerio.",
         "impresion_moderna": "No se puede revivir el mismo turno y solo roba 1 vez por Duelo.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/56570271.png"
+      }
     },
     "Destiny HERO - Fear Monger": {
       "id": "80744121",
@@ -2928,8 +2918,7 @@
         "como_juega": "Manda los materiales del Mazo al Cementerio inmediatamente al activarla.",
         "impresion_moderna": "Recién manda materiales en tu 1.ª Standby Phase siguiente.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/77565204.png"
+      }
     },
     "Gachi Gachi Gantetsu": {
       "id": "10002346",
@@ -3305,8 +3294,7 @@
         "como_juega": "Genérico: 1 Cantante de cualquier atributo + 1 o más No-Cantante.",
         "impresion_moderna": "Exige específicamente 1 Cantante de atributo TIERRA.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/7391448.png"
+      }
     },
     "Graceful Charity": {
       "id": "79571449",
@@ -4891,14 +4879,7 @@
         "remocion",
         "cementerio"
       ],
-      "ojo": "Texto histórico de 2005 (pre-errata 2022): dice 'excepto esta carta' (no 'excepto Night Assailant'), por lo que si hubiera 2 copias distintas en cementerio/mano podían recuperarse entre sí. Es obligatorio y solo dispara al caer desde la mano.",
-      "pre_errata": {
-        "anio": 2022,
-        "como_juega": "Solo excluye a esa misma copia ('excepto esta carta').",
-        "impresion_moderna": "Excluye cualquier carta llamada 'Night Assailant'.",
-        "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/16226786.png"
+      "ojo": "Texto histórico de 2005 (pre-errata 2022): dice 'excepto esta carta' (no 'excepto Night Assailant'), por lo que si hubiera 2 copias distintas en cementerio/mano podían recuperarse entre sí. Es obligatorio y solo dispara al caer desde la mano."
     },
     "Ningirsu the World Chalice Warrior": {
       "id": "30194529",
@@ -5880,8 +5861,7 @@
         "como_juega": "En cualquier turno, sobre cualquier monstruo boca arriba (tuyo o rival), daño simultáneo a ambos.",
         "impresion_moderna": "Solo turno rival, solo monstruo rival con ATK ≤ sus LP, y vos recibís el daño primero.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/83555667.png"
+      }
     },
     "Road Warrior": {
       "id": "2322421",
@@ -6328,8 +6308,7 @@
         "como_juega": "Podés usar y activar el monstruo buscado en ese mismo turno sin restricciones.",
         "impresion_moderna": "No te deja activar cartas ni efectos con ese nombre por el resto del turno.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/26202165.png"
+      }
     },
     "Scapegoat": {
       "id": "73915051",
@@ -6453,8 +6432,7 @@
         "como_juega": "Vuelve a tu mano en cada Standby Phase sin desterrarse nunca.",
         "impresion_moderna": "Solo 1 vez por turno y destierra 1 Sinister Serpent en la siguiente End Phase del rival.",
         "scan_historico": true
-      },
-      "img_local": "assets/pre_errata/8131171.png"
+      }
     },
     "Sky Cavalry Centaurea": {
       "id": "36776089",
