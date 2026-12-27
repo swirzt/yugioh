@@ -71,6 +71,16 @@ function start(DATA){
   let artPref={};try{artPref=JSON.parse(localStorage.getItem('ygo-art')||'{}')}catch(e){}
   const saveArt=()=>{try{localStorage.setItem('ygo-art',JSON.stringify(artPref))}catch(e){}};
 
+  let proxyLang='es';try{const pl=localStorage.getItem('ygo-eras-proxy-lang');if(pl==='en'||pl==='es')proxyLang=pl}catch(e){}
+  const saveProxyLang=()=>{try{localStorage.setItem('ygo-eras-proxy-lang',proxyLang)}catch(e){}};
+
+  function proxyImg(cardName,lang){
+    const info=DATA.cartas[cardName];
+    const id=getArtId(cardName);
+    if(lang==='es'&&info&&info.img_es)return info.img_es;
+    return id?fullImg(id):'';
+  }
+
   function artList(cardName){
     const info=DATA.cartas[cardName];
     if(!info)return [];
@@ -252,9 +262,11 @@ function start(DATA){
   }
 
   function links(c,deckKey){
-    const hasEs=Boolean(DATA.cartas[c.n]);
+    const info=DATA.cartas[c.n];
+    const hasEs=Boolean(info);
     const fullId=hasEs?getArtId(c.n):'';
-    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}${fullId?`<a href="${fullImg(fullId)}" data-art-full="${esc(c.n)}" target="_blank" rel="noopener">Carta</a>`:''}<a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a></span>`;
+    const esUrl=info&&info.img_es;
+    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}${esUrl?`<a href="${esUrl}" target="_blank" rel="noopener">Carta ES</a>`:''}${fullId?`<a href="${fullImg(fullId)}" data-art-full="${esc(c.n)}" target="_blank" rel="noopener">Carta EN</a>`:''}<a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a></span>`;
   }
 
   function reuseBadge(cardName,currentEraId){
@@ -287,7 +299,8 @@ function start(DATA){
       <div class="cm-top">
         <div>
           <div class="eyebrow">${esc(info.tipo)}${deckCard?` · ${deckCard.q}× en ${esc(deck.name)}`:''}</div>
-          <h3>${esc(cardName)}</h3>
+          <h3>${esc(info.nombre_es||cardName)}</h3>
+          ${info.nombre_es&&info.nombre_es!==cardName?`<div class="mono" style="margin-top:2px">${esc(cardName)}</div>`:''}
         </div>
         <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
       </div>
@@ -311,7 +324,8 @@ function start(DATA){
         </div>
       </div>
       <div class="ccard-foot">
-        ${curId?`<a href="${fullImg(curId)}" data-art-full="${esc(cardName)}" target="_blank" rel="noopener">Ver carta completa</a> · `:''}
+        ${info.img_es?`<a href="${info.img_es}" target="_blank" rel="noopener">Ver carta oficial ES</a> · `:''}
+        ${curId?`<a href="${fullImg(curId)}" data-art-full="${esc(cardName)}" target="_blank" rel="noopener">Ver carta EN</a> · `:''}
         <a href="${wiki(cardName)}" target="_blank" rel="noopener">Yugipedia</a> ·
         <a href="${api(cardName)}" target="_blank" rel="noopener">API YGOPRODeck</a>
       </div>
@@ -350,9 +364,10 @@ function start(DATA){
       });
       const out=[];
       for(const c of filtered){
-        const id=getArtId(c.n);
-        if(!id)continue;
-        for(let i=0;i<c.q;i++)out.push({n:c.n,id});
+        const src=proxyImg(c.n,proxyLang);
+        const fallback=getArtId(c.n)?fullImg(getArtId(c.n)):'';
+        if(!src&&!fallback)continue;
+        for(let i=0;i<c.q;i++)out.push({n:c.n,src:src||fallback,fallback});
       }
       return out;
     };
@@ -361,7 +376,13 @@ function start(DATA){
       const list=getCards();
       const pages=Math.ceil(list.length/9);
       const hasExtra=entries.some(c=>c.part==='extra');
-      const preErrataNames=[...new Set(list.map(c=>c.n).filter(n=>DATA.cartas[n]&&DATA.cartas[n].pre_errata))];
+      const uniqInList=[...new Set(list.map(c=>c.n))];
+      const modernErrataNames=uniqInList.filter(n=>{
+        const pe=DATA.cartas[n]&&DATA.cartas[n].pre_errata;
+        if(!pe)return false;
+        return !(proxyLang==='es'&&pe.scan_es_historico);
+      });
+      const historicScanNames=proxyLang==='es'?uniqInList.filter(n=>DATA.cartas[n]&&DATA.cartas[n].pre_errata&&DATA.cartas[n].pre_errata.scan_es_historico):[];
       proxyModal.innerHTML=`<div class="cm-inner" style="--t:${color};--k:${color}">
         <div class="cm-top">
           <div>
@@ -369,6 +390,10 @@ function start(DATA){
             <h3>${esc(title)}</h3>
           </div>
           <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="proxy-opts">
+          <button type="button" class="proxy-opt" data-plang="es" aria-pressed="${proxyLang==='es'}">Español oficial (Wiki ES)</button>
+          <button type="button" class="proxy-opt" data-plang="en" aria-pressed="${proxyLang==='en'}">Inglés oficial (YGOPRODeck)</button>
         </div>
         ${deckKey?`<div class="proxy-opts">
           <button type="button" class="proxy-opt" data-pm="all" aria-pressed="${mode==='all'}">Todo el mazo</button>
@@ -380,32 +405,33 @@ function start(DATA){
           <span><b>${list.length}</b> cartas a imprimir</span>
           <span><b>${pages}</b> ${pages===1?'hoja A4':'hojas A4'} (3×3 por hoja)</span>
         </div>
-        ${preErrataNames.length?`<div class="cojo"><b>Ojo · Cartas pre-errata en esta tanda:</b> ${preErrataNames.map(n=>esc(n)).join(', ')}. La imagen de YGOPRODeck trae impresa la errata moderna, pero en esta etapa se juegan con su texto histórico (ver <b>Reglas de esta era</b> o <b>Texto ES</b>).</div>`:''}
+        ${historicScanNames.length?`<div class="flow-result"><b>Scans históricos pre-errata incluidos:</b> ${historicScanNames.map(n=>esc(DATA.cartas[n].nombre_es||n)).join(', ')} ya salen impresas con su texto original de la época.</div>`:''}
+        ${modernErrataNames.length?`<div class="cojo"><b>Ojo · Pre-errata solo en texto:</b> ${modernErrataNames.map(n=>esc(proxyLang==='es'?(DATA.cartas[n].nombre_es||n):n)).join(', ')}. El scan disponible trae la errata moderna, pero en esta etapa se juegan con su regla histórica (ver <b>Reglas de esta era</b>).</div>`:''}
         <p class="note">Al tocar <b>Imprimir / Guardar PDF</b>, elegí papel <b>A4</b>, escala <b>100%</b> (sin "ajustar a página") y márgenes mínimos para que queden del tamaño exacto de un folio Yu-Gi-Oh! (59 × 86 mm).</p>
-        ${list.length?`<div class="proxy-grid-mini">${list.map(c=>`<img src="${fullImg(c.id)}" alt="${esc(c.n)}" loading="lazy">`).join('')}</div>`:`<p class="note">No hay cartas en esta selección.</p>`}
+        ${list.length?`<div class="proxy-grid-mini">${list.map(c=>`<img src="${c.src}" alt="${esc(c.n)}" loading="lazy" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb)this.src=this.dataset.fb" data-fb="${c.fallback}">`).join('')}</div>`:`<p class="note">No hay cartas en esta selección.</p>`}
         <div class="band-actions">
-          <button type="button" class="btn btn-accent" id="do-print" ${list.length?'':'disabled'}>Imprimir / Guardar PDF (${list.length} cartas)</button>
+          <button type="button" class="btn btn-accent" id="do-print" ${list.length?'':'disabled'}>Imprimir / Guardar PDF (${list.length} cartas · ${proxyLang.toUpperCase()})</button>
           <button type="button" class="btn" id="cancel-print">Cerrar</button>
         </div>
       </div>`;
 
       proxyModal.querySelector('.cm-close').onclick=()=>proxyModal.close();
       proxyModal.querySelector('#cancel-print').onclick=()=>proxyModal.close();
+      proxyModal.querySelectorAll('[data-plang]').forEach(b=>b.onclick=()=>{proxyLang=b.dataset.plang;saveProxyLang();draw()});
       proxyModal.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>{mode=b.dataset.pm;draw()});
       const printBtn=proxyModal.querySelector('#do-print');
       if(printBtn){
         printBtn.onclick=async ()=>{
           printBtn.disabled=true;
           printBtn.textContent='Cargando imágenes en alta resolución...';
-          // Construye páginas de 9 cartas en printArea
           let html='';
           for(let i=0;i<list.length;i+=9){
             const slice=list.slice(i,i+9);
-            html+='<div class="print-page">'+slice.map(c=>`<div class="print-card"><img src="${fullImg(c.id)}" alt="${esc(c.n)}"></div>`).join('')+'</div>';
+            html+='<div class="print-page">'+slice.map(c=>`<div class="print-card"><img src="${c.src}" alt="${esc(c.n)}" data-fb="${c.fallback}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb)this.src=this.dataset.fb"></div>`).join('')+'</div>';
           }
           printArea.innerHTML=html;
           const imgs=[...printArea.querySelectorAll('img')];
-          await Promise.all(imgs.map(im=>im.complete?Promise.resolve():new Promise(res=>{im.onload=res;im.onerror=res;setTimeout(res,10000)})));
+          await Promise.all(imgs.map(im=>im.complete?Promise.resolve():new Promise(res=>{im.onload=res;im.onerror=res;setTimeout(res,12000)})));
           proxyModal.close();
           window.print();
         };
@@ -850,7 +876,7 @@ function start(DATA){
         if(f==='extra'&&c.part!=='extra')return false;
         if(f==='ojo'&&!info.ojo)return false;
         if(s){
-          const hay=norm([c.n,info.tipo,info.raza||'',info.atr||'',info.efecto,info.ojo||'',cardTip(c.n,k)].join(' '));
+          const hay=norm([c.n,info.nombre_es||'',info.tipo,info.raza||'',info.atr||'',info.efecto,info.ojo||'',cardTip(c.n,k)].join(' '));
           if(!hay.includes(s))return false;
         }
         return true;
@@ -867,7 +893,7 @@ function start(DATA){
             </div>
             <div class="ccard-meta">
               <div class="ccard-head">
-                <div class="ccard-name">${esc(c.n)}</div>
+                <div class="ccard-name">${esc(info.nombre_es||c.n)}${info.nombre_es&&info.nombre_es!==c.n?` <span class="mono" style="font-weight:400">(${esc(c.n)})</span>`:''}</div>
                 <span class="ccard-qty">${c.q}×${c.part==='extra'?' · Extra':''}</span>
               </div>
               ${cardStatsLine(info)}
@@ -1049,7 +1075,8 @@ function start(DATA){
               <tr><th>Carta</th><th>Así se juega en ${esc(era.anio)}</th><th>Qué dice el proxy moderno (ignorar)</th></tr>
               ${eraPreErrata.map(n=>{
                 const pe=DATA.cartas[n].pre_errata;
-                return `<tr><td>${cardChip(n,'')}</td><td><b>${esc(pe.como_juega)}</b></td><td style="color:var(--muted)">Errata ${pe.anio}: ${esc(pe.impresion_moderna)}</td></tr>`;
+                const badge=pe.scan_es_historico?`<br><span class="reuse-tag">✓ El proxy ES ya sale con el scan pre-errata</span>`:`<br><span class="pre-errata-tag">El scan impreso trae texto moderno (ignorar)</span>`;
+                return `<tr><td>${cardChip(n,'')}</td><td><b>${esc(pe.como_juega)}</b>${badge}</td><td style="color:var(--muted)">Errata ${pe.anio}: ${esc(pe.impresion_moderna)}</td></tr>`;
               }).join('')}
             </table>
           </div>
@@ -1128,8 +1155,8 @@ function start(DATA){
             <div class="row-art">
               ${thumbHtml(c.n,k,'mini-art')}
               <label for="${id}">
-                <div class="nm">${esc(c.n)}${info&&info.pre_errata?` <span class="pre-errata-tag">Pre-errata ${esc(era.anio.split(' ').pop())}</span>`:''}</div>
-                <div class="pr"><span class="stock">${esc(brief)}</span>${reuseBadge(c.n,d.era)}</div>
+                <div class="nm">${esc(info&&info.nombre_es?info.nombre_es:c.n)}${info&&info.pre_errata?` <span class="pre-errata-tag">Pre-errata ${esc(era.anio.split(' ').pop())}</span>`:''}</div>
+                <div class="pr"><span class="stock">${esc(info&&info.nombre_es&&info.nombre_es!==c.n?c.n+' · ':'')}${esc(brief)}</span>${reuseBadge(c.n,d.era)}</div>
               </label>
             </div>
             ${links(c,k)}
@@ -1253,7 +1280,7 @@ function start(DATA){
         if(staplesState.era!=='all'&&!u.eras.has(staplesState.era))return false;
         if(staplesState.frame!=='all'&&(!info||info.frame!==staplesState.frame))return false;
         if(s){
-          const hay=norm([n,info?info.tipo:'',info?info.efecto:''].join(' '));
+          const hay=norm([n,info?info.nombre_es||'':'',info?info.tipo:'',info?info.efecto:''].join(' '));
           if(!hay.includes(s))return false;
         }
         return true;
@@ -1267,7 +1294,7 @@ function start(DATA){
           <div class="row-art">
             ${thumbHtml(n,'','mini-art')}
             <div>
-              <div class="nm">${esc(n)}</div>
+              <div class="nm">${esc(info&&info.nombre_es?info.nombre_es:n)}${info&&info.nombre_es&&info.nombre_es!==n?` <span class="mono" style="font-weight:400">(${esc(n)})</span>`:''}</div>
               <div class="pr"><span class="stock">${esc(info?info.tipo:'')} · Máx. ${u.maxQ}× por mazo · ${u.eras.size} ${u.eras.size===1?'etapa':'etapas'}</span></div>
             </div>
           </div>

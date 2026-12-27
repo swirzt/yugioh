@@ -66,7 +66,7 @@ def main():
         info = cartas.get(n)
         if not info:
             continue
-        for req in ("id", "frame", "tipo", "efecto", "roles"):
+        for req in ("id", "frame", "tipo", "efecto", "roles", "nombre_es", "img_es"):
             if not info.get(req):
                 errores.append(f"Carta '{n}': falta campo '{req}'")
         bad_roles = set(info.get("roles", [])) - valid_roles
