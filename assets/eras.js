@@ -71,41 +71,10 @@ function start(DATA){
   let artPref={};try{artPref=JSON.parse(localStorage.getItem('ygo-art')||'{}')}catch(e){}
   const saveArt=()=>{try{localStorage.setItem('ygo-art',JSON.stringify(artPref))}catch(e){}};
 
-  let proxyLang='es';try{const pl=localStorage.getItem('ygo-eras-proxy-lang');if(pl==='en'||pl==='es')proxyLang=pl}catch(e){}
-  const saveProxyLang=()=>{try{localStorage.setItem('ygo-eras-proxy-lang',proxyLang)}catch(e){}};
-
-  // Preferencias de revisión ES por carta y marcas de "se lee mal" para revisar scans
-  let scanPref={};try{scanPref=JSON.parse(localStorage.getItem('ygo-eras-scan-pref')||'{}')}catch(e){}
-  const saveScanPref=()=>{try{localStorage.setItem('ygo-eras-scan-pref',JSON.stringify(scanPref))}catch(e){}};
-
-  let badScans={};try{badScans=JSON.parse(localStorage.getItem('ygo-eras-bad-scans')||'{}')}catch(e){}
-  const saveBadScans=()=>{try{localStorage.setItem('ygo-eras-bad-scans',JSON.stringify(badScans))}catch(e){}};
-
-  function esScanList(cardName){
+  function proxyImg(cardName){
     const info=DATA.cartas[cardName];
-    if(!info)return [];
-    if(Array.isArray(info.imgs_es)&&info.imgs_es.length)return info.imgs_es;
-    return info.img_es?[{u:info.img_es,y:'',w:0,h:0}]:[];
-  }
-  function esScanIndex(cardName){
-    const list=esScanList(cardName);
-    if(!list.length)return 0;
-    const saved=scanPref[cardName];
-    if(!saved)return 0;
-    const idx=list.findIndex(x=>x.u===saved);
-    return idx>=0?idx:0;
-  }
-  function getEsScan(cardName){
-    const list=esScanList(cardName);
-    if(!list.length)return null;
-    return list[esScanIndex(cardName)];
-  }
-  function proxyImg(cardName,lang){
+    if(info&&info.img_local)return info.img_local;
     const id=getArtId(cardName);
-    if(lang==='es'){
-      const sc=getEsScan(cardName);
-      if(sc&&sc.u)return sc.u;
-    }
     return id?fullImg(id):'';
   }
 
@@ -180,13 +149,12 @@ function start(DATA){
   const rivalSel={};
   const cardFilterState={q:'',f:'all'};
   const staplesState={q:'',era:'all',frame:'all',onlyShared:true};
-  const reviewState={q:'',era:'E1',filter:'all',size:'normal'};
 
   try{
     const se=localStorage.getItem('ygo-eras-era');
     if(se&&DATA.erasById[se])eraId=se;
     const st=localStorage.getItem('ygo-eras-tab');
-    if(st&&(st==='guia'||st==='reglas'||st==='staples'||st==='revisar'||DATA.decks[st]))tab=st;
+    if(st&&(st==='guia'||st==='reglas'||st==='staples'||DATA.decks[st]))tab=st;
     const sg=localStorage.getItem('ygo-eras-guide-deck');
     if(sg&&DATA.decks[sg]&&DATA.decks[sg].era===eraId)guideDeck=sg;
     const ss=localStorage.getItem('ygo-eras-guide-sub');
@@ -217,14 +185,12 @@ function start(DATA){
       return;
     }
     if(h==='#staples'){tab='staples';return}
-    if(h==='#revisar'){tab='revisar';return}
   }
   applyHash();
 
   function syncHash(){
     let next='#'+eraId;
     if(tab==='staples')next='#staples';
-    else if(tab==='revisar')next='#revisar';
     else if(tab==='reglas')next='#'+eraId+'-reglas';
     else if(tab==='guia')next=guideDeck?'#guia-'+guideDeck:'#'+eraId+'-guia';
     else if(DATA.decks[tab])next='#'+tab;
@@ -295,9 +261,8 @@ function start(DATA){
   function links(c,deckKey){
     const info=DATA.cartas[c.n];
     const hasEs=Boolean(info);
-    const fullId=hasEs?getArtId(c.n):'';
-    const esUrl=info&&info.img_es;
-    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}${esUrl?`<a href="${esUrl}" target="_blank" rel="noopener">Carta ES</a>`:''}${fullId?`<a href="${fullImg(fullId)}" data-art-full="${esc(c.n)}" target="_blank" rel="noopener">Carta EN</a>`:''}<a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a></span>`;
+    const cardUrl=hasEs?proxyImg(c.n):'';
+    return `<span class="links">${hasEs?`<button type="button" class="link-es" data-card="${esc(c.n)}" data-deck="${esc(deckKey||'')}">Texto ES</button>`:''}${cardUrl?`<a href="${cardUrl}" ${info&&!info.img_local?`data-art-full="${esc(c.n)}"`:''} target="_blank" rel="noopener">Carta</a>`:''}<a href="${wiki(c.n)}" target="_blank" rel="noopener">Wiki</a></span>`;
   }
 
   function reuseBadge(cardName,currentEraId){
@@ -330,8 +295,7 @@ function start(DATA){
       <div class="cm-top">
         <div>
           <div class="eyebrow">${esc(info.tipo)}${deckCard?` · ${deckCard.q}× en ${esc(deck.name)}`:''}</div>
-          <h3>${esc(info.nombre_es||cardName)}</h3>
-          ${info.nombre_es&&info.nombre_es!==cardName?`<div class="mono" style="margin-top:2px">${esc(cardName)}</div>`:''}
+          <h3>${esc(cardName)}</h3>
         </div>
         <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
       </div>
@@ -355,8 +319,7 @@ function start(DATA){
         </div>
       </div>
       <div class="ccard-foot">
-        ${info.img_es?`<a href="${info.img_es}" target="_blank" rel="noopener">Ver carta oficial ES</a> · `:''}
-        ${curId?`<a href="${fullImg(curId)}" data-art-full="${esc(cardName)}" target="_blank" rel="noopener">Ver carta EN</a> · `:''}
+        ${proxyImg(cardName)?`<a href="${proxyImg(cardName)}" ${!info.img_local?`data-art-full="${esc(cardName)}"`:''} target="_blank" rel="noopener">${info.img_local?'Ver scan pre-errata':'Ver carta completa'}</a> · `:''}
         <a href="${wiki(cardName)}" target="_blank" rel="noopener">Yugipedia</a> ·
         <a href="${api(cardName)}" target="_blank" rel="noopener">API YGOPRODeck</a>
       </div>
@@ -395,10 +358,9 @@ function start(DATA){
       });
       const out=[];
       for(const c of filtered){
-        const src=proxyImg(c.n,proxyLang);
-        const fallback=getArtId(c.n)?fullImg(getArtId(c.n)):'';
-        if(!src&&!fallback)continue;
-        for(let i=0;i<c.q;i++)out.push({n:c.n,src:src||fallback,fallback});
+        const src=proxyImg(c.n);
+        if(!src)continue;
+        for(let i=0;i<c.q;i++)out.push({n:c.n,src});
       }
       return out;
     };
@@ -407,13 +369,7 @@ function start(DATA){
       const list=getCards();
       const pages=Math.ceil(list.length/9);
       const hasExtra=entries.some(c=>c.part==='extra');
-      const uniqInList=[...new Set(list.map(c=>c.n))];
-      const modernErrataNames=uniqInList.filter(n=>{
-        const pe=DATA.cartas[n]&&DATA.cartas[n].pre_errata;
-        if(!pe)return false;
-        return !(proxyLang==='es'&&pe.scan_es_historico);
-      });
-      const historicScanNames=proxyLang==='es'?uniqInList.filter(n=>DATA.cartas[n]&&DATA.cartas[n].pre_errata&&DATA.cartas[n].pre_errata.scan_es_historico):[];
+      const historicScanNames=[...new Set(list.map(c=>c.n))].filter(n=>DATA.cartas[n]&&DATA.cartas[n].img_local);
       proxyModal.innerHTML=`<div class="cm-inner" style="--t:${color};--k:${color}">
         <div class="cm-top">
           <div>
@@ -421,10 +377,6 @@ function start(DATA){
             <h3>${esc(title)}</h3>
           </div>
           <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
-        </div>
-        <div class="proxy-opts">
-          <button type="button" class="proxy-opt" data-plang="es" aria-pressed="${proxyLang==='es'}">Español oficial (Wiki ES)</button>
-          <button type="button" class="proxy-opt" data-plang="en" aria-pressed="${proxyLang==='en'}">Inglés oficial (YGOPRODeck)</button>
         </div>
         ${deckKey?`<div class="proxy-opts">
           <button type="button" class="proxy-opt" data-pm="all" aria-pressed="${mode==='all'}">Todo el mazo</button>
@@ -436,19 +388,17 @@ function start(DATA){
           <span><b>${list.length}</b> cartas a imprimir</span>
           <span><b>${pages}</b> ${pages===1?'hoja A4':'hojas A4'} (3×3 por hoja)</span>
         </div>
-        ${historicScanNames.length?`<div class="flow-result"><b>Scans históricos pre-errata incluidos:</b> ${historicScanNames.map(n=>esc(DATA.cartas[n].nombre_es||n)).join(', ')} ya salen impresas con su texto original de la época.</div>`:''}
-        ${modernErrataNames.length?`<div class="cojo"><b>Ojo · Pre-errata solo en texto:</b> ${modernErrataNames.map(n=>esc(proxyLang==='es'?(DATA.cartas[n].nombre_es||n):n)).join(', ')}. El scan disponible trae la errata moderna, pero en esta etapa se juegan con su regla histórica (ver <b>Reglas de esta era</b>).</div>`:''}
+        ${historicScanNames.length?`<div class="flow-result"><b>Scans históricos pre-errata incluidos:</b> ${historicScanNames.map(n=>esc(n)).join(', ')} ya salen impresas con su texto original oficial de la época.</div>`:''}
         <p class="note">Al tocar <b>Imprimir / Guardar PDF</b>, elegí papel <b>A4</b>, escala <b>100%</b> (sin "ajustar a página") y márgenes mínimos para que queden del tamaño exacto de un folio Yu-Gi-Oh! (59 × 86 mm).</p>
-        ${list.length?`<div class="proxy-grid-mini">${list.map(c=>`<img src="${c.src}" alt="${esc(c.n)}" loading="lazy" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb)this.src=this.dataset.fb" data-fb="${c.fallback}">`).join('')}</div>`:`<p class="note">No hay cartas en esta selección.</p>`}
+        ${list.length?`<div class="proxy-grid-mini">${list.map(c=>`<img src="${c.src}" alt="${esc(c.n)}" loading="lazy">`).join('')}</div>`:`<p class="note">No hay cartas en esta selección.</p>`}
         <div class="band-actions">
-          <button type="button" class="btn btn-accent" id="do-print" ${list.length?'':'disabled'}>Imprimir / Guardar PDF (${list.length} cartas · ${proxyLang.toUpperCase()})</button>
+          <button type="button" class="btn btn-accent" id="do-print" ${list.length?'':'disabled'}>Imprimir / Guardar PDF (${list.length} cartas)</button>
           <button type="button" class="btn" id="cancel-print">Cerrar</button>
         </div>
       </div>`;
 
       proxyModal.querySelector('.cm-close').onclick=()=>proxyModal.close();
       proxyModal.querySelector('#cancel-print').onclick=()=>proxyModal.close();
-      proxyModal.querySelectorAll('[data-plang]').forEach(b=>b.onclick=()=>{proxyLang=b.dataset.plang;saveProxyLang();draw()});
       proxyModal.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>{mode=b.dataset.pm;draw()});
       const printBtn=proxyModal.querySelector('#do-print');
       if(printBtn){
@@ -458,7 +408,7 @@ function start(DATA){
           let html='';
           for(let i=0;i<list.length;i+=9){
             const slice=list.slice(i,i+9);
-            html+='<div class="print-page">'+slice.map(c=>`<div class="print-card"><img src="${c.src}" alt="${esc(c.n)}" data-fb="${c.fallback}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb)this.src=this.dataset.fb"></div>`).join('')+'</div>';
+            html+='<div class="print-page">'+slice.map(c=>`<div class="print-card"><img src="${c.src}" alt="${esc(c.n)}"></div>`).join('')+'</div>';
           }
           printArea.innerHTML=html;
           const imgs=[...printArea.querySelectorAll('img')];
@@ -491,18 +441,12 @@ function start(DATA){
   function renderEraBar(){
     const bar=document.getElementById('era-bar');
     bar.innerHTML=DATA.eras.map(e=>`
-      <button type="button" class="era-pill" style="--ek:${e.color}" data-era="${e.id}" aria-current="${e.id===eraId&&tab!=='staples'&&tab!=='revisar'}">
+      <button type="button" class="era-pill" style="--ek:${e.color}" data-era="${e.id}" aria-current="${e.id===eraId&&tab!=='staples'}">
         <b>${esc(e.corto)}</b>
         <span>${esc(e.master_rule.replace(' (pre-MR1)','').replace(' (Revisión 2020)',''))}</span>
       </button>`).join('');
     bar.querySelectorAll('[data-era]').forEach(b=>b.onclick=()=>{
       eraId=b.dataset.era;
-      if(tab==='revisar'){
-        reviewState.era=eraId;
-        syncHash();
-        render();
-        return;
-      }
       if(DATA.decks[tab]&&DATA.decks[tab].era!==eraId){
         tab=DATA.erasById[eraId].mazos[0];
       }else if(tab==='staples'){
@@ -519,7 +463,6 @@ function start(DATA){
     const era=DATA.erasById[eraId];
     const t=document.getElementById('tabs');
     const eraDecks=era.mazos;
-    const badCnt=Object.keys(badScans).length;
     t.innerHTML=
       `<span class="tlabel">${esc(era.nombre)} · ${esc(era.master_rule)}</span>`+
       `<button class="tab tab-guide" role="tab" style="--k:${era.color}" aria-selected="${tab==='guia'}" data-k="guia"><span class="dot"></span>Guía de juego</button>`+
@@ -528,8 +471,7 @@ function start(DATA){
         const d=DATA.decks[k];
         return `<button class="tab" role="tab" style="--k:${deckColor(k)}" aria-selected="${tab===k}" data-k="${k}"><span class="dot"></span>${esc(d.name)}</button>`;
       }).join('')+
-      `<button class="tab" role="tab" style="--k:var(--muted)" aria-selected="${tab==='staples'}" data-k="staples"><span class="dot"></span>Buscador y staples</button>`+
-      `<button class="tab tab-review" role="tab" style="--k:var(--warn)" aria-selected="${tab==='revisar'}" data-k="revisar"><span class="dot"></span>Revisar scans ES${badCnt?` (${badCnt})`:''}</button>`;
+      `<button class="tab" role="tab" style="--k:var(--muted)" aria-selected="${tab==='staples'}" data-k="staples"><span class="dot"></span>Buscador y staples repetidas</button>`;
 
     t.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
       const next=b.dataset.k;
@@ -915,7 +857,7 @@ function start(DATA){
         if(f==='extra'&&c.part!=='extra')return false;
         if(f==='ojo'&&!info.ojo)return false;
         if(s){
-          const hay=norm([c.n,info.nombre_es||'',info.tipo,info.raza||'',info.atr||'',info.efecto,info.ojo||'',cardTip(c.n,k)].join(' '));
+          const hay=norm([c.n,info.tipo,info.raza||'',info.atr||'',info.efecto,info.ojo||'',cardTip(c.n,k)].join(' '));
           if(!hay.includes(s))return false;
         }
         return true;
@@ -932,7 +874,7 @@ function start(DATA){
             </div>
             <div class="ccard-meta">
               <div class="ccard-head">
-                <div class="ccard-name">${esc(info.nombre_es||c.n)}${info.nombre_es&&info.nombre_es!==c.n?` <span class="mono" style="font-weight:400">(${esc(c.n)})</span>`:''}</div>
+                <div class="ccard-name">${esc(c.n)}</div>
                 <span class="ccard-qty">${c.q}×${c.part==='extra'?' · Extra':''}</span>
               </div>
               ${cardStatsLine(info)}
@@ -1108,14 +1050,13 @@ function start(DATA){
 
         ${eraPreErrata.length?`<section class="gsec">
           <h3>Cartas con texto pre-errata en esta etapa (${eraPreErrata.length})</h3>
-          <p class="note">En esta época se juega con el texto histórico vigente en ${esc(era.anio)}, <b>no</b> con las erratas posteriores que Konami sacó años después (aunque la imagen del proxy de YGOPRODeck muestre la impresión moderna):</p>
+          <p class="note">En esta época se juega con el texto histórico vigente en ${esc(era.anio)} (y <b>todas estas cartas ya usan su scan oficial pre-errata</b> al imprimir proxies, así que el texto impreso coincide 100% con la regla):</p>
           <div class="tbl">
             <table class="rtbl">
-              <tr><th>Carta</th><th>Así se juega en ${esc(era.anio)}</th><th>Qué dice el proxy moderno (ignorar)</th></tr>
+              <tr><th>Carta</th><th>Así se juega en ${esc(era.anio)} (impreso en el proxy)</th><th>Errata posterior (no aplica)</th></tr>
               ${eraPreErrata.map(n=>{
                 const pe=DATA.cartas[n].pre_errata;
-                const badge=pe.scan_es_historico?`<br><span class="reuse-tag">✓ El proxy ES ya sale con el scan pre-errata</span>`:`<br><span class="pre-errata-tag">El scan impreso trae texto moderno (ignorar)</span>`;
-                return `<tr><td>${cardChip(n,'')}</td><td><b>${esc(pe.como_juega)}</b>${badge}</td><td style="color:var(--muted)">Errata ${pe.anio}: ${esc(pe.impresion_moderna)}</td></tr>`;
+                return `<tr><td>${cardChip(n,'')}</td><td><b>${esc(pe.como_juega)}</b><br><span class="reuse-tag">✓ Proxy incluye scan histórico original</span></td><td style="color:var(--muted)">Errata ${pe.anio}: ${esc(pe.impresion_moderna)}</td></tr>`;
               }).join('')}
             </table>
           </div>
@@ -1194,8 +1135,8 @@ function start(DATA){
             <div class="row-art">
               ${thumbHtml(c.n,k,'mini-art')}
               <label for="${id}">
-                <div class="nm">${esc(info&&info.nombre_es?info.nombre_es:c.n)}${info&&info.pre_errata?` <span class="pre-errata-tag">Pre-errata ${esc(era.anio.split(' ').pop())}</span>`:''}</div>
-                <div class="pr"><span class="stock">${esc(info&&info.nombre_es&&info.nombre_es!==c.n?c.n+' · ':'')}${esc(brief)}</span>${reuseBadge(c.n,d.era)}</div>
+                <div class="nm">${esc(c.n)}${info&&info.pre_errata?` <span class="pre-errata-tag">Pre-errata ${esc(era.anio.split(' ').pop())}</span>`:''}</div>
+                <div class="pr"><span class="stock">${esc(brief)}</span>${reuseBadge(c.n,d.era)}</div>
               </label>
             </div>
             ${links(c,k)}
@@ -1319,7 +1260,7 @@ function start(DATA){
         if(staplesState.era!=='all'&&!u.eras.has(staplesState.era))return false;
         if(staplesState.frame!=='all'&&(!info||info.frame!==staplesState.frame))return false;
         if(s){
-          const hay=norm([n,info?info.nombre_es||'':'',info?info.tipo:'',info?info.efecto:''].join(' '));
+          const hay=norm([n,info?info.tipo:'',info?info.efecto:''].join(' '));
           if(!hay.includes(s))return false;
         }
         return true;
@@ -1333,7 +1274,7 @@ function start(DATA){
           <div class="row-art">
             ${thumbHtml(n,'','mini-art')}
             <div>
-              <div class="nm">${esc(info&&info.nombre_es?info.nombre_es:n)}${info&&info.nombre_es&&info.nombre_es!==n?` <span class="mono" style="font-weight:400">(${esc(n)})</span>`:''}</div>
+              <div class="nm">${esc(n)}</div>
               <div class="pr"><span class="stock">${esc(info?info.tipo:'')} · Máx. ${u.maxQ}× por mazo · ${u.eras.size} ${u.eras.size===1?'etapa':'etapas'}</span></div>
             </div>
           </div>
@@ -1354,209 +1295,12 @@ function start(DATA){
     draw();
   }
 
-  // ===== Vista: Revisar scans ES (QA visual antes de generar el PDF 310x460) =====
-  function openScanZoom(cardName){
-    if(!modal)return;
-    const info=DATA.cartas[cardName];
-    const list=esScanList(cardName);
-    const idx=esScanIndex(cardName);
-    const cur=list[idx];
-    const enUrl=getArtId(cardName)?fullImg(getArtId(cardName)):'';
-    modal.innerHTML=`<div class="cm-inner" style="--t:var(--${info?info.frame:'a'})">
-      <div class="cm-top">
-        <div>
-          <div class="eyebrow">Inspección de scan · ${esc(cardName)}</div>
-          <h3>${esc((info&&info.nombre_es)||cardName)}</h3>
-        </div>
-        <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
-      </div>
-      <div class="zoom-pair">
-        <div class="zoom-col">
-          <div class="zoom-lbl">Scan ES actual (${idx+1}/${list.length}${cur&&cur.y?' · '+cur.y:''}${cur&&cur.w?' · '+cur.w+'×'+cur.h:''})</div>
-          ${cur?`<img class="zoom-img" src="${cur.u}" alt="${esc(cardName)}">`:''}
-        </div>
-        ${enUrl?`<div class="zoom-col">
-          <div class="zoom-lbl">Referencia EN (YGOPRODeck)</div>
-          <img class="zoom-img" src="${enUrl}" alt="${esc(cardName)} EN">
-        </div>`:''}
-      </div>
-      <div class="band-actions">
-        ${list.length>1?`<button type="button" class="btn" id="zm-prev">← Edición anterior</button><button type="button" class="btn" id="zm-next">Siguiente edición →</button>`:''}
-        <button type="button" class="btn ${badScans[cardName]?'btn-warn-on':''}" id="zm-bad">${badScans[cardName]?'✓ Marcada: se lee mal':'⚑ Marcar: se lee mal'}</button>
-        <button type="button" class="btn" id="zm-close">Cerrar</button>
-      </div>
-    </div>`;
-    modal.querySelector('.cm-close').onclick=()=>modal.close();
-    modal.querySelector('#zm-close').onclick=()=>modal.close();
-    const stepRev=d=>{
-      const nIdx=(esScanIndex(cardName)+d+list.length)%list.length;
-      if(nIdx===0)delete scanPref[cardName];else scanPref[cardName]=list[nIdx].u;
-      saveScanPref();
-      openScanZoom(cardName);
-      if(tab==='revisar')renderReview();
-    };
-    const zp=modal.querySelector('#zm-prev'),zn=modal.querySelector('#zm-next');
-    if(zp)zp.onclick=()=>stepRev(-1);
-    if(zn)zn.onclick=()=>stepRev(1);
-    modal.querySelector('#zm-bad').onclick=()=>{
-      if(badScans[cardName])delete badScans[cardName];else badScans[cardName]=1;
-      saveBadScans();
-      openScanZoom(cardName);
-      if(tab==='revisar'){renderTabs();renderReview()}
-    };
-    if(typeof modal.showModal==='function'){if(!modal.open)modal.showModal()}else modal.setAttribute('open','');
-  }
-
-  function renderReview(){
-    const v=document.getElementById('view');
-    v.style.setProperty('--k','var(--warn)');
-    const allNames=Object.keys(USAGE).sort((a,b)=>{
-      const ea=Math.min(...[...USAGE[a].eras].map(x=>DATA.erasById[x].orden));
-      const eb=Math.min(...[...USAGE[b].eras].map(x=>DATA.erasById[x].orden));
-      return (ea-eb)||a.localeCompare(b);
-    });
-    const badCount=Object.keys(badScans).length;
-    const changedCount=Object.keys(scanPref).length;
-
-    v.innerHTML=`
-      <div class="band">
-        <div>
-          <div class="eyebrow">Control de calidad visual · 431 cartas únicas</div>
-          <h2>Revisar scans ES antes del PDF</h2>
-          <p class="lede">Revisá los scans por etapa. Si una carta tiene foil brillante o marca de agua, tocá <b>⇄ Otra edición</b> para probar scans anteriores de la misma Wiki ES; si ninguna se lee bien, tocala con <b>⚑ Se lee mal</b> y al final tocá <b>Copiar reporte</b> para pasármelo.</p>
-        </div>
-        <div class="band-actions">
-          <button type="button" class="btn btn-accent" id="rev-copy">Copiar reporte (${badCount} mal · ${changedCount} cambiadas)</button>
-          <span class="copied" id="rev-copied" hidden>¡Reporte copiado!</span>
-        </div>
-      </div>
-      <div class="cpanel">
-        <div class="search">
-          <input id="rq" type="search" value="${esc(reviewState.q)}" placeholder="Buscar por nombre en español o inglés..." aria-label="Buscar carta para revisar">
-          <select id="rera" aria-label="Filtrar por etapa">
-            <option value="all" ${reviewState.era==='all'?'selected':''}>Todas las etapas (431)</option>
-            ${DATA.eras.map(e=>{
-              const cnt=allNames.filter(n=>USAGE[n].eras.has(e.id)).length;
-              return `<option value="${e.id}" ${reviewState.era===e.id?'selected':''}>${esc(e.corto)} (${cnt} cartas)</option>`;
-            }).join('')}
-          </select>
-          <select id="rfilt" aria-label="Filtrar por estado">
-            <option value="all" ${reviewState.filter==='all'?'selected':''}>Todas</option>
-            <option value="bad" ${reviewState.filter==='bad'?'selected':''}>Marcadas: se lee mal (${badCount})</option>
-            <option value="multi" ${reviewState.filter==='multi'?'selected':''}>Con varias ediciones</option>
-            <option value="changed" ${reviewState.filter==='changed'?'selected':''}>Editadas por vos (${changedCount})</option>
-          </select>
-          <button type="button" class="btn" id="rsize">${reviewState.size==='large'?'Vista normal':'Vista grande'}</button>
-        </div>
-        <div class="toolbar">
-          <span class="progress" id="rcnt"></span>
-          <span class="grow"></span>
-          ${badCount?`<button type="button" class="btn" id="rclear-bad">Desmarcar las ${badCount} malas</button>`:''}
-        </div>
-        <textarea id="rev-fallback" readonly hidden style="width:100%;height:140px;font-family:var(--mono);font-size:12px"></textarea>
-        <div class="rev-grid${reviewState.size==='large'?' large':''}" id="rgrid"></div>
-      </div>`;
-
-    const rq=document.getElementById('rq'),rera=document.getElementById('rera'),rfilt=document.getElementById('rfilt');
-    const grid=document.getElementById('rgrid'),cnt=document.getElementById('rcnt');
-
-    const draw=()=>{
-      const s=norm(reviewState.q.trim());
-      const list=allNames.filter(n=>{
-        const u=USAGE[n],info=DATA.cartas[n];
-        if(reviewState.era!=='all'&&!u.eras.has(reviewState.era))return false;
-        if(reviewState.filter==='bad'&&!badScans[n])return false;
-        if(reviewState.filter==='multi'&&esScanList(n).length<2)return false;
-        if(reviewState.filter==='changed'&&!scanPref[n])return false;
-        if(s){
-          const hay=norm([n,info?info.nombre_es||'':''].join(' '));
-          if(!hay.includes(s))return false;
-        }
-        return true;
-      });
-      cnt.textContent=`Mostrando ${list.length} cartas · Tocá cualquier carta para ampliarla junto a la versión en inglés`;
-      grid.innerHTML=list.map(n=>{
-        const info=DATA.cartas[n];
-        const revs=esScanList(n);
-        const idx=esScanIndex(n);
-        const cur=revs[idx];
-        const isBad=Boolean(badScans[n]);
-        const isChg=Boolean(scanPref[n]);
-        const erasLbl=[...USAGE[n].eras].sort().join(', ');
-        return `<article class="rev-card${isBad?' is-bad':''}${isChg?' is-chg':''}">
-          <button type="button" class="rev-img-btn" data-zoom="${esc(n)}" title="Ampliar y comparar con EN">
-            <img src="${cur?cur.u:''}" alt="${esc(n)}" loading="lazy">
-          </button>
-          <div class="rev-meta">
-            <div class="rev-name">${esc((info&&info.nombre_es)||n)}</div>
-            <div class="rev-sub">${esc(n)} · ${esc(erasLbl)}${cur&&cur.y?' · '+cur.y:''}${cur&&cur.w?' · '+cur.w+'×'+cur.h:''}</div>
-          </div>
-          <div class="rev-actions">
-            ${revs.length>1?`<button type="button" class="btn btn-sm" data-rnext="${esc(n)}">⇄ ${idx+1}/${revs.length}</button>`:`<span class="mono">1 edición</span>`}
-            <button type="button" class="btn btn-sm${isBad?' btn-warn-on':''}" data-rbad="${esc(n)}">${isBad?'✓ Mal':'⚑ Se lee mal'}</button>
-          </div>
-        </article>`;
-      }).join('');
-
-      grid.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>openScanZoom(b.dataset.zoom));
-      grid.querySelectorAll('[data-rnext]').forEach(b=>b.onclick=()=>{
-        const n=b.dataset.rnext,revs=esScanList(n);
-        if(revs.length<2)return;
-        const nextIdx=(esScanIndex(n)+1)%revs.length;
-        if(nextIdx===0)delete scanPref[n];else scanPref[n]=revs[nextIdx].u;
-        saveScanPref();
-        // Actualiza solo esta tarjeta sin perder el scroll!
-        const card=b.closest('.rev-card');
-        const cur=revs[nextIdx];
-        card.classList.toggle('is-chg',Boolean(scanPref[n]));
-        card.querySelector('img').src=cur.u;
-        b.textContent=`⇄ ${nextIdx+1}/${revs.length}`;
-        const sub=card.querySelector('.rev-sub');
-        sub.textContent=`${n} · ${[...USAGE[n].eras].sort().join(', ')}${cur.y?' · '+cur.y:''}${cur.w?' · '+cur.w+'×'+cur.h:''}`;
-        document.getElementById('rev-copy').textContent=`Copiar reporte (${Object.keys(badScans).length} mal · ${Object.keys(scanPref).length} cambiadas)`;
-      });
-      grid.querySelectorAll('[data-rbad]').forEach(b=>b.onclick=()=>{
-        const n=b.dataset.rbad;
-        if(badScans[n])delete badScans[n];else badScans[n]=1;
-        saveBadScans();
-        const isBad=Boolean(badScans[n]);
-        const card=b.closest('.rev-card');
-        card.classList.toggle('is-bad',isBad);
-        b.classList.toggle('btn-warn-on',isBad);
-        b.textContent=isBad?'✓ Mal':'⚑ Se lee mal';
-        document.getElementById('rev-copy').textContent=`Copiar reporte (${Object.keys(badScans).length} mal · ${Object.keys(scanPref).length} cambiadas)`;
-        renderTabs();
-      });
-    };
-
-    rq.oninput=()=>{reviewState.q=rq.value;draw()};
-    rera.onchange=()=>{reviewState.era=rera.value;draw()};
-    rfilt.onchange=()=>{reviewState.filter=rfilt.value;draw()};
-    document.getElementById('rsize').onclick=()=>{reviewState.size=reviewState.size==='large'?'normal':'large';renderReview()};
-    const clr=document.getElementById('rclear-bad');
-    if(clr)clr.onclick=()=>{badScans={};saveBadScans();renderTabs();renderReview()};
-    document.getElementById('rev-copy').onclick=()=>{
-      const badList=Object.keys(badScans).sort();
-      const chgList=Object.entries(scanPref).sort((a,b)=>a[0].localeCompare(b[0]));
-      let txt='=== REPORTE DE SCANS ES ===\n';
-      txt+=`\nSE LEEN MAL (${badList.length}):\n`;
-      txt+=badList.length?badList.map(n=>`- ${n} (${(DATA.cartas[n]&&DATA.cartas[n].nombre_es)||n})`).join('\n'):'(ninguna marcada)';
-      txt+=`\n\nEDICIONES ELEGIDAS MANUALMENTE (${chgList.length}):\n`;
-      txt+=chgList.length?chgList.map(([n,u])=>`- ${n} => ${u}`).join('\n'):'(ninguna cambiada)';
-      const ok=()=>{const el=document.getElementById('rev-copied');if(el)el.hidden=false};
-      const fb=()=>{const f=document.getElementById('rev-fallback');f.hidden=false;f.value=txt;f.select()};
-      try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
-    };
-    draw();
-  }
-
   function render(){
     renderEraBar();
     renderTabs();
     if(tab==='guia')renderGuide();
     else if(tab==='reglas')renderRules();
     else if(tab==='staples')renderStaples();
-    else if(tab==='revisar')renderReview();
     else if(DATA.decks[tab])renderDeck(tab);
     else{tab='guia';renderGuide()}
   }
