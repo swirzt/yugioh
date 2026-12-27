@@ -1,0 +1,4375 @@
+{
+  "_doc": "Viaje por las Eras (Proxies): 7 etapas históricas de Yu-Gi-Oh! (3 mazos equilibrados por etapa). Fuente de verdad de los 21 mazos.",
+  "eras": [
+    {
+      "id": "E1",
+      "orden": 1,
+      "nombre": "Era DM · Goat Format",
+      "corto": "1 · Goat (2005)",
+      "anio": "Abril 2005",
+      "master_rule": "Reglas clásicas (pre-MR1)",
+      "mecanica": "Fusión · Ritual · Flips · Caos",
+      "color": "#a8761c",
+      "resumen": "El formato retro más jugado del mundo y el techo competitivo real de la era clásica. Partidas lentas, gestión fina de mano y trampas icónicas.",
+      "cambios_reglas": [
+        "El jugador que empieza SÍ roba su 6.ª carta en el Turno 1, pero no tiene Battle Phase.",
+        "No hay límite de 15 cartas en el Fusion Deck (aunque acá usamos 15 proxies máximo por comodidad).",
+        "Aplica la prioridad de efectos de ignición (o pueden acordar jugar sin ella, como en la carpeta clásica)."
+      ],
+      "banlist_clave": "Banlist abril 2005: Pot of Greed, Graceful Charity, Delinquent Duo, BLS, Heavy Storm, MST, Mirror Force y Ring of Destruction a 1; Scapegoat y Metamorphosis a 3.",
+      "mazos": [
+        "E1A",
+        "E1B",
+        "E1C"
+      ]
+    },
+    {
+      "id": "E2",
+      "orden": 2,
+      "nombre": "Era GX · Formato 2007",
+      "corto": "2 · GX (2007)",
+      "anio": "Septiembre 2007",
+      "master_rule": "Reglas clásicas (pre-MR1)",
+      "mecanica": "Arquetipos · Tributos · Fusiones Máquina",
+      "color": "#b8322f",
+      "resumen": "Las mismas reglas clásicas, pero el juego evoluciona de '40 cartas sueltas fuertes' a arquetipos con motor propio, justo antes de la era Dark Armed Dragon.",
+      "cambios_reglas": [
+        "Siguen exactamente las mismas reglas de campo y turnos que Goat Format (Turno 1 roba y no ataca).",
+        "Desaparece la trinidad rota de magias (Pot of Greed, Graceful Charity, Delinquent Duo pasan a prohibidas): ahora la ventaja se genera con motores de arquetipo."
+      ],
+      "banlist_clave": "Banlist septiembre 2007: Stratos y Disk Commander a 1; Malicious y ROTA a 2; Cyber Dragon, Raiza, Gadgets y Six Samurai a 3.",
+      "mazos": [
+        "E2A",
+        "E2B",
+        "E2C"
+      ]
+    },
+    {
+      "id": "E3",
+      "orden": 3,
+      "nombre": "Era 5D's · Edison Format",
+      "corto": "3 · Edison (2010)",
+      "anio": "Abril 2010",
+      "master_rule": "Master Rule 1",
+      "mecanica": "Invocación Synchro (Tuner + No-Tuner)",
+      "color": "#2563a8",
+      "resumen": "Junto con Goat, el formato histórico más equilibrado de Yu-Gi-Oh!. Entra la Invocación Synchro y el Extra Deck se convierte en una caja de herramientas táctica.",
+      "cambios_reglas": [
+        "Entra la Invocación Synchro: enviás 1 Tuner + 1 o más No-Tuner boca arriba cuya suma de Niveles sea exacta al monstruo Synchro.",
+        "El Fusion Deck pasa a llamarse Extra Deck y tiene un límite estricto de 15 cartas.",
+        "El jugador 1 todavía roba carta en Turno 1 y sigue vigente la prioridad de ignición."
+      ],
+      "banlist_clave": "Banlist marzo 2010 (SJC Edison): Gale, Heavy Storm, MST, Brain Control, Brionac y Goyo Guardian a 1; Black Whirlwind y Dandylion a 2; Book of Moon a 3.",
+      "mazos": [
+        "E3A",
+        "E3B",
+        "E3C"
+      ]
+    },
+    {
+      "id": "E4",
+      "orden": 4,
+      "nombre": "Era ZEXAL · HAT Format",
+      "corto": "4 · HAT (2014)",
+      "anio": "Abril–Julio 2014",
+      "master_rule": "Master Rule 2",
+      "mecanica": "Invocación Xyz (Rangos y Materiales)",
+      "color": "#6b3fa0",
+      "resumen": "El cierre dorado de la era ZEXAL, justo antes de Péndulo. Lento, lleno de trampas e interacción, donde conviven Xyz, Synchro y combos de agua sin FTKs rotos.",
+      "cambios_reglas": [
+        "Entra la Invocación Xyz: apilás 2 o más monstruos del mismo Nivel en campo como materiales debajo del monstruo Xyz (que tiene Rango, no Nivel).",
+        "Se elimina oficialmente la prioridad de efectos de ignición al invocar: el rival puede responder con Bottomless o Torrential antes de que actives efectos de ignición.",
+        "El jugador 1 todavía roba carta en el Turno 1 (cambia recién en la siguiente etapa)."
+      ],
+      "banlist_clave": "Banlist abril 2014 (PRIO): Heavy Storm y Monster Reborn prohibidas; Bottomless, Compulsory, Torrential y Solemn Warning a 1; Hands, Artifacts, Geargia y Mermail libres.",
+      "mazos": [
+        "E4A",
+        "E4B",
+        "E4C"
+      ]
+    },
+    {
+      "id": "E5",
+      "orden": 5,
+      "nombre": "Era ARC-V · Noviembre 2016",
+      "corto": "5 · Péndulo (2016)",
+      "anio": "Noviembre 2016",
+      "master_rule": "Master Rule 3",
+      "mecanica": "Invocación por Péndulo · Fusión de contacto",
+      "color": "#1f7f8f",
+      "resumen": "Uno de los triángulos más sanos de MR3: Péndulos limpios de entender (Metalfoes), la evolución moderna de XYZ-Dragon Cannon (ABC) y control de trampas-ranas (Paleozoic).",
+      "cambios_reglas": [
+        "Entra la Invocación por Péndulo: ponés 2 cartas en las Zonas de Péndulo (escalas) y, una vez por turno, invocás a la vez todos los monstruos de tu mano (o boca arriba en el Extra Deck) cuyos Niveles estén estrictamente entre ambas escalas.",
+        "Los Péndulos que irían del campo al cementerio van boca arriba al Extra Deck.",
+        "El jugador que empieza YA NO roba carta en Turno 1 (arranca con 5 cartas). Además, ambos jugadores pueden tener una Magia de Campo activa a la vez."
+      ],
+      "banlist_clave": "Banlist agosto 2016 (post-INOV): Kirin, Luster Pendulum, Rescue Rabbit y Raigeki a 1; Maxx 'C' a 2; Metalfoes, Union Hangar, ABC y Toadally Awesome a 3.",
+      "mazos": [
+        "E5A",
+        "E5B",
+        "E5C"
+      ]
+    },
+    {
+      "id": "E6",
+      "orden": 6,
+      "nombre": "Era VRAINS · TOSS Format",
+      "corto": "6 · TOSS (2019)",
+      "anio": "Julio 2019",
+      "master_rule": "Master Rule 4",
+      "mecanica": "Invocación Link · Zona Extra · Hand Traps",
+      "color": "#2f7a55",
+      "resumen": "El cuarto grande de los formatos históricos. Entran los monstruos Link, las flechas y las hand traps modernas en un meta técnico y ultra interactivo.",
+      "cambios_reglas": [
+        "Entra la Invocación Link (no tienen Nivel ni DEF, nunca van en Defensa) y las 2 Zonas de Monstruo Extra (EMZ) en el centro del tablero.",
+        "Las Zonas de Péndulo se fusionan con las 2 esquinas exteriores de la fila de Magias y Trampas.",
+        "Regla clave de MR4: TODOS los monstruos invocados desde el Extra Deck (Fusión, Synchro, Xyz, Péndulo y Link) deben colocarse en una EMZ libre o en una zona a la que apunte una flecha Link."
+      ],
+      "banlist_clave": "Banlist julio 2019 (TOSS equilibrado): Gazelle, Circle, Kagari, Multirole y Terraforming a 1; Engage, Ash Blossom, Impermanence y Called by the Grave a 3.",
+      "mazos": [
+        "E6A",
+        "E6B",
+        "E6C"
+      ]
+    },
+    {
+      "id": "E7",
+      "orden": 7,
+      "nombre": "Era Moderna · Pre-POTE 2022",
+      "corto": "7 · MR5 (2022)",
+      "anio": "Mayo 2022",
+      "master_rule": "Master Rule 5 (Revisión 2020)",
+      "mecanica": "Todas las mecánicas libres + Hand Traps",
+      "color": "#9b1d3c",
+      "resumen": "La puerta de entrada ideal al Yu-Gi-Oh! moderno: Fusión, Synchro y Xyz recuperan la libertad de zonas y las tres mecánicas compiten con turnos cortos e interacción desde el Turno 0.",
+      "cambios_reglas": [
+        "Revisión MR5: los monstruos de Fusión, Synchro y Xyz vuelven a poder invocarse en cualquier Zona de Monstruo Principal (sin necesitar flechas Link).",
+        "Solo los monstruos Link y los Péndulos invocados boca arriba desde el Extra Deck siguen necesitando una EMZ o una zona apuntada por flecha Link.",
+        "Los efectos disparados ya no se activan si la carta dejó su ubicación de disparo antes de armar la cadena."
+      ],
+      "banlist_clave": "Banlist mayo 2022 (Pre-POTE): Called by the Grave a 1, Pot of Desires a 2; Swordsoul, Branded Despia y Tri-Brigade completos y parejos.",
+      "mazos": [
+        "E7A",
+        "E7B",
+        "E7C"
+      ]
+    }
+  ],
+  "mazos": {
+    "E1A": {
+      "era": "E1",
+      "name": "Goat Control",
+      "corto": "Goat Control",
+      "sub": "Scapegoat · Metamorphosis · Control",
+      "lvl": "Alto (Meta)",
+      "color": "#2563a8",
+      "plan": "El arquetipo que le da nombre al formato. Usás Scapegoat y Metamorphosis para bajar Thousand-Eyes Restrict, reciclar efectos con Tsukuyomi y Magician of Faith, y cerrar con Black Luster Soldier o Airknight Parshath.",
+      "cards": [
+        {
+          "n": "Black Luster Soldier - Envoy of the Beginning",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Airknight Parshath",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Breaker the Magical Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tribe-Infecting Virus",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "D.D. Warrior Lady",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Exiled Force",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Asura Priest",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sinister Serpent",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit Reaper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Morphing Jar",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Magician of Faith",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tsukuyomi",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Night Assailant",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Pot of Greed",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Graceful Charity",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Delinquent Duo",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Snatch Steal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Scapegoat",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Metamorphosis",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ring of Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sakuretsu Armor",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Thousand-Eyes Restrict",
+          "q": 3,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Dark Balter the Terrible",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Fiend Skull Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Reaper on the Nightmare",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Ryu Senshi",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Dark Blade the Dragon Knight",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Ojama King",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "King Dragun",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "The Last Warrior from Another Planet",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Gatling Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ]
+    },
+    "E1B": {
+      "era": "E1",
+      "name": "Chaos Turbo",
+      "corto": "Chaos Turbo",
+      "sub": "Thunder Dragon · Dekoichi · Caos",
+      "lvl": "Alto (Meta)",
+      "color": "#6b3fa0",
+      "plan": "Motor de robo y descarte que llena tu mano y tu cementerio de LUZ y OSCURIDAD en segundos. Castigás al rival con Chaos Sorcerer, Black Luster Soldier y Solemn Judgment protegiendo tu ventaja.",
+      "cards": [
+        {
+          "n": "Black Luster Soldier - Envoy of the Beginning",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Chaos Sorcerer",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Thunder Dragon",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Breaker the Magical Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tribe-Infecting Virus",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sinister Serpent",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Morphing Jar",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dekoichi the Battlechanted Locomotive",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Magician of Faith",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tsukuyomi",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Night Assailant",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Pot of Greed",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Graceful Charity",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Delinquent Duo",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Snatch Steal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swords of Revealing Light",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ring of Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Judgment",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        }
+      ]
+    },
+    "E1C": {
+      "era": "E1",
+      "name": "Warrior Aggro",
+      "corto": "Warriors",
+      "sub": "ROTA · Beatdown · Control de mano",
+      "lvl": "Alto (Meta)",
+      "color": "#a0622a",
+      "plan": "Presión constante desde Turno 1 con Guerreros buscables vía Reinforcement of the Army. Blade Knight y Mystic Swordsman castigan los Flips, Don Zaloog vacía manos y Jinzo apaga las trampas.",
+      "cards": [
+        {
+          "n": "Black Luster Soldier - Envoy of the Beginning",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Jinzo",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Breaker the Magical Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "D.D. Warrior Lady",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "D.D. Assailant",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Don Zaloog",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blade Knight",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Kycoo the Ghost Destroyer",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Exiled Force",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystic Swordsman LV2",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tribe-Infecting Virus",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit Reaper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Magician of Faith",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Greed",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Graceful Charity",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Delinquent Duo",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Snatch Steal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Nobleman of Crossout",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Smashing Ground",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Ring of Destruction",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sakuretsu Armor",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        }
+      ]
+    },
+    "E2A": {
+      "era": "E2",
+      "name": "Perfect Circle",
+      "corto": "Perfect Circle",
+      "sub": "Destiny HERO · Monarchs · Recursos",
+      "lvl": "Alto (Meta)",
+      "color": "#6b3fa0",
+      "plan": "El motor de ventaja de cartas más fino de GX. Combinás Stratos, Destiny Draw, Malicious y Disk Commander con Treeborn Frog para bajar Monarchs todos los turnos sin gastar mano.",
+      "cards": [
+        {
+          "n": "Raiza the Storm Monarch",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Thestalos the Firestorm Monarch",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mobius the Frost Monarch",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Elemental HERO Stratos",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Malicious",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Fear Monger",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny HERO - Disk Commander",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Treeborn Frog",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit Reaper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Marshmallon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Breaker the Magical Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gravekeeper's Spy",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destiny Draw",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Soul Exchange",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Brain Control",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Trap Dustshoot",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        }
+      ]
+    },
+    "E2B": {
+      "era": "E2",
+      "name": "Gadgets Control",
+      "corto": "Gadgets",
+      "sub": "Gadgets · Cyber Dragon · Remoción 1-a-1",
+      "lvl": "Alto (Meta)",
+      "color": "#2f7a55",
+      "plan": "Cada Gadget que bajás te busca el siguiente, así que nunca te quedás sin monstruos mientras limpiás todo lo del rival con Fissure, Shrink, Bottomless y Sakuretsu. Cerrás con Limiter Removal o Chimeratech Overdragon.",
+      "cards": [
+        {
+          "n": "Red Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Yellow Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Green Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Dragon",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Banisher of the Radiance",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Hydrogeddon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Breaker the Magical Warrior",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Snipe Hunter",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Shrink",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fissure",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Smashing Ground",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Hammer Shot",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Limiter Removal",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Future Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Overload Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sakuretsu Armor",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Judgment",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Chimeratech Overdragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Cyber Twin Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Cyber End Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ]
+    },
+    "E2C": {
+      "era": "E2",
+      "name": "Six Samurai",
+      "corto": "Six Samurai",
+      "sub": "Swarm · Grandmaster · Great Shogun Shien",
+      "lvl": "Alto (Meta)",
+      "color": "#b8322f",
+      "plan": "El primer gran mazo de swarm moderno. Juntás dos Samuráis para activar sus efectos de destrucción (Yaichi, Zanji, Irou), bajás Grandmaster y Great Shogun Shien gratis y cerrás el partido bajo Solemn Judgment.",
+      "cards": [
+        {
+          "n": "Grandmaster of the Six Samurai",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Great Shogun Shien",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Six Samurai - Zanji",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Six Samurai - Yaichi",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Six Samurai - Irou",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "The Six Samurai - Kamon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Spirit of the Six Samurai",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Morphing Jar",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "The Warrior Returning Alive",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Shrink",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Premature Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Brain Control",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Smashing Ground",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Reasoning",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Judgment",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        }
+      ]
+    },
+    "E3A": {
+      "era": "E3",
+      "name": "Blackwing",
+      "corto": "Blackwing",
+      "sub": "Black Whirlwind · Synchro Aggro · Icarus",
+      "lvl": "Alto (Meta)",
+      "color": "#2563a8",
+      "plan": "El mazo emblema para aprender Synchro. Black Whirlwind te busca piezas cada vez que invocás Normal, Bora y Gale caen gratis, Kalut gana cualquier combate y Blizzard revive para Synchro Nivel 6 al instante.",
+      "cards": [
+        {
+          "n": "Dark Armed Dragon",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gorz the Emissary of Darkness",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Shura the Blue Flame",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Bora the Spear",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Kalut the Moon Shadow",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Blizzard the Far North",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Sirocco the Dawn",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Vayu the Emblem of Honor",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Gale the Whirlwind",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Blackwing - Mistral the Silver Shield",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Black Whirlwind",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Allure of Darkness",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Brain Control",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "My Body as a Shield",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Icarus Attack",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimensional Prison",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Judgment",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Starlight Road",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Blackwing Armed Wing",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Blackwing Armor Master",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Blackwing - Silverwind the Ascendant",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Ally of Justice Catastor",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Magical Android",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Brionac, Dragon of the Ice Barrier",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Goyo Guardian",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Black Rose Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Stardust Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Dark End Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Colossal Fighter",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Thought Ruler Archfiend",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        }
+      ]
+    },
+    "E3B": {
+      "era": "E3",
+      "name": "Quickdraw Dandywarrior",
+      "corto": "Quickdraw",
+      "sub": "Quickdraw · Dandylion · Synchro Toolbox",
+      "lvl": "Alto (Meta)",
+      "color": "#a0622a",
+      "plan": "El alma creativa de 5D's. Descartás Dandylion con Quickdraw Synchron para generar fichas y armar Drill Warrior (que recicla tu cementerio todos los turnos) o usar Debris Dragon para barrer mesa con Black Rose Dragon.",
+      "cards": [
+        {
+          "n": "Quickdraw Synchron",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Debris Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dandylion",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Lonefire Blossom",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tytannial, Princess of Camellias",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ryko, Lightsworn Hunter",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Caius the Shadow Monarch",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Super-Nimble Mega Hamster",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sangan",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Card Trooper",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Level Eater",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gorz the Emissary of Darkness",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tragoedia",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Plaguespreader Zombie",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Pot of Avarice",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Charge of the Light Brigade",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Brain Control",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimensional Prison",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Mirror Force",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dust Tornado",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Drill Warrior",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Nitro Warrior",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Turbo Warrior",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Junk Archer",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Road Warrior",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Ally of Justice Catastor",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Iron Chain Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Brionac, Dragon of the Ice Barrier",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Goyo Guardian",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Black Rose Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Ancient Fairy Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Stardust Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Mist Wurm",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        }
+      ]
+    },
+    "E3C": {
+      "era": "E3",
+      "name": "Frog Monarch",
+      "corto": "Frog Monarch",
+      "sub": "Treeborn Frog · Caius · Sin trampas",
+      "lvl": "Alto (Meta)",
+      "color": "#1f7f8f",
+      "plan": "Juega cero trampas para que Treeborn Frog vuelva gratis en cada Standby Phase. Con eso bajás Caius, Raiza y Light and Darkness Dragon sin parar, y robás amenazas rivales con Soul Exchange y Enemy Controller.",
+      "cards": [
+        {
+          "n": "Caius the Shadow Monarch",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Raiza the Storm Monarch",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mobius the Frost Monarch",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Light and Darkness Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cyber Dragon",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Battle Fader",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Swap Frog",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Substitoad",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Treeborn Frog",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dupe Frog",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Unifrog",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Fishborg Blaster",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Soul Exchange",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Enemy Controller",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Heavy Storm",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Brain Control",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Avarice",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Chimeratech Fortress Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Ally of Justice Catastor",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Brionac, Dragon of the Ice Barrier",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Goyo Guardian",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Black Rose Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Stardust Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        }
+      ]
+    },
+    "E4A": {
+      "era": "E4",
+      "name": "HAT Control",
+      "corto": "HAT",
+      "sub": "Hands · Artifact · Traptrix · Rango 4/5",
+      "lvl": "Alto (Meta)",
+      "color": "#6b3fa0",
+      "plan": "Tres mini-motores que se cubren mutuamente: Fire/Ice Hand castigan al rival si ataca o destruye, Artifact Sanctum invoca Moralltach en el turno rival para romper mesa, y Traptrix + Rango 4 cierran la partida.",
+      "cards": [
+        {
+          "n": "Fire Hand",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ice Hand",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Artifact Moralltach",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Artifact Beagalltach",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Traptrix Myrmeleo",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Traptrix Dionaea",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Pot of Duality",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Artifact Ignition",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Soul Charge",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Artifact Sanctum",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Traptrix Trap Hole Nightmare",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Warning",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Breakthrough Skill",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Wiretap",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimensional Prison",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Evilswarm Exciton Knight",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 101: Silent Honor ARK",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gagaga Cowboy",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Diamond Dire Wolf",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Cairngorgon, Antiluminescent Knight",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 50: Blackship of Corn",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 82: Heartlandraco",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 103: Ragnazero",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Daigusto Emeral",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Bujintei Tsukuyomi",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Artifact Durendal",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Constellar Pleiades",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 61: Volcasaurus",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gaia Dragon, the Thunder Charger",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    },
+    "E4B": {
+      "era": "E4",
+      "name": "Geargia",
+      "corto": "Geargia",
+      "sub": "Geargiarmor · Gear Gigant X · Rango 4",
+      "lvl": "Alto (Meta)",
+      "color": "#a0622a",
+      "plan": "Sólido, limpio y con un motor de búsqueda incansable. Protegés a Geargiarmor boca abajo, encadenás Geargiagear en el turno rival y al turno siguiente hacés múltiples Xyz Rango 4 encabezados por Gear Gigant X.",
+      "cards": [
+        {
+          "n": "Geargiarmor",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Geargiaccelerator",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Geargiarsenal",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Geargiano Mk-II",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Geargiano",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Maxx \"C\"",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Duality",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Dark Hole",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Book of Moon",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Soul Charge",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Geargiagear",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Fiendish Chain",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Wiretap",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Black Horn of Heaven",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimensional Prison",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Warning",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Gear Gigant X",
+          "q": 3,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Evilswarm Exciton Knight",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 101: Silent Honor ARK",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gagaga Cowboy",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Diamond Dire Wolf",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 50: Blackship of Corn",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Maestroke the Symphony Djinn",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Daigusto Emeral",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Wind-Up Zenmaines",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Soul of Silvermountain",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Ghostrick Alucard",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Mechquipped Angineer",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    },
+    "E4C": {
+      "era": "E4",
+      "name": "Mermail",
+      "corto": "Mermail",
+      "sub": "Atlanteans · Xyz Rango 7 · Aggro OTK",
+      "lvl": "Alto (Meta)",
+      "color": "#1f7f8f",
+      "plan": "El polo explosivo de HAT. Descartás Atlanteans con Abyssteus y Abyssmegalo para destruir cartas rivales gratis mientras llenás el campo de Nivel 7 (Dracossack, Big Eye, Abyssgaios) y rematás en un solo turno.",
+      "cards": [
+        {
+          "n": "Mermail Abyssteus",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abyssmegalo",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abyssleed",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abysspike",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abysslinde",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abyssgunde",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mermail Abyssturge",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Atlantean Heavy Infantry",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Atlantean Marksman",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Atlantean Dragoons",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Deep Sea Diva",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tidal, Dragon Ruler of Waterfalls",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Aqua Spirit",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Maxx \"C\"",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Mystical Space Typhoon",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Salvage",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Dark Hole",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Soul Charge",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Abyss-sphere",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Abyss-squall",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Torrential Tribute",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Warning",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Mermail Abyssgaios",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Mecha Phantom Beast Dracossack",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 11: Big Eye",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Bahamut Shark",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Mermail Abysstrite",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 101: Silent Honor ARK",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Evilswarm Exciton Knight",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gagaga Cowboy",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Mechquipped Angineer",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 17: Leviathan Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Armory Arm",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Ally of Justice Catastor",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Black Rose Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Leo, the Keeper of the Sacred Tree",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        }
+      ]
+    },
+    "E5A": {
+      "era": "E5",
+      "name": "Metalfoes",
+      "corto": "Metalfoes",
+      "sub": "Escalas 1–8 · Péndulo · Fusiones rápidas",
+      "lvl": "Alto (Meta)",
+      "color": "#b8322f",
+      "plan": "El mejor mazo para aprender Péndulo sin morir leyendo párrafos. Todas las escalas Metalfoes hacen lo mismo: rompen una carta tuya boca arriba para setear una Magia/Trampa Metalfoes directo del mazo, y luego invocás por Péndulo + Fusión.",
+      "cards": [
+        {
+          "n": "Metalfoes Volflame",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Metalfoes Goldriver",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Metalfoes Silverd",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Metalfoes Steelen",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Raremetalfoes Bismugear",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Majespecter Raccoon - Bunbuku",
+          "q": 3,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Majespecter Unicorn - Kirin",
+          "q": 1,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Blackwing - Gofu the Vague Shadow",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Archfiend Eccentrick",
+          "q": 2,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Luster Pendulum, the Dracoslayer",
+          "q": 1,
+          "part": "main",
+          "t": "pendulum"
+        },
+        {
+          "n": "Maxx \"C\"",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Rescue Rabbit",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Painful Decision",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Summoner's Art",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Metalfoes Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Fullmetalfoes Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Emergency Teleport",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Upstart Goblin",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Metalfoes Counter",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Metalfoes Combination",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Metalfoes Mithrilium",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Fullmetalfoes Alkahest",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Metalfoes Orichalc",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Metalfoes Adamante",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Metalfoes Crimsonite",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Ignister Prominence, the Blasting Dracoslayer",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Ultimaya Tzolkin",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Crystal Wing Synchro Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Void Ogre Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Castel, the Skyblaster Musketeer",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 11: Big Eye",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    },
+    "E5B": {
+      "era": "E5",
+      "name": "ABC-Dragon Buster",
+      "corto": "ABC",
+      "sub": "Union Hangar · Fusión de contacto · Rango 4",
+      "lvl": "Alto (Meta)",
+      "color": "#2563a8",
+      "plan": "La evolución moderna de XYZ-Dragon Cannon de Kaiba. Union Hangar y los Gadgets cargan A, B y C al cementerio en el Turno 1 para desterrarlos y bajar ABC-Dragon Buster (3000 ATK, destierra rápido y se separa en el turno rival).",
+      "cards": [
+        {
+          "n": "A-Assault Core",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "B-Buster Drake",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "C-Crush Wyvern",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gold Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Silver Gadget",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Photon Thrasher",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Maxx \"C\"",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Union Hangar",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Terraforming",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Desires",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Twin Twisters",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Raigeki",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Soul Charge",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Solemn Strike",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Dimensional Barrier",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Call of the Haunted",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Warning",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "ABC-Dragon Buster",
+          "q": 3,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Bujintei Tsukuyomi",
+          "q": 2,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gear Gigant X",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Castel, the Skyblaster Musketeer",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Diamond Dire Wolf",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Daigusto Emeral",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 39: Utopia",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number S39: Utopia the Lightning",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 80: Rhapsody in Berserk",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Dark Rebellion Xyz Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gagaga Cowboy",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    },
+    "E5C": {
+      "era": "E5",
+      "name": "Paleozoic Frogs",
+      "corto": "Paleofrogs",
+      "sub": "Trampas Nivel 2 · Toadally Awesome · Control",
+      "lvl": "Alto (Meta)",
+      "color": "#1f7f8f",
+      "plan": "Control puro y súper original: tus trampas Paleozoic se invocan del cementerio como monstruos Nivel 2 inmunes a efectos de monstruo, y junto a las Ranas bajan Toadally Awesome (niega y te roba la carta del rival!).",
+      "cards": [
+        {
+          "n": "Swap Frog",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dupe Frog",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ronintoadin",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Maxx \"C\"",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Gameciel, the Sea Turtle Kaiju",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Pot of Desires",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Twin Twisters",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Raigeki",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Paleozoic Canadia",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Paleozoic Olenoides",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Paleozoic Dinomischus",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Paleozoic Marrella",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Paleozoic Leanchoilia",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Reckless Greed",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Waboku",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Strike",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Warning",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Bottomless Trap Hole",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Compulsory Evacuation Device",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Toadally Awesome",
+          "q": 3,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Paleozoic Opabinia",
+          "q": 2,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Paleozoic Anomalocaris",
+          "q": 2,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Sky Cavalry Centaurea",
+          "q": 2,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Cat Shark",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Daigusto Phoenix",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Herald of Pure Light",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number 45: Crumble Logos the Prophet of Demolition",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Number F0: Utopic Future",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Gachi Gachi Gantetsu",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    },
+    "E6A": {
+      "era": "E6",
+      "name": "Salamangreat",
+      "corto": "Salamangreat",
+      "sub": "Link Reincarnation · Midrange · Hand Traps",
+      "lvl": "Alto (Meta)",
+      "color": "#b8322f",
+      "plan": "El mejor mazo para aprender Invocación Link y flechas. Reinvocás Sunlight Wolf usando otro Sunlight Wolf gracias a Sanctuary para reciclar Roar, Rage y Ash Blossom turno tras turno, y rematás con Update Jammer + Transcode Talker.",
+      "cards": [
+        {
+          "n": "Salamangreat Gazelle",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Salamangreat Spinny",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Salamangreat Foxy",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Salamangreat Jack Jaguar",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Salamangreat Falco",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Salamangreat Fowl",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Flame Bufferlo",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Lady Debug",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ghost Ogre & Snow Rabbit",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Cynet Mining",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Salamangreat Circle",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Salamangreat Sanctuary",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Will of the Salamangreat",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Called by the Grave",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Salamangreat Roar",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Salamangreat Rage",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Salamangreat Balelynx",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Salamangreat Sunlight Wolf",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Salamangreat Heatleo",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Salamangreat Miragestallio",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Hiita the Fire Charmer, Ablaze",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Update Jammer",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Transcode Talker",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Phoenix",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Abyss Dweller",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Borreload Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        }
+      ]
+    },
+    "E6B": {
+      "era": "E6",
+      "name": "Sky Striker",
+      "corto": "Sky Striker",
+      "sub": "Raye · Link-1 en EMZ · Control de magias",
+      "lvl": "Alto (Meta)",
+      "color": "#2563a8",
+      "plan": "Juego hiper táctico: mantenés las Zonas Principales vacías con una sola piloto (Raye) rotando entre Link-1 (Kagari, Shizuku, Hayate) en la EMZ mientras acumulás 3+ magias en el cementerio para potenciar Engage y Widow Anchor.",
+      "cards": [
+        {
+          "n": "Sky Striker Ace - Raye",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ghost Ogre & Snow Rabbit",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Sky Striker Mobilize - Engage!",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Mecha - Widow Anchor",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Airspace - Area Zero",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Mecha - Shark Cannon",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Maneuver - Afterburners!",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Maneuver - Jamming Waves!",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Mecha - Hornet Drones",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Mecha - Eagle Booster",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Sky Striker Mecha Modules - Multirole",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Terraforming",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Upstart Goblin",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial Goods",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Metalfoes Fusion",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Twin Twisters",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Solemn Strike",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Sky Striker Ace - Kagari",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Sky Striker Ace - Shizuku",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Sky Striker Ace - Hayate",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Sky Striker Ace - Kaina",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Hiita the Fire Charmer, Ablaze",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Phoenix",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Unicorn",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Ningirsu the World Chalice Warrior",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Borrelsword Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Topologic Trisbaena",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        }
+      ]
+    },
+    "E6C": {
+      "era": "E6",
+      "name": "Orcust",
+      "corto": "Orcust",
+      "sub": "Galatea · Dingirsu · Combo de cementerio",
+      "lvl": "Alto (Meta)",
+      "color": "#6b3fa0",
+      "plan": "Cualquier 2 monstruos en mesa arman el combo completo vía Knightmare Mermaid → Orcust Knightmare → Galatea → Dingirsu. Con Orcustrated Babel en campo jugás tus efectos del cementerio en el turno del rival.",
+      "cards": [
+        {
+          "n": "Orcust Harp Horror",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Orcust Cymbal Skeleton",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Orcust Knightmare",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Orcust Brass Bombard",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "World Legacy - \"World Wand\"",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Danger! Nessie!",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Danger!? Jackalope?",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Danger!? Tsuchinoko?",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dark Grepher",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Armageddon Knight",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Scrap Recycler",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Destrudo the Lost Dragon's Frisson",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Orcustrated Babel",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Orcustrated Return",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Reinforcement of the Army",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Monster Reborn",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Called by the Grave",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Instant Fusion",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Orcust Crescendo",
+          "q": 2,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Galatea, the Orcust Automaton",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Longirsu, the Orcust Orchestrator",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Dingirsu, the Orcust of the Evening Star",
+          "q": 2,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Knightmare Mermaid",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Phoenix",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Cerberus",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Knightmare Unicorn",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Borrelsword Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Thousand-Eyes Restrict",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Millennium-Eyes Restrict",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Black Rose Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        }
+      ]
+    },
+    "E7A": {
+      "era": "E7",
+      "name": "Swordsoul Tenyi",
+      "corto": "Swordsoul",
+      "sub": "Tokens Tuner · Synchro 8 & 10 · Midrange",
+      "lvl": "Alto (Meta)",
+      "color": "#2563a8",
+      "plan": "Synchro moderno en su forma más elegante: Mo Ye, Taia y Longyuan generan su propio Token Tuner Nivel 4, así que con 2 cartas terminás en Chixiao + Baronne de Fleur y los Tenyi rompen mesas yendo segundo.",
+      "cards": [
+        {
+          "n": "Swordsoul of Mo Ye",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Swordsoul of Taia",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Swordsoul Strategist Longyuan",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Incredible Ecclesia, the Virtuous",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tenyi Spirit - Ashuna",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tenyi Spirit - Vishuda",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tenyi Spirit - Adhara",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tenyi Spirit - Shthana",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Swordsoul Emergence",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Vessel for the Dragon Cycle",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Desires",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Called by the Grave",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Swordsoul Blackout",
+          "q": 1,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Swordsoul Grandmaster - Chixiao",
+          "q": 2,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Swordsoul Supreme Sovereign - Chengying",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Baronne de Fleur",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Baxia, Brightness of the Yang Zing",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Yazi, Evil of the Yang Zing",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Draco Berserker of the Tenyi",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Chaofeng, Phantom of the Yang Zing",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Adamancipator Risen - Dragite",
+          "q": 1,
+          "part": "extra",
+          "t": "synchro"
+        },
+        {
+          "n": "Monk of the Tenyi",
+          "q": 3,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Shaman of the Tenyi",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        }
+      ]
+    },
+    "E7B": {
+      "era": "E7",
+      "name": "Branded Despia",
+      "corto": "Branded",
+      "sub": "Branded Fusion · Mirrorjade · Fusión moderna",
+      "lvl": "Alto (Meta)",
+      "color": "#9b1d3c",
+      "plan": "La cumbre de la Invocación por Fusión. Branded Fusion manda materiales directo desde el mazo para encadenar Albion/Lubellion en Mirrorjade, y en el turno rival disparás Branded in Red para caer con Guardian Chimera.",
+      "cards": [
+        {
+          "n": "Aluber the Jester of Despia",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Fallen of Albaz",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Despian Tragedy",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ad Libitum of Despia",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Dramaturge of Despia",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Edge Imp Chain",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tri-Brigade Mercourier",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Springans Kitt",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ghost Ogre & Snow Rabbit",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Branded Fusion",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Branded Opening",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Branded in Red",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Frightfur Patchwork",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Polymerization",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Allure of Darkness",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Despia, Theater of the Branded",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Called by the Grave",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Mirrorjade the Iceblade Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Lubellion the Searing Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Albion the Branded Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Masquerade the Blazing Dragon",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Guardian Chimera",
+          "q": 2,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Despian Quaeritis",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Despian Proskenion",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Titaniklad the Ash Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Brigrand the Glory Dragon",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        },
+        {
+          "n": "Predaplant Dragostapelia",
+          "q": 1,
+          "part": "extra",
+          "t": "fusion"
+        }
+      ]
+    },
+    "E7C": {
+      "era": "E7",
+      "name": "Tri-Brigade Zoodiac",
+      "corto": "Tri-Brigade",
+      "sub": "Link desde cementerio · Revolt · AA-ZEUS",
+      "lvl": "Alto (Meta)",
+      "color": "#2f7a55",
+      "plan": "Los Tri-Brigade destierran Bestias del cementerio para bajar Links sin gastar mesa. Terminás en Apollousa + Tri-Brigade Revolt (invoca Shuraig en el turno rival y destierra sin dirigir), y los Zoodiac habilitan a AA-ZEUS.",
+      "cards": [
+        {
+          "n": "Tri-Brigade Fraktall",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tri-Brigade Kitt",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tri-Brigade Nervall",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Tri-Brigade Kerass",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Rescue Cat",
+          "q": 2,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Zoodiac Whiptail",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Zoodiac Thoroughblade",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Zoodiac Ramram",
+          "q": 1,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Ash Blossom & Joyous Spring",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Effect Veiler",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Nibiru, the Primal Being",
+          "q": 3,
+          "part": "main",
+          "t": "effect"
+        },
+        {
+          "n": "Fire Formation - Tenki",
+          "q": 3,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Pot of Desires",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Forbidden Droplet",
+          "q": 2,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Called by the Grave",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Foolish Burial",
+          "q": 1,
+          "part": "main",
+          "t": "spell"
+        },
+        {
+          "n": "Tri-Brigade Revolt",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Infinite Impermanence",
+          "q": 3,
+          "part": "main",
+          "t": "trap"
+        },
+        {
+          "n": "Tri-Brigade Shuraig the Ominous Omen",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Tri-Brigade Ferrijit the Barren Blossom",
+          "q": 2,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Tri-Brigade Bearbrumm the Rampant Rampager",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Tri-Brigade Rugal the Silver Sheller",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Salamangreat Almiraj",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Ancient Warriors Oath - Double Dragon Lords",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Apollousa, Bow of the Goddess",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Accesscode Talker",
+          "q": 1,
+          "part": "extra",
+          "t": "link"
+        },
+        {
+          "n": "Zoodiac Boarbow",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Zoodiac Chakanine",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Zoodiac Tigermortar",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Zoodiac Hammerkong",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        },
+        {
+          "n": "Divine Arsenal AA-ZEUS - Sky Thunder",
+          "q": 1,
+          "part": "extra",
+          "t": "xyz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viaje por las Eras · Carpeta de Duelos</title>
+<meta name="description" content="Recorrido por las 7 épocas de Yu-Gi-Oh! (de Goat Format a Master Rule 5) con 21 mazos equilibrados para jugar con proxies, guías de juego en español e impresor A4.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap no-print">
+  <nav class="section-nav" aria-label="Secciones de la carpeta">
+    <a class="sec-link" href="index.html">Carpeta clásica <small>8 mazos físicos</small></a>
+    <a class="sec-link" href="eras.html" aria-current="page">Viaje por las Eras <small>7 épocas · Proxies</small></a>
+  </nav>
+  <header>
+    <div>
+      <div class="eyebrow">Modo Proxies · 7 etapas históricas · 21 mazos</div>
+      <h1>Viaje por las Eras</h1>
+      <p class="lede">Un recorrido paso a paso por todas las Master Rules de Yu-Gi-Oh!, arrancando desde <b>Goat Format (2005)</b> hasta <b>Master Rule 5 (2022)</b>. Elegí la etapa para ver sus reglas, los 3 mazos parejos, la <b>Guía de juego</b> en español y las hojas listas para imprimir proxies.</p>
+    </div>
+  </header>
+  <nav class="era-bar" aria-label="Etapas históricas" id="era-bar"></nav>
+  <nav class="tabs eras-tabs" role="tablist" id="tabs"></nav>
+  <section class="sheet" id="view"></section>
+  <p class="note">Datos oficiales e ilustraciones vía YGOPRODeck. Tus checkboxes de proxies armados y tus artes alternos elegidos se guardan solo en este navegador.</p>
+</div>
+<dialog id="card-modal" class="cmodal no-print" aria-label="Detalle de carta"></dialog>
+<dialog id="proxy-modal" class="cmodal proxy-modal no-print" aria-label="Imprimir proxies A4"></dialog>
+<div id="print-area" class="print-area" aria-hidden="true"></div>
+<script src="assets/eras.js"></script>
+</body>
+</html>
