@@ -303,6 +303,7 @@ function start(DATA){
           </div>`:''}
         </div>`:''}
         <div class="cm-art-col">
+          ${info.pre_errata?`<div class="pre-errata-tag">Texto histórico vigente (pre-errata ${info.pre_errata.anio})</div>`:''}
           <p class="cefecto"><b>Qué hace:</b> ${esc(info.efecto)}</p>
           ${info.ojo?`<div class="cojo"><b>Ojo / Reglas:</b> ${esc(info.ojo)}</div>`:''}
           ${tip?`<p class="ctip"><b>Tip${deckKey?' en este mazo':''}:</b> ${esc(tip)}</p>`:''}
@@ -360,6 +361,7 @@ function start(DATA){
       const list=getCards();
       const pages=Math.ceil(list.length/9);
       const hasExtra=entries.some(c=>c.part==='extra');
+      const preErrataNames=[...new Set(list.map(c=>c.n).filter(n=>DATA.cartas[n]&&DATA.cartas[n].pre_errata))];
       proxyModal.innerHTML=`<div class="cm-inner" style="--t:${color};--k:${color}">
         <div class="cm-top">
           <div>
@@ -378,6 +380,7 @@ function start(DATA){
           <span><b>${list.length}</b> cartas a imprimir</span>
           <span><b>${pages}</b> ${pages===1?'hoja A4':'hojas A4'} (3×3 por hoja)</span>
         </div>
+        ${preErrataNames.length?`<div class="cojo"><b>Ojo · Cartas pre-errata en esta tanda:</b> ${preErrataNames.map(n=>esc(n)).join(', ')}. La imagen de YGOPRODeck trae impresa la errata moderna, pero en esta etapa se juegan con su texto histórico (ver <b>Reglas de esta era</b> o <b>Texto ES</b>).</div>`:''}
         <p class="note">Al tocar <b>Imprimir / Guardar PDF</b>, elegí papel <b>A4</b>, escala <b>100%</b> (sin "ajustar a página") y márgenes mínimos para que queden del tamaño exacto de un folio Yu-Gi-Oh! (59 × 86 mm).</p>
         ${list.length?`<div class="proxy-grid-mini">${list.map(c=>`<img src="${fullImg(c.id)}" alt="${esc(c.n)}" loading="lazy">`).join('')}</div>`:`<p class="note">No hay cartas en esta selección.</p>`}
         <div class="band-actions">
@@ -871,6 +874,7 @@ function start(DATA){
             </div>
           </div>
           ${info.mat?`<div class="cmat mat-${info.frame}">Materiales: ${esc(info.mat)}</div>`:''}
+          ${info.pre_errata?`<div class="pre-errata-tag">Texto histórico (pre-errata ${info.pre_errata.anio})</div>`:''}
           <p class="cefecto">${esc(info.efecto)}</p>
           ${info.ojo?`<div class="cojo"><b>Ojo / Reglas:</b> ${esc(info.ojo)}</div>`:''}
           ${tip?`<p class="ctip"><b>Tip:</b> ${esc(tip)}</p>`:''}
@@ -955,7 +959,7 @@ function start(DATA){
       bloques:[
         {h:'¿Qué cambia respecto a Goat?',p:'Mismas reglas de turno (Turno 1 roba y no ataca; prioridad vigente). La diferencia real es el diseño de cartas: sin Pot of Greed ni Graceful Charity, la ventaja viene de Destiny Draw + Disk Commander, los Gadgets en cadena o el swarm de Six Samurai.'},
         {h:'Timing ("Cuándo... podés")',p:'Empezá a prestar atención a "When... you can" (ej. Peten o efectos opcionales al caer al cementerio): si ocurre como Cadena 2 o en medio de otro efecto, puede perder el timing. En cambio "If..." (como Malicious o Treeborn Frog) nunca pierde timing.'},
-        {h:'Future Fusion + Overload Fusion',p:'En Gadgets, Future Fusion manda tus Máquinas al cementerio al activarse (con texto clásico 2007; con errata moderna recién en tu próxima Standby Phase — definan cuál usan antes de jugar!) para luego desterrarlas con Overload Fusion y bajar Chimeratech Overdragon.'},
+        {h:'Future Fusion + Overload Fusion',p:'En Gadgets (2007), Future Fusion manda los materiales del mazo al cementerio INMEDIATAMENTE al activarse (texto original pre-errata 2017) para luego desterrarlos ese mismo turno con Overload Fusion y bajar Chimeratech Overdragon.'},
       ],
     },
     E3:{
@@ -1013,6 +1017,7 @@ function start(DATA){
     const m=ERA_MANUAL[eraId];
     const v=document.getElementById('view');
     v.style.setProperty('--k',era.color);
+    const eraPreErrata=[...new Set(era.mazos.flatMap(mk=>DATA.decks[mk].cards.map(c=>c.n)))].filter(n=>DATA.cartas[n]&&DATA.cartas[n].pre_errata).sort();
 
     v.innerHTML=`
       <div class="band">
@@ -1035,6 +1040,23 @@ function start(DATA){
             </div>`).join('')}
           </div>
         </section>
+
+        ${eraPreErrata.length?`<section class="gsec">
+          <h3>Cartas con texto pre-errata en esta etapa (${eraPreErrata.length})</h3>
+          <p class="note">En esta época se juega con el texto histórico vigente en ${esc(era.anio)}, <b>no</b> con las erratas posteriores que Konami sacó años después (aunque la imagen del proxy de YGOPRODeck muestre la impresión moderna):</p>
+          <div class="tbl">
+            <table class="rtbl">
+              <tr><th>Carta</th><th>Así se juega en ${esc(era.anio)}</th><th>Qué dice el proxy moderno (ignorar)</th></tr>
+              ${eraPreErrata.map(n=>{
+                const pe=DATA.cartas[n].pre_errata;
+                return `<tr><td>${cardChip(n,'')}</td><td><b>${esc(pe.como_juega)}</b></td><td style="color:var(--muted)">Errata ${pe.anio}: ${esc(pe.impresion_moderna)}</td></tr>`;
+              }).join('')}
+            </table>
+          </div>
+        </section>`:`<section class="gsec">
+          <h3>Erratas en esta etapa</h3>
+          <p class="note">Todas las cartas de los 3 mazos de ${esc(era.anio)} funcionan exactamente igual que su texto moderno impreso: no hay erratas posteriores que cambien su efecto.</p>
+        </section>`}
 
         <section class="gsec">
           <h3>Banlist de referencia (${esc(era.anio)})</h3>
@@ -1106,7 +1128,7 @@ function start(DATA){
             <div class="row-art">
               ${thumbHtml(c.n,k,'mini-art')}
               <label for="${id}">
-                <div class="nm">${esc(c.n)}</div>
+                <div class="nm">${esc(c.n)}${info&&info.pre_errata?` <span class="pre-errata-tag">Pre-errata ${esc(era.anio.split(' ').pop())}</span>`:''}</div>
                 <div class="pr"><span class="stock">${esc(brief)}</span>${reuseBadge(c.n,d.era)}</div>
               </label>
             </div>

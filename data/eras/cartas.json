@@ -271,14 +271,20 @@
       "raza": "Dragón",
       "atk": 2100,
       "def": 3000,
-      "efecto": "Durante tu Fase Principal: podés Invocar de Modo Especial 1 monstruo de Nivel 4 o menor desde tu mano, pero no podés realizar tu Fase de Batalla el turno que activás este efecto. Durante tu Fase Principal: podés destruir tantas cartas en las Zonas del Campo como sea posible (mín. 1) y, si lo hacés, ganás 1000 LP y luego podés sumar 1 Magia de Campo con un nombre distinto a las destruidas de tu Deck a tu mano. Solo podés usar cada efecto una vez por turno.",
-      "tip": "En Quickdraw funciona como muro de 3000 de DEF que además baja un monstruo extra de tu mano para extender jugadas de Synchro cuando no pensás atacar.",
+      "efecto": "Una vez por turno podés Invocar de Modo Especial 1 monstruo de Nivel 4 o menor desde tu mano (no podés realizar tu Battle Phase ese turno). Una vez por turno podés destruir todas las Magias de Campo, ganar 1000 LP y buscar 1 Magia de Campo de tu Mazo a tu mano.",
+      "tip": "En Quickdraw (2010) es un muro de 3000 DEF con Debris Dragon + Dandylion/Card Trooper que además te baja un Nivel 4 o menor gratis de la mano para extender Synchros.",
       "roles": [
         "combo",
         "defensa",
         "buscador"
       ],
-      "mat": "1 Cantante + 1+ monstruos No-Cantante"
+      "mat": "1 Cantante + 1+ monstruos No-Cantante",
+      "ojo": "Texto histórico de 2010 (pre-errata 2023): los límites son suaves (por copia en mesa) y al destruir Magias de Campo podés buscar cualquier Magia de Campo (incluso con el mismo nombre).",
+      "pre_errata": {
+        "anio": 2023,
+        "como_juega": "1 vez por turno por copia y busca cualquier Magia de Campo (sin restricción de nombre).",
+        "impresion_moderna": "1 vez por turno por nombre y solo busca una Magia de Campo con nombre distinto."
+      }
     },
     "Ancient Warriors Oath - Double Dragon Lords": {
       "id": "65711558",
@@ -1164,14 +1170,19 @@
       ],
       "frame": "spell",
       "tipo": "Magia Normal",
-      "efecto": "Pagás 800 LP y elegís 1 monstruo boca arriba que controle tu rival que pueda ser Invocado de Modo Normal o Colocado; tomás el control de ese monstruo hasta la Fase Final.",
-      "tip": "En Perfect Circle, Six Samurai, Blackwing, Quickdraw y Frog Monarch te roba la amenaza del rival para sacrificarla por un Monarca, hacer Synchro o pegar directo por juego.",
+      "efecto": "Pagás 800 LP y elegís 1 monstruo boca arriba que controle tu rival; tomás el control de ese monstruo hasta la End Phase.",
+      "tip": "En GX (2007) y Edison (2010) roba CUALQUIER monstruo boca arriba del rival —incluidos Cyber Dragon, Grandmaster, Stardust Dragon, Armor Master o Dark Armed Dragon— para sacrificarlo, hacer Synchro o pegar por juego.",
       "roles": [
         "remocion",
         "cierre",
         "combo"
       ],
-      "ojo": "Según el texto moderno con errata, solo puede elegir monstruos que puedan ser Invocados de Modo Normal o Colocados (no sirve contra Synchros, Xyz, Fusiones o monstruos especiales como Dark Armed Dragon)."
+      "ojo": "Texto histórico de 2007 y 2010 (pre-errata 2017): apunta a CUALQUIER monstruo boca arriba, incluidos Synchros, Fusiones y monstruos de Invocación Especial. Ignorá la restricción del proxy moderno.",
+      "pre_errata": {
+        "anio": 2017,
+        "como_juega": "Toma el control de CUALQUIER monstruo boca arriba (incluidos Synchros y Especiales).",
+        "impresion_moderna": "Solo elige monstruos que puedan ser Invocados de Modo Normal o Colocados."
+      }
     },
     "Branded Fusion": {
       "id": "44362883",
@@ -1287,15 +1298,20 @@
       "raza": "Serpiente Marina",
       "atk": 2300,
       "def": 1400,
-      "efecto": "Podés descartar cualquier cantidad de cartas al Cementerio y luego elegir la misma cantidad de cartas que controle tu rival para devolverlas a la mano. Solo podés usar este efecto de \"Brionac, Dragon of the Ice Barrier\" una vez por turno.",
-      "tip": "En Blackwing, Quickdraw y Frog Monarch limpia cualquier obstáculo del campo rival (especialmente jefes del Deck Extra) y además en Quickdraw te sirve para tirar Dandylion o Treeborn Frog.",
+      "efecto": "Podés descartar cualquier cantidad de cartas al Cementerio y luego elegir esa misma cantidad de cartas EN EL CAMPO (tuyas o del rival) para devolverlas a la mano. No tiene límite de veces por turno.",
+      "tip": "En Edison (2010) podés activarlo varias veces en el mismo turno e incluso devolverte tus propias cartas (como Call of the Haunted) además de barrer toda la mesa rival.",
       "roles": [
         "remocion",
         "combo",
         "cierre"
       ],
       "mat": "1 Cantante + 1+ monstruos No-Cantante",
-      "ojo": "Con su texto actual solo devuelve cartas del rival y solo una vez por turno (ya no puede devolverse tus propias cartas en bucle)."
+      "ojo": "Texto histórico de 2010 (pre-errata 2017): puede devolver cartas TUYAS o del rival y activarse las veces que quieras en el turno. Ignorá el límite '1 vez por turno / solo rival' del proxy moderno.",
+      "pre_errata": {
+        "anio": 2017,
+        "como_juega": "Devuelve cualquier carta en el campo (tuya o rival) y sin límite de veces por turno.",
+        "impresion_moderna": "Solo cartas que controle el rival y 1 vez por turno."
+      }
     },
     "Bujintei Tsukuyomi": {
       "id": "73289035",
@@ -2215,13 +2231,18 @@
       "raza": "Guerrero",
       "atk": 300,
       "def": 300,
-      "efecto": "No puede ser Invocado Especial desde el cementerio el mismo turno en que fue mandado ahí. Si es Invocado Especial desde el cementerio, podés robar 2 cartas (este efecto solo se puede usar una vez por Duelo).",
-      "tip": "En Perfect Circle, mandalo al cementerio con Foolish Burial o Destiny Draw y revivilo en el turno siguiente con Call of the Haunted, Premature Burial o Monster Reborn para robar 2 gratis.",
+      "efecto": "Cuando esta carta es Invocada de Modo Especial desde el Cementerio, robá 2 cartas.",
+      "tip": "El corazón de Perfect Circle (2007): tiralo con Destiny Draw o Foolish Burial y revivilo una y otra vez con Premature Burial, Call of the Haunted o Fear Monger para robar 2 cartas CADA vez.",
       "roles": [
         "combo",
         "cementerio"
       ],
-      "ojo": "Con su errata oficial, no se puede revivir el mismo turno en que cae al cementerio y su robo de 2 cartas es una sola vez por Duelo."
+      "ojo": "Texto histórico de 2007 (pre-errata 2018): SÍ se puede revivir el mismo turno en que cayó al Cementerio y roba 2 cartas CADA VEZ que revive (NO es una vez por Duelo). Ignorá los nerfs del proxy moderno.",
+      "pre_errata": {
+        "anio": 2018,
+        "como_juega": "Se puede revivir ese mismo turno y roba 2 cartas cada vez que vuelve del Cementerio.",
+        "impresion_moderna": "No se puede revivir el mismo turno y solo roba 1 vez por Duelo."
+      }
     },
     "Destiny HERO - Fear Monger": {
       "id": "80744121",
@@ -2886,14 +2907,19 @@
       ],
       "frame": "spell",
       "tipo": "Magia Continua",
-      "efecto": "En tu 1.ª Standby Phase después de activarla, mostrá 1 monstruo de Fusión de tu Extra Deck y mandá sus materiales listados desde tu mazo al cementerio. En tu 2.ª Standby Phase, Invocá por Fusión 1 monstruo con ese nombre y apuntalo con esta carta: si esta carta deja el campo, ese monstruo se destruye, y si el monstruo se destruye, esta carta se destruye.",
-      "tip": "En Gadgets, revelá Chimeratech Overdragon para mandar un montón de Máquinas del mazo al cementerio y preparar un Overload Fusion gigante.",
+      "efecto": "Al activarla, mostrá 1 Monstruo de Fusión de tu Deck Extra y mandá INMEDIATAMENTE desde tu Mazo al Cementerio los Materiales de Fusión listados en él. Durante tu 2.ª Standby Phase después de la activación, Invocá por Fusión ese monstruo y apuntalo con esta carta (si esta carta deja el campo, ese monstruo se destruye; si el monstruo se destruye, esta carta se destruye).",
+      "tip": "En Gadgets (2007), activala declarando Chimeratech Overdragon para tirar Cyber Dragon y varias Máquinas directo al cementerio al instante y cerrar ese mismo turno con Overload Fusion.",
       "roles": [
         "combo",
         "cementerio",
         "cierre"
       ],
-      "ojo": "Con su errata moderna ya no manda los materiales al activarse, sino recién en tu 1.ª Standby Phase (si la destruyen antes, no manda nada). En formatos retro previos a la errata sí los mandaba al activarse."
+      "ojo": "Texto histórico de 2007 (pre-errata 2017): manda los materiales del Mazo al Cementerio EN EL ACTO al resolverse su activación (NO espera a tu próxima Standby Phase). Ignorá la demora del proxy moderno.",
+      "pre_errata": {
+        "anio": 2017,
+        "como_juega": "Manda los materiales del Mazo al Cementerio inmediatamente al activarla.",
+        "impresion_moderna": "Recién manda materiales en tu 1.ª Standby Phase siguiente."
+      }
     },
     "Gachi Gachi Gantetsu": {
       "id": "10002346",
@@ -3255,15 +3281,20 @@
       "raza": "Guerrero",
       "atk": 2800,
       "def": 2000,
-      "efecto": "Cuando esta carta destruye un monstruo del rival en batalla y lo manda al cementerio, podés Invocar Especial ese monstruo a tu campo en Posición de Defensa.",
-      "tip": "En Blackwing, Quickdraw o Frog Monarch, bajalo en Nivel 6 para pasar por arriba casi cualquier monstruo con 2800 ATK y quedártelo en tu campo para seguir presionando o usarlo de material.",
+      "efecto": "Cuando esta carta destruye un monstruo del rival en batalla y lo manda al Cementerio, podés Invocar Especial ese monstruo a tu campo en Posición de Defensa.",
+      "tip": "En Edison (2010) es genérico: cualquier mazo (Blackwing con Gale/Blizzard, Quickdraw con Debris/Plaguespreader o Frog Monarch con Fishborg) puede bajarlo en Nivel 6 con 2800 ATK.",
       "roles": [
         "cierre",
         "remocion",
         "combo"
       ],
-      "mat": "1 Cantante TIERRA + 1 o más no-Cantante",
-      "ojo": "Con su errata oficial pide específicamente un Cantante de TIERRA (en formato Edison/2010 original aceptaba cualquier Cantante)."
+      "mat": "1 Cantante + 1+ monstruos No-Cantante",
+      "ojo": "Texto histórico de 2010 (pre-errata 2017): pide CUALQUIER Cantante (NO hace falta que sea TIERRA). Ignorá el requisito 'Cantante TIERRA' del proxy moderno.",
+      "pre_errata": {
+        "anio": 2017,
+        "como_juega": "Genérico: 1 Cantante de cualquier atributo + 1 o más No-Cantante.",
+        "impresion_moderna": "Exige específicamente 1 Cantante de atributo TIERRA."
+      }
     },
     "Graceful Charity": {
       "id": "79571449",
@@ -4842,13 +4873,18 @@
       "raza": "Demonio",
       "atk": 200,
       "def": 500,
-      "efecto": "VOLTEO: Elegí 1 monstruo que controle el rival y destruilo. Cuando esta carta es mandada de la mano al Cementerio, elegí 1 Monstruo de Efecto de Volteo en tu Cementerio (excepto esta carta) y devolvelo a tu mano.",
-      "tip": "En Goat Control y Chaos Turbo es oro puro como descarte para Graceful Charity o Tribe-Infecting Virus porque te recupera gratis a Magician of Faith, Dekoichi o Morphing Jar.",
+      "efecto": "VOLTEO: Elegí 1 monstruo que controle tu rival y destruilo. Cuando esta carta es mandada de la mano al Cementerio, elegí 1 Monstruo de Efecto de Volteo en tu Cementerio (excepto esta carta) y devolvelo a tu mano.",
+      "tip": "En Goat Control y Chaos Turbo es oro puro como descarte para Graceful Charity o Tribe-Infecting Virus: recuperás gratis Magician of Faith, Dekoichi o Morphing Jar.",
       "roles": [
         "remocion",
         "cementerio"
       ],
-      "ojo": "El efecto de recuperar un Volteo es obligatorio, no puede elegirse a sí mismo y solo se dispara si cae al Cementerio desde la mano (no desde el campo ni el mazo)."
+      "ojo": "Texto histórico de 2005 (pre-errata 2022): dice 'excepto esta carta' (no 'excepto Night Assailant'), por lo que si hubiera 2 copias distintas en cementerio/mano podían recuperarse entre sí. Es obligatorio y solo dispara al caer desde la mano.",
+      "pre_errata": {
+        "anio": 2022,
+        "como_juega": "Solo excluye a esa misma copia ('excepto esta carta').",
+        "impresion_moderna": "Excluye cualquier carta llamada 'Night Assailant'."
+      }
     },
     "Ningirsu the World Chalice Warrior": {
       "id": "30194529",
@@ -5818,13 +5854,18 @@
       ],
       "frame": "trap",
       "tipo": "Trampa Normal",
-      "efecto": "Durante el turno del rival, elegí 1 monstruo boca arriba que controle el rival con ATK menor o igual a sus LP; destruilo y, si lo hacés, recibís daño igual a su ATK original y luego infligís ese mismo daño al rival. Solo podés activar 1 \"Ring of Destruction\" por turno.",
-      "tip": "En Goat Control, Chaos Turbo y Warriors sirve tanto para frenar un jefe rival en su turno como para recortar ambos LP y dejar al oponente a tiro de remate.",
+      "efecto": "Elegí 1 monstruo boca arriba en el Campo; destruilo y ambos jugadores reciben daño igual a su ATK al mismo tiempo.",
+      "tip": "En Goat Format (2005) es el mejor remate del juego: podés activarla en cualquiera de los dos turnos sobre cualquier monstruo boca arriba (tuyo o del rival) para ganar o forzar un empate.",
       "roles": [
         "remocion",
         "cierre"
       ],
-      "ojo": "Con el texto moderno solo se activa en el turno rival, el objetivo debe tener ATK igual o menor a los LP rivales y vos recibís el daño primero (no puede empatar la partida); en formato Goat 2005 suele jugarse con la errata original."
+      "ojo": "Texto histórico de 2005 (pre-errata 2015): se puede activar en TU turno o en el rival, apunta a CUALQUIER monstruo boca arriba (sin importar los LP) y el daño es simultáneo. Ignorá las restricciones del proxy moderno.",
+      "pre_errata": {
+        "anio": 2015,
+        "como_juega": "En cualquier turno, sobre cualquier monstruo boca arriba (tuyo o rival), daño simultáneo a ambos.",
+        "impresion_moderna": "Solo turno rival, solo monstruo rival con ATK ≤ sus LP, y vos recibís el daño primero."
+      }
     },
     "Road Warrior": {
       "id": "2322421",
@@ -6258,14 +6299,19 @@
       "raza": "Demonio",
       "atk": 1000,
       "def": 600,
-      "efecto": "Cuando es enviado del campo al cementerio (destruido en batalla, por efecto o sacrificado!): buscá 1 monstruo con 1500 o menos ATK de tu mazo y agregalo a tu mano.",
-      "tip": "Colocalo boca abajo o sacrificalo por un tributo para buscar piezas clave: en Kaiba buscás Y-Dragon Head, Z-Metal Tank, Lord of D. o Cyber Jar; en Yugi buscás Magician of Faith, Spirit Reaper, Kuriboh o Queen's Knight!",
-      "ojo": "Errata moderna vs era GX: en la errata actual no podés activar la carta buscada en ese mismo turno; en las reglas clásicas de la era GX sí se podía. Acuerden cuál prefieren!",
+      "efecto": "Cuando esta carta es enviada del Campo al Cementerio (destruida en batalla, por efecto, sacrificada o usada como material Synchro), buscá 1 monstruo con 1500 o menos ATK de tu Mazo y agregalo a tu mano.",
+      "tip": "En Goat (2005), GX (2007) y Edison (2010) buscá cualquier pieza clave (Magician of Faith, Dandylion, Debris Dragon, Treeborn Frog, Sinister Serpent) y usala ese mismo turno sin restricción.",
+      "ojo": "Texto histórico de 2005–2010 (pre-errata 2017): SÍ podés invocar o activar efectos del monstruo que buscaste en ese mismo turno. Ignorá la restricción del proxy moderno.",
       "roles": [
         "buscador",
         "apertura",
         "defensa"
-      ]
+      ],
+      "pre_errata": {
+        "anio": 2017,
+        "como_juega": "Podés usar y activar el monstruo buscado en ese mismo turno sin restricciones.",
+        "impresion_moderna": "No te deja activar cartas ni efectos con ese nombre por el resto del turno."
+      }
     },
     "Scapegoat": {
       "id": "73915051",
@@ -6376,14 +6422,19 @@
       "raza": "Reptil",
       "atk": 300,
       "def": 250,
-      "efecto": "En tu Standby Phase, si está en tu cementerio, podés devolverla a tu mano. (Errata moderna: en la siguiente End Phase del rival se destierra 1 Sinister Serpent de tu cementerio. Regla clásica era GX: vuelve infinitamente sin desterrarse).",
-      "tip": "El descarte perfecto gratis para Raigeki Break o para bloquear un ataque y volver a tu mano en Exodia!",
-      "ojo": "Tiene errata moderna muy distinta a la clásica de la era GX (donde volvía todos los turnos). Como están jugando formato clásico casual, acuerden si usan la clásica (infinita) o la moderna.",
+      "efecto": "Durante tu Standby Phase, si esta carta está en tu Cementerio, podés devolverla a tu mano.",
+      "tip": "En Goat Control y Chaos Turbo es descarte infinito gratis para Graceful Charity, Tribe-Infecting Virus y Lightning Vortex, o bloqueador de emergencia.",
+      "ojo": "Texto histórico de 2005 (pre-errata 2015): vuelve a tu mano en CADA Standby Phase infinitamente y nunca se destierra. Ignorá el texto moderno del proxy impreso que la destierra en la siguiente End Phase rival.",
       "roles": [
         "defensa",
         "cementerio",
         "combo"
-      ]
+      ],
+      "pre_errata": {
+        "anio": 2015,
+        "como_juega": "Vuelve a tu mano en cada Standby Phase sin desterrarse nunca.",
+        "impresion_moderna": "Solo 1 vez por turno y destierra 1 Sinister Serpent en la siguiente End Phase del rival."
+      }
     },
     "Sky Cavalry Centaurea": {
       "id": "36776089",

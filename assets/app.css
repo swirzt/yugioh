@@ -355,3 +355,5 @@ dialog.cmodal::backdrop{background:rgba(12,16,24,.62);backdrop-filter:blur(2px)}
   .print-card{width:59mm;height:86mm;border:0.25mm dashed #bbb;overflow:hidden;position:relative;box-sizing:border-box;background:#fff}
   .print-card img{width:100%;height:100%;object-fit:fill;display:block}
 }
+
+.pre-errata-tag{display:inline-block;font-size:11.5px;font-weight:600;color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--warn) 45%,var(--line));border-radius:4px;padding:1px 7px;width:max-content;vertical-align:middle}
