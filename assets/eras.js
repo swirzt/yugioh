@@ -74,10 +74,38 @@ function start(DATA){
   let proxyLang='es';try{const pl=localStorage.getItem('ygo-eras-proxy-lang');if(pl==='en'||pl==='es')proxyLang=pl}catch(e){}
   const saveProxyLang=()=>{try{localStorage.setItem('ygo-eras-proxy-lang',proxyLang)}catch(e){}};
 
-  function proxyImg(cardName,lang){
+  // Preferencias de revisión ES por carta y marcas de "se lee mal" para revisar scans
+  let scanPref={};try{scanPref=JSON.parse(localStorage.getItem('ygo-eras-scan-pref')||'{}')}catch(e){}
+  const saveScanPref=()=>{try{localStorage.setItem('ygo-eras-scan-pref',JSON.stringify(scanPref))}catch(e){}};
+
+  let badScans={};try{badScans=JSON.parse(localStorage.getItem('ygo-eras-bad-scans')||'{}')}catch(e){}
+  const saveBadScans=()=>{try{localStorage.setItem('ygo-eras-bad-scans',JSON.stringify(badScans))}catch(e){}};
+
+  function esScanList(cardName){
     const info=DATA.cartas[cardName];
+    if(!info)return [];
+    if(Array.isArray(info.imgs_es)&&info.imgs_es.length)return info.imgs_es;
+    return info.img_es?[{u:info.img_es,y:'',w:0,h:0}]:[];
+  }
+  function esScanIndex(cardName){
+    const list=esScanList(cardName);
+    if(!list.length)return 0;
+    const saved=scanPref[cardName];
+    if(!saved)return 0;
+    const idx=list.findIndex(x=>x.u===saved);
+    return idx>=0?idx:0;
+  }
+  function getEsScan(cardName){
+    const list=esScanList(cardName);
+    if(!list.length)return null;
+    return list[esScanIndex(cardName)];
+  }
+  function proxyImg(cardName,lang){
     const id=getArtId(cardName);
-    if(lang==='es'&&info&&info.img_es)return info.img_es;
+    if(lang==='es'){
+      const sc=getEsScan(cardName);
+      if(sc&&sc.u)return sc.u;
+    }
     return id?fullImg(id):'';
   }
 
@@ -152,12 +180,13 @@ function start(DATA){
   const rivalSel={};
   const cardFilterState={q:'',f:'all'};
   const staplesState={q:'',era:'all',frame:'all',onlyShared:true};
+  const reviewState={q:'',era:'E1',filter:'all',size:'normal'};
 
   try{
     const se=localStorage.getItem('ygo-eras-era');
     if(se&&DATA.erasById[se])eraId=se;
     const st=localStorage.getItem('ygo-eras-tab');
-    if(st&&(st==='guia'||st==='reglas'||st==='staples'||DATA.decks[st]))tab=st;
+    if(st&&(st==='guia'||st==='reglas'||st==='staples'||st==='revisar'||DATA.decks[st]))tab=st;
     const sg=localStorage.getItem('ygo-eras-guide-deck');
     if(sg&&DATA.decks[sg]&&DATA.decks[sg].era===eraId)guideDeck=sg;
     const ss=localStorage.getItem('ygo-eras-guide-sub');
@@ -188,12 +217,14 @@ function start(DATA){
       return;
     }
     if(h==='#staples'){tab='staples';return}
+    if(h==='#revisar'){tab='revisar';return}
   }
   applyHash();
 
   function syncHash(){
     let next='#'+eraId;
     if(tab==='staples')next='#staples';
+    else if(tab==='revisar')next='#revisar';
     else if(tab==='reglas')next='#'+eraId+'-reglas';
     else if(tab==='guia')next=guideDeck?'#guia-'+guideDeck:'#'+eraId+'-guia';
     else if(DATA.decks[tab])next='#'+tab;
@@ -460,12 +491,18 @@ function start(DATA){
   function renderEraBar(){
     const bar=document.getElementById('era-bar');
     bar.innerHTML=DATA.eras.map(e=>`
-      <button type="button" class="era-pill" style="--ek:${e.color}" data-era="${e.id}" aria-current="${e.id===eraId&&tab!=='staples'}">
+      <button type="button" class="era-pill" style="--ek:${e.color}" data-era="${e.id}" aria-current="${e.id===eraId&&tab!=='staples'&&tab!=='revisar'}">
         <b>${esc(e.corto)}</b>
         <span>${esc(e.master_rule.replace(' (pre-MR1)','').replace(' (Revisión 2020)',''))}</span>
       </button>`).join('');
     bar.querySelectorAll('[data-era]').forEach(b=>b.onclick=()=>{
       eraId=b.dataset.era;
+      if(tab==='revisar'){
+        reviewState.era=eraId;
+        syncHash();
+        render();
+        return;
+      }
       if(DATA.decks[tab]&&DATA.decks[tab].era!==eraId){
         tab=DATA.erasById[eraId].mazos[0];
       }else if(tab==='staples'){
@@ -482,6 +519,7 @@ function start(DATA){
     const era=DATA.erasById[eraId];
     const t=document.getElementById('tabs');
     const eraDecks=era.mazos;
+    const badCnt=Object.keys(badScans).length;
     t.innerHTML=
       `<span class="tlabel">${esc(era.nombre)} · ${esc(era.master_rule)}</span>`+
       `<button class="tab tab-guide" role="tab" style="--k:${era.color}" aria-selected="${tab==='guia'}" data-k="guia"><span class="dot"></span>Guía de juego</button>`+
@@ -490,7 +528,8 @@ function start(DATA){
         const d=DATA.decks[k];
         return `<button class="tab" role="tab" style="--k:${deckColor(k)}" aria-selected="${tab===k}" data-k="${k}"><span class="dot"></span>${esc(d.name)}</button>`;
       }).join('')+
-      `<button class="tab" role="tab" style="--k:var(--muted)" aria-selected="${tab==='staples'}" data-k="staples"><span class="dot"></span>Buscador y staples repetidas</button>`;
+      `<button class="tab" role="tab" style="--k:var(--muted)" aria-selected="${tab==='staples'}" data-k="staples"><span class="dot"></span>Buscador y staples</button>`+
+      `<button class="tab tab-review" role="tab" style="--k:var(--warn)" aria-selected="${tab==='revisar'}" data-k="revisar"><span class="dot"></span>Revisar scans ES${badCnt?` (${badCnt})`:''}</button>`;
 
     t.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
       const next=b.dataset.k;
@@ -1315,12 +1354,209 @@ function start(DATA){
     draw();
   }
 
+  // ===== Vista: Revisar scans ES (QA visual antes de generar el PDF 310x460) =====
+  function openScanZoom(cardName){
+    if(!modal)return;
+    const info=DATA.cartas[cardName];
+    const list=esScanList(cardName);
+    const idx=esScanIndex(cardName);
+    const cur=list[idx];
+    const enUrl=getArtId(cardName)?fullImg(getArtId(cardName)):'';
+    modal.innerHTML=`<div class="cm-inner" style="--t:var(--${info?info.frame:'a'})">
+      <div class="cm-top">
+        <div>
+          <div class="eyebrow">Inspección de scan · ${esc(cardName)}</div>
+          <h3>${esc((info&&info.nombre_es)||cardName)}</h3>
+        </div>
+        <button type="button" class="cm-close" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="zoom-pair">
+        <div class="zoom-col">
+          <div class="zoom-lbl">Scan ES actual (${idx+1}/${list.length}${cur&&cur.y?' · '+cur.y:''}${cur&&cur.w?' · '+cur.w+'×'+cur.h:''})</div>
+          ${cur?`<img class="zoom-img" src="${cur.u}" alt="${esc(cardName)}">`:''}
+        </div>
+        ${enUrl?`<div class="zoom-col">
+          <div class="zoom-lbl">Referencia EN (YGOPRODeck)</div>
+          <img class="zoom-img" src="${enUrl}" alt="${esc(cardName)} EN">
+        </div>`:''}
+      </div>
+      <div class="band-actions">
+        ${list.length>1?`<button type="button" class="btn" id="zm-prev">← Edición anterior</button><button type="button" class="btn" id="zm-next">Siguiente edición →</button>`:''}
+        <button type="button" class="btn ${badScans[cardName]?'btn-warn-on':''}" id="zm-bad">${badScans[cardName]?'✓ Marcada: se lee mal':'⚑ Marcar: se lee mal'}</button>
+        <button type="button" class="btn" id="zm-close">Cerrar</button>
+      </div>
+    </div>`;
+    modal.querySelector('.cm-close').onclick=()=>modal.close();
+    modal.querySelector('#zm-close').onclick=()=>modal.close();
+    const stepRev=d=>{
+      const nIdx=(esScanIndex(cardName)+d+list.length)%list.length;
+      if(nIdx===0)delete scanPref[cardName];else scanPref[cardName]=list[nIdx].u;
+      saveScanPref();
+      openScanZoom(cardName);
+      if(tab==='revisar')renderReview();
+    };
+    const zp=modal.querySelector('#zm-prev'),zn=modal.querySelector('#zm-next');
+    if(zp)zp.onclick=()=>stepRev(-1);
+    if(zn)zn.onclick=()=>stepRev(1);
+    modal.querySelector('#zm-bad').onclick=()=>{
+      if(badScans[cardName])delete badScans[cardName];else badScans[cardName]=1;
+      saveBadScans();
+      openScanZoom(cardName);
+      if(tab==='revisar'){renderTabs();renderReview()}
+    };
+    if(typeof modal.showModal==='function'){if(!modal.open)modal.showModal()}else modal.setAttribute('open','');
+  }
+
+  function renderReview(){
+    const v=document.getElementById('view');
+    v.style.setProperty('--k','var(--warn)');
+    const allNames=Object.keys(USAGE).sort((a,b)=>{
+      const ea=Math.min(...[...USAGE[a].eras].map(x=>DATA.erasById[x].orden));
+      const eb=Math.min(...[...USAGE[b].eras].map(x=>DATA.erasById[x].orden));
+      return (ea-eb)||a.localeCompare(b);
+    });
+    const badCount=Object.keys(badScans).length;
+    const changedCount=Object.keys(scanPref).length;
+
+    v.innerHTML=`
+      <div class="band">
+        <div>
+          <div class="eyebrow">Control de calidad visual · 431 cartas únicas</div>
+          <h2>Revisar scans ES antes del PDF</h2>
+          <p class="lede">Revisá los scans por etapa. Si una carta tiene foil brillante o marca de agua, tocá <b>⇄ Otra edición</b> para probar scans anteriores de la misma Wiki ES; si ninguna se lee bien, tocala con <b>⚑ Se lee mal</b> y al final tocá <b>Copiar reporte</b> para pasármelo.</p>
+        </div>
+        <div class="band-actions">
+          <button type="button" class="btn btn-accent" id="rev-copy">Copiar reporte (${badCount} mal · ${changedCount} cambiadas)</button>
+          <span class="copied" id="rev-copied" hidden>¡Reporte copiado!</span>
+        </div>
+      </div>
+      <div class="cpanel">
+        <div class="search">
+          <input id="rq" type="search" value="${esc(reviewState.q)}" placeholder="Buscar por nombre en español o inglés..." aria-label="Buscar carta para revisar">
+          <select id="rera" aria-label="Filtrar por etapa">
+            <option value="all" ${reviewState.era==='all'?'selected':''}>Todas las etapas (431)</option>
+            ${DATA.eras.map(e=>{
+              const cnt=allNames.filter(n=>USAGE[n].eras.has(e.id)).length;
+              return `<option value="${e.id}" ${reviewState.era===e.id?'selected':''}>${esc(e.corto)} (${cnt} cartas)</option>`;
+            }).join('')}
+          </select>
+          <select id="rfilt" aria-label="Filtrar por estado">
+            <option value="all" ${reviewState.filter==='all'?'selected':''}>Todas</option>
+            <option value="bad" ${reviewState.filter==='bad'?'selected':''}>Marcadas: se lee mal (${badCount})</option>
+            <option value="multi" ${reviewState.filter==='multi'?'selected':''}>Con varias ediciones</option>
+            <option value="changed" ${reviewState.filter==='changed'?'selected':''}>Editadas por vos (${changedCount})</option>
+          </select>
+          <button type="button" class="btn" id="rsize">${reviewState.size==='large'?'Vista normal':'Vista grande'}</button>
+        </div>
+        <div class="toolbar">
+          <span class="progress" id="rcnt"></span>
+          <span class="grow"></span>
+          ${badCount?`<button type="button" class="btn" id="rclear-bad">Desmarcar las ${badCount} malas</button>`:''}
+        </div>
+        <textarea id="rev-fallback" readonly hidden style="width:100%;height:140px;font-family:var(--mono);font-size:12px"></textarea>
+        <div class="rev-grid${reviewState.size==='large'?' large':''}" id="rgrid"></div>
+      </div>`;
+
+    const rq=document.getElementById('rq'),rera=document.getElementById('rera'),rfilt=document.getElementById('rfilt');
+    const grid=document.getElementById('rgrid'),cnt=document.getElementById('rcnt');
+
+    const draw=()=>{
+      const s=norm(reviewState.q.trim());
+      const list=allNames.filter(n=>{
+        const u=USAGE[n],info=DATA.cartas[n];
+        if(reviewState.era!=='all'&&!u.eras.has(reviewState.era))return false;
+        if(reviewState.filter==='bad'&&!badScans[n])return false;
+        if(reviewState.filter==='multi'&&esScanList(n).length<2)return false;
+        if(reviewState.filter==='changed'&&!scanPref[n])return false;
+        if(s){
+          const hay=norm([n,info?info.nombre_es||'':''].join(' '));
+          if(!hay.includes(s))return false;
+        }
+        return true;
+      });
+      cnt.textContent=`Mostrando ${list.length} cartas · Tocá cualquier carta para ampliarla junto a la versión en inglés`;
+      grid.innerHTML=list.map(n=>{
+        const info=DATA.cartas[n];
+        const revs=esScanList(n);
+        const idx=esScanIndex(n);
+        const cur=revs[idx];
+        const isBad=Boolean(badScans[n]);
+        const isChg=Boolean(scanPref[n]);
+        const erasLbl=[...USAGE[n].eras].sort().join(', ');
+        return `<article class="rev-card${isBad?' is-bad':''}${isChg?' is-chg':''}">
+          <button type="button" class="rev-img-btn" data-zoom="${esc(n)}" title="Ampliar y comparar con EN">
+            <img src="${cur?cur.u:''}" alt="${esc(n)}" loading="lazy">
+          </button>
+          <div class="rev-meta">
+            <div class="rev-name">${esc((info&&info.nombre_es)||n)}</div>
+            <div class="rev-sub">${esc(n)} · ${esc(erasLbl)}${cur&&cur.y?' · '+cur.y:''}${cur&&cur.w?' · '+cur.w+'×'+cur.h:''}</div>
+          </div>
+          <div class="rev-actions">
+            ${revs.length>1?`<button type="button" class="btn btn-sm" data-rnext="${esc(n)}">⇄ ${idx+1}/${revs.length}</button>`:`<span class="mono">1 edición</span>`}
+            <button type="button" class="btn btn-sm${isBad?' btn-warn-on':''}" data-rbad="${esc(n)}">${isBad?'✓ Mal':'⚑ Se lee mal'}</button>
+          </div>
+        </article>`;
+      }).join('');
+
+      grid.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>openScanZoom(b.dataset.zoom));
+      grid.querySelectorAll('[data-rnext]').forEach(b=>b.onclick=()=>{
+        const n=b.dataset.rnext,revs=esScanList(n);
+        if(revs.length<2)return;
+        const nextIdx=(esScanIndex(n)+1)%revs.length;
+        if(nextIdx===0)delete scanPref[n];else scanPref[n]=revs[nextIdx].u;
+        saveScanPref();
+        // Actualiza solo esta tarjeta sin perder el scroll!
+        const card=b.closest('.rev-card');
+        const cur=revs[nextIdx];
+        card.classList.toggle('is-chg',Boolean(scanPref[n]));
+        card.querySelector('img').src=cur.u;
+        b.textContent=`⇄ ${nextIdx+1}/${revs.length}`;
+        const sub=card.querySelector('.rev-sub');
+        sub.textContent=`${n} · ${[...USAGE[n].eras].sort().join(', ')}${cur.y?' · '+cur.y:''}${cur.w?' · '+cur.w+'×'+cur.h:''}`;
+        document.getElementById('rev-copy').textContent=`Copiar reporte (${Object.keys(badScans).length} mal · ${Object.keys(scanPref).length} cambiadas)`;
+      });
+      grid.querySelectorAll('[data-rbad]').forEach(b=>b.onclick=()=>{
+        const n=b.dataset.rbad;
+        if(badScans[n])delete badScans[n];else badScans[n]=1;
+        saveBadScans();
+        const isBad=Boolean(badScans[n]);
+        const card=b.closest('.rev-card');
+        card.classList.toggle('is-bad',isBad);
+        b.classList.toggle('btn-warn-on',isBad);
+        b.textContent=isBad?'✓ Mal':'⚑ Se lee mal';
+        document.getElementById('rev-copy').textContent=`Copiar reporte (${Object.keys(badScans).length} mal · ${Object.keys(scanPref).length} cambiadas)`;
+        renderTabs();
+      });
+    };
+
+    rq.oninput=()=>{reviewState.q=rq.value;draw()};
+    rera.onchange=()=>{reviewState.era=rera.value;draw()};
+    rfilt.onchange=()=>{reviewState.filter=rfilt.value;draw()};
+    document.getElementById('rsize').onclick=()=>{reviewState.size=reviewState.size==='large'?'normal':'large';renderReview()};
+    const clr=document.getElementById('rclear-bad');
+    if(clr)clr.onclick=()=>{badScans={};saveBadScans();renderTabs();renderReview()};
+    document.getElementById('rev-copy').onclick=()=>{
+      const badList=Object.keys(badScans).sort();
+      const chgList=Object.entries(scanPref).sort((a,b)=>a[0].localeCompare(b[0]));
+      let txt='=== REPORTE DE SCANS ES ===\n';
+      txt+=`\nSE LEEN MAL (${badList.length}):\n`;
+      txt+=badList.length?badList.map(n=>`- ${n} (${(DATA.cartas[n]&&DATA.cartas[n].nombre_es)||n})`).join('\n'):'(ninguna marcada)';
+      txt+=`\n\nEDICIONES ELEGIDAS MANUALMENTE (${chgList.length}):\n`;
+      txt+=chgList.length?chgList.map(([n,u])=>`- ${n} => ${u}`).join('\n'):'(ninguna cambiada)';
+      const ok=()=>{const el=document.getElementById('rev-copied');if(el)el.hidden=false};
+      const fb=()=>{const f=document.getElementById('rev-fallback');f.hidden=false;f.value=txt;f.select()};
+      try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
+    };
+    draw();
+  }
+
   function render(){
     renderEraBar();
     renderTabs();
     if(tab==='guia')renderGuide();
     else if(tab==='reglas')renderRules();
     else if(tab==='staples')renderStaples();
+    else if(tab==='revisar')renderReview();
     else if(DATA.decks[tab])renderDeck(tab);
     else{tab='guia';renderGuide()}
   }

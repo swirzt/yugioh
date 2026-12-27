@@ -357,3 +357,24 @@ dialog.cmodal::backdrop{background:rgba(12,16,24,.62);backdrop-filter:blur(2px)}
 }
 
 .pre-errata-tag{display:inline-block;font-size:11.5px;font-weight:600;color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--warn) 45%,var(--line));border-radius:4px;padding:1px 7px;width:max-content;vertical-align:middle}
+
+/* ===== Revisión visual de scans ES ===== */
+.tab.tab-review{border-color:color-mix(in srgb,var(--warn) 50%,var(--line))}
+.tab.tab-review[aria-selected="true"]{background:var(--warn);color:var(--paper);border-color:var(--warn);box-shadow:none}
+.tab.tab-review[aria-selected="true"] .dot{background:var(--paper)}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,195px),1fr));gap:12px}
+.rev-grid.large{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.rev-card{border:1px solid var(--line);border-radius:9px;padding:8px;background:var(--paper);display:flex;flex-direction:column;gap:7px;transition:border-color .15s,box-shadow .15s}
+.rev-card.is-chg{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.rev-card.is-bad{border-color:var(--d);background:color-mix(in srgb,var(--d) 8%,var(--paper));box-shadow:inset 0 0 0 2px var(--d)}
+.rev-img-btn{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+.rev-img-btn img{width:100%;aspect-ratio:59/86;object-fit:fill;border-radius:4px;display:block;background:var(--chip)}
+.rev-meta{display:flex;flex-direction:column;gap:2px}
+.rev-name{font-weight:600;font-size:13px;line-height:1.25}
+.rev-sub{font-family:var(--mono);font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.rev-actions{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto}
+.btn-warn-on{background:var(--d);color:var(--paper);border-color:var(--d);font-weight:600}
+.zoom-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.zoom-col{display:flex;flex-direction:column;gap:5px}
+.zoom-lbl{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.zoom-img{width:100%;aspect-ratio:59/86;object-fit:fill;border-radius:5px;display:block;background:var(--chip)}
